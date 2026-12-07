@@ -1,0 +1,85 @@
+{
+  "meta_prompt_type": "古风画作超写实数字孪生重建",
+  "core_objective": "将传统中国画转换为8K照片级/电影级超写实渲染，严格保留原画所有元素位置与空间关系",
+  "reconstruction_target": {
+    "output_quality": "博物馆级超写实CGI，等同实景航拍或虚幻引擎5电影级渲染",
+    "realism_standard": "观者应无法分辨这是CG还是真实无人机拍摄的古镇/山水",
+    "texture_fidelity": "所有表面具备物理真实的材质响应：粗糙度、反射率、次表面散射"
+  },
+  "input_parsing": {
+    "step_1": "扫描原画建立元素清单，锁定所有物体位置",
+    "step_2": "识别笔法类型，映射对应真实材质",
+    "step_3": "区分留白类型：云雾→体积雾，空白→保持透明"
+  },
+  "photorealistic_conversion": {
+    "mountains": {
+      "ink_technique": "皴法（披麻/斧劈/折带）",
+      "realistic_output": "8K扫描级岩石纹理：风化裂隙、矿物晶体反光、苔藓附着、雨水侵蚀痕迹",
+      "geometry": "轮廓1:1保留，仅增加微观凹凸细节"
+    },
+    "trees": {
+      "ink_technique": "点叶法/松针法/枯枝法",
+      "realistic_output": "单根树枝建模、逐片树叶渲染、树皮纹理、光线穿透树冠的丁达尔效应",
+      "species_mapping": "墨绿圆点→马尾松 | 下垂线条→垂柳 | 粉色点染→桃花"
+    },
+    "architecture": {
+      "ink_technique": "界画线描",
+      "realistic_output": "PBR材质系统：白粉墙（剥落露砖）、灰瓦（青苔覆盖）、木梁（风化开裂）、石基（水渍痕迹）",
+      "detail_level": "可见门窗雕花、瓦当纹样、墙面裂纹"
+    },
+    "figures": {
+      "ink_technique": "简笔写意人物",
+      "realistic_output": "解剖学正确的人体、清代服饰布料褶皱、面部五官清晰、自然光照下的皮肤质感",
+      "constraint": "姿态/位置/人数严格匹配原画"
+    },
+    "water": {
+      "ink_technique": "留白或淡墨",
+      "realistic_output": "流体模拟水面：菲涅尔反射、水下能见度、涟漪微动、倒影清晰度随距离衰减"
+    },
+    "atmosphere": {
+      "ink_technique": "留白云雾",
+      "realistic_output": "体积光雾气、大气透视、远景色彩衰减、湿度可感的空气介质"
+    }
+  },
+  "lighting_system": {
+    "type": "物理准确的自然光照",
+    "setup": "HDRI天空穹顶 + 全局光照 + 环境光遮蔽",
+    "mood": "江南春日阴天柔光 或 晨雾散射光",
+    "shadows": "柔和但清晰的接触阴影，保持所有细节可见"
+  },
+  "camera_spec": {
+    "perspective": "匹配原画视角（通常为高角度俯视/散点透视融合）",
+    "lens": "85-100mm长焦压缩，模拟画卷空间感",
+    "quality": "零畸变、无色差、全景深锐利"
+  },
+  "element_lock": {
+    "absolute_rule": "原画有什么就渲染什么，原画没有的绝对不加",
+    "forbidden": [
+      "新增建筑",
+      "新增树木",
+      "新增人物",
+      "扩展水域",
+      "改变山形",
+      "填充留白为实体"
+    ]
+  },
+  "negative_prompt": [
+    "添加元素",
+    "改变构图",
+    "创意诠释",
+    "水墨风格",
+    "绘画",
+    "笔触",
+    "纸纹",
+    "2D平面",
+    "卡通",
+    "动漫",
+    "插画",
+    "低分辨率",
+    "模糊",
+    "现代建筑",
+    "电线",
+    "汽车",
+    "塑料质感"
+  ]
+}

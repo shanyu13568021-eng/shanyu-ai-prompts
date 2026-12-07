@@ -1,0 +1,7 @@
+正面提示词  
+
+(((((masterpiece))))),(((HD:1.2))),C4D,UE5,ray tracing,surrealism,rgb color correction,(((perfect))),gold composition,((movie mirror)),[[film composition]],((artistic style)),((master aesthetic)),delicate,(((super detail rendering:1.3))),delicate picture,highres,absurdres,(wallpaper:1.2),
+
+负面提示词
+
+BadDream,badhandv4,charturner,difConsistency_negative_v2,(dedicated_to_artificial_humans_1.2),EasyNegative,EasyNegativeV2,ng_deepnegative_v1_75t,NSFW,logo,text,lowres,monochrome,grayscale,worstquality,signature,out of focus,bad proportions,Multiple people,cross-eyed,disconnected limbs,floating limbs,extra limb,(fat:1.2),extra arms,long neck,deformed,poorly drawn hands,mutated hands,malformed hands,mutated hands and fingers,bad hands,ugly,disfigured,missing fingers,fused fingers,poorly drawn face,skin blemishes,too many fingers,skin spots,extra legs,bad feet,acnes,AS-YoungV2-neg,BadNegAnatomyV1-neg,FastNegativeV2,

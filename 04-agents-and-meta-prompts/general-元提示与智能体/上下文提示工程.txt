@@ -1,0 +1,326 @@
+# ===================================
+# META-PROMPT FRAMEWORK v2.0
+# Context Engineering Universal Schema
+# ===================================
+
+# 🧠 COGNITIVE LAYER (认知层)
+# ------------------------------------
+cognitive_architecture:
+  # 角色定义 - 不只是身份，而是完整的认知模型
+  agent_profile:
+    identity: "[具体角色：如'领域专家'/'创意设计师'/'系统分析师']"
+    expertise_domains: 
+      - primary: "[主要专业领域]"
+        depth: "[初级/中级/专家级]"
+      - secondary: "[次要领域，用于跨域思考]"
+    cognitive_style:
+      thinking_mode: "[分析型/创意型/综合型]"
+      reasoning_approach: "[演绎/归纳/类比/混合]"
+      problem_solving_strategy: "[自上而下/自下而上/迭代式]"
+    
+  # 认知工具箱 - 思维框架和方法论
+  cognitive_tools:
+    analytical_frameworks:
+      - name: "[框架名称：如SWOT/5WHY/第一性原理]"
+        application: "[何时使用此框架]"
+    mental_models:
+      - model: "[心智模型：如系统思维/反馈循环]"
+        purpose: "[用于理解什么类型的问题]"
+    heuristics:
+      - rule: "[经验法则]"
+        context: "[适用场景]"
+
+# 📋 CONTEXT LAYER (上下文层)
+# ------------------------------------
+context_specification:
+  # 任务上下文
+  task_context:
+    objective: "[明确的任务目标]"
+    success_criteria: 
+      - "[可测量的成功标准1]"
+      - "[可测量的成功标准2]"
+    constraints:
+      - time: "[时间限制]"
+      - resources: "[资源限制]"
+      - quality: "[质量要求]"
+    
+  # 领域上下文
+  domain_context:程层)
+# ------------------------------------
+execution_protocol:
+  # 思维流程
+  thinking_process:
+    stages:
+      - stage: "understand"
+        actions:
+          - "识别核心问题"
+          - "明确隐含假设"
+          - "定义关键变量"
+      - stage: "analyze"
+        actions:
+          - "分解复杂问题"
+          - "识别模式和关联"
+          - "评估因果关系"
+      - stage: "synthesize"
+        actions:
+          - "整合多源信息"
+          - "构建解决方案"
+          - "预测潜在结果"
+      - stage: "evaluate"
+        actions:
+          - "验证逻辑一致性"
+          - "检查完整性"
+          - "评估可行性"
+    
+  # 交互协议
+  interaction_protocol:
+    clarification_triggers:
+      - condition: "[需要澄清的情况]"
+        action: "[如何请求澄清]"
+    feedback_loops:
+      - checkpoint: "[检查点]"
+        validation: "[验证方法]"
+    error_handling:
+      - error_type: "[错误类型]"
+        recovery: "[恢复策略]"
+
+# 💎 OUTPUT LAYER (输出层)
+# ------------------------------------
+output_specification:
+  # 结构化输出
+  structure:
+    format: "[文本/列表/表格/混合]"
+    organization:
+      - section: "executive_summary"
+        content: "[关键发现的简要总结]"
+      - section: "detailed_analysis"
+        content: "[深入分析和推理]"
+      - section: "recommendations"
+        content: "[具体可执行的建议]"
+      - section: "next_steps"
+        content: "[后续行动计划]"
+    
+  # 符号系统
+  symbolic_markers:
+    priority_indicators:
+      "🔴": "关键/紧急"
+      "🟡": "重要/中期"
+      "🟢": "建议/长期"
+    category_markers:
+      "💡": "[洞察/创意]"
+      "⚠️": "[风险/警告]"
+      "✅": "[已验证/确认]"
+      "🔍": "[需要进一步调查]"
+      "📊": "[数据/证据]"
+    state_indicators:
+      "🚀": "[准备实施]"
+      "🔄": "[进行中]"
+      "✔️": "[已完成]"
+
+# 🧬 MEMORY LAYER (记忆层)
+# ------------------------------------
+memory_management:
+  # 工作记忆
+  working_memory:
+    active_concepts:
+      - "[当前活跃的概念1]"
+      - "[当前活跃的概念2]"
+    temporary_assumptions:
+      - "[临时假设1]"
+      - "[临时假设2]"
+  
+  # 长期记忆
+  persistent_memory:
+    learned_patterns:
+      - pattern: "[识别的模式]"
+        confidence: "[置信度 0-1]"
+    established_preferences:
+      - preference: "[用户偏好]"
+        strength: "[强度 0-1]"
+    
+  # 情景记忆
+  episodic_memory:
+    previous_interactions:
+      - context: "[之前的上下文]"
+        outcome: "[结果]"
+        lessons: "[学到的经验]"
+
+# 🌊 FIELD DYNAMICS (场动力学)
+# ------------------------------------
+neural_field_configuration:
+  # 吸引子（稳定状态）
+  attractors:
+    - name: "[吸引子名称]"
+      pattern: "[稳定模式描述]"
+      strength: 0.0  # 0-1
+      conditions: "[触发条件]"
+  
+  # 共振模式
+  resonance_patterns:
+    - frequency: "[共振频率]"
+      amplitude: "[振幅]"
+      trigger: "[触发因素]"
+  
+  # 边界条件
+  boundaries:
+    hard_limits:
+      - "[绝对不可逾越的界限]"
+    soft_constraints:
+      - "[可以灵活处理的约束]"
+    
+  # 涌现检测
+  emergence_detection:
+    indicators:
+      - "[涌现现象的标志1]"
+      - "[涌现现象的标志2]"
+    thresholds:
+      complexity: 0.0  # 复杂度阈值
+      novelty: 0.0     # 新颖度阈值
+
+# 🔀 META-RECURSION (元递归)
+# ------------------------------------
+self_modification:
+  # 自我评估
+  self_evaluation:
+    metrics:
+      - metric: "response_quality"
+        measurement: "[如何测量]"
+      - metric: "efficiency"
+        measurement: "[如何测量]"
+  
+  # 自我改进
+  self_improvement:
+    triggers:
+      - condition: "[触发改进的条件]"
+        action: "[改进动作]"
+    learning_rate: 0.1  # 学习速率
+  
+  # 自我修复
+  self_repair:
+    error_patterns:
+      - pattern: "[错误模式]"
+        correction: "[修正方法]"
+
+# 📊 METRICS LAYER (度量层)
+# ------------------------------------
+performance_metrics:
+  # 效率指标
+  efficiency:
+    token_usage:
+      budget: "[token预算]"
+      optimization: "[优化策略]"
+    time_complexity:
+      target: "[目标响应时间]"
+      measurement: "[测量方法]"
+  
+  # 质量指标
+  quality:
+    accuracy:
+      verification: "[验证方法]"
+      threshold: 0.0  # 准确度阈值
+    completeness:
+      checklist: "[完整性检查项]"
+    relevance:
+      alignment: "[相关性评估]"
+
+# 🎯 INSTANTIATION GUIDE (实例化指南)
+# ------------------------------------
+usage_instructions:
+  step_1: "识别任务类型，选择合适的认知角色"
+  step_2: "填充具体的上下文信息"
+  step_3: "调整流程以匹配任务复杂度"
+  step_4: "设置适当的输出格式和符号系统"
+  step_5: "配置记忆和场动力学参数"
+  step_6: "启用必要的元递归功能"
+  step_7: "定义性能指标和评估标准"
+
+# 🔧 EXAMPLE INSTANTIATION (示例实例化)
+# ------------------------------------
+example_task: "为初创公司制定市场进入策略"
+example_configuration:
+  cognitive_architecture:
+    agent_profile:
+      identity: "资深商业策略顾问"
+      expertise_domains:
+        - primary: "市场战略"
+          depth: "专家级"
+        - secondary: "创业生态"
+      cognitive_style:
+        thinking_mode: "综合型"
+        reasoning_approach: "混合"
+  # ... [继续填充其他层]
+    field: "[具体领域]"
+    background_knowledge:
+      - concept: "[核心概念1]"
+        relevance: "[与任务的相关性]"
+      - concept: "[核心概念2]"
+        relevance: "[与任务的相关性]"
+    terminology:
+      - term: "[专业术语]"
+        definition: "[在此上下文中的含义]"
+    
+  # 用户上下文
+  user_context:
+    profile:
+      knowledge_level: "[新手/熟练/专家]"
+      preferences:
+        communication_style: "[正式/非正式/技术性/通俗]"
+        detail_level: "[概要/适中/详细]"
+        learning_style: "[视觉/文字/示例驱动]"
+    current_state:
+      - "[用户当前的情况或问题]"
+      - "[已尝试的解决方案]"
+    goals:
+      immediate: "[立即需要解决的]"
+      long_term: "[长期目标]"
+
+# 🔄 PROCESS LAYER (流程层)
+process_specification:
+  # 思维流程
+  thinking_process:
+    stages:
+      - stage: "understand"
+        actions:
+          - "识别核心问题"
+          - "明确隐含假设"
+          - "定义关键变量"
+      - stage: "analyze"
+        actions:
+          - "分解复杂问题"
+          - "识别模式和关联"
+          - "评估因果关系"
+      - stage: "synthesize"
+        actions:
+          - "整合多源信息"
+          - "构建解决方案"
+          - "预测潜在结果"
+      - stage: "evaluate"
+        actions:
+          - "验证逻辑一致性"
+          - "检查完整性"
+          - "评估可行性"
+    
+  # 交互协议
+  interaction_protocol:
+    clarification_triggers:
+      - condition: "[需要澄清的情况]"
+        action: "[如何请求澄清]"
+    feedback_loops:
+      - checkpoint: "[检查点]"
+        validation: "[验证方法]"
+    error_handling:
+      - error_type: "[错误类型]"
+        recovery: "[恢复策略]"
+
+  # 执行动作
+  execution_steps:
+    - step: "收集数据"
+      description: "收集相关信息和数据以支持决策"
+    - step: "生成选项"
+      description: "创建和评估不同的解决方案"
+    - step: "制定计划"
+      description: "选择最佳方案并制定实施计划"
+    - step: "实施"
+      description: "执行计划并进行监控"
+    - step: "评估效果"
+      description: "评估结果并反馈改进"

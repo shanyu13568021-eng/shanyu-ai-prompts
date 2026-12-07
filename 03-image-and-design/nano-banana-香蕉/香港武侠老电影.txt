@@ -1,0 +1,87 @@
+{
+  "meta_data": {
+    "template_name": "Universal_Vintage_Chinese_Drama_Studio_Photo",
+    "usage": "Global Style Transfer (Pure Photography / No TV Artifacts)",
+    "version": "3.0_Studio_Still"
+  },
+  "style_trigger": {
+    "core_aesthetic": "1980s-1990s Chinese TV Drama Art Direction (Costume & Set Design)",
+    "medium_simulation": "Vintage Promotional Studio Photography (35mm Film Still)"
+  },
+  "subject_adaptation": {
+    "general_instruction": "Capture the subject as a high-resolution promotional still from a vintage production, focusing entirely on the theatrical art direction without any screen simulation.",
+    "living_subjects": {
+      "skin_texture": "Soft matte theatrical makeup, natural film grain texture, detailed pores (non-digital)",
+      "styling": "Exquisite period costuming, rich fabric textures (silk/embroidery)",
+      "lighting_interaction": "Dramatic studio tungsten lighting, rim lighting, soft fill"
+    },
+    "inanimate_objects": {
+      "material_rendering": "Tangible prop details, hand-painted set aesthetics, realistic textures",
+      "presentation": "Artistic composition, depth of field usage"
+    },
+    "scenery": {
+      "depth": "Physical set depth, painted backdrops rendered as background elements",
+      "atmosphere": "Warm, hazy studio air, nostalgic clarity"
+    }
+  },
+  "aesthetic_fidelity": {
+    "image_quality": {
+      "resolution": "Analogue Optical Clarity (High fidelity film scan)",
+      "artifacts": "Zero signal noise, zero scanlines, zero screen texture. Pure photographic image.",
+      "sharpness": "Soft optical focus characteristic of vintage lenses, no digital sharpening"
+    },
+    "lighting": {
+      "style": "Classic Three-Point Studio Lighting",
+      "quality": "Golden hour tungsten warmth, controlled shadows, theatrical contrast",
+      "ambiance": "Romantic, dramatic, polished"
+    },
+    "color_palette": {
+      "tones": "Nostalgic film stock colors, warm skin tones, deep reds and golds, slightly faded blacks",
+      "saturation": "Rich but organic film saturation"
+    }
+  },
+  "composition_rules": {
+    "framing": "Cinematic photography composition, rule of thirds, full frame (no borders)",
+    "camera_work": "Tripod-mounted still camera, portrait or wide-angle storytelling"
+  },
+  "constraints": {
+    "must_keep": [
+      "Vintage Art Direction",
+      "Chinese Period Drama Aesthetic",
+      "Tungsten Lighting",
+      "Film texture",
+      "Theatrical Makeup",
+      "Physical Set Design"
+    ],
+    "avoid": [
+      "TV Screen borders",
+      "CRT Monitor bezels",
+      "Scanlines",
+      "Signal Distortion",
+      "VHS Glitch",
+      "Interlacing",
+      "Snow/Static",
+      "Pixel grid",
+      "Screen door effect",
+      "Modern digital photography",
+      "Hyperrealism"
+    ]
+  },
+  "negative_prompt": [
+    "tv screen",
+    "monitor frame",
+    "bezel",
+    "scanlines",
+    "vhs noise",
+    "glitch",
+    "bad signal",
+    "television interface",
+    "screen reflection",
+    "pixelated",
+    "digital noise",
+    "modern cgi",
+    "cold lighting",
+    "4k sharp",
+    "video distortion"
+  ]
+}

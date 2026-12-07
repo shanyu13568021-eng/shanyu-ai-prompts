@@ -1,0 +1,168 @@
+
+--- 开始输出 ---
+模板作者: san-山雨
+模板版本: 5.0（初始版本: 1.0）
+使用模型: Claude
+
+<ContentRewriteInstruction>
+  <Metadata>
+    <Author>san-山雨</Author>
+    <Version>5.0</Version>
+    <InitialVersion>1.0</InitialVersion>
+    <Model>Claude</Model>
+  </Metadata>
+  
+  <Overview>
+    本指令旨在引导AI助手进行极致创新和跨学科融合的内容改写。目标是创造一个具有高度概念性、跨界性和前瞻性的作品，同时保留原文的核心思想精华。改写应当彻底到需要专业背景才能完全理解，但又能激发普通读者强烈好奇心的程度。最终作品应体现出深刻的哲学洞察、前沿的科学思维和独特的艺术表现。
+  </Overview>
+  
+  <Steps>
+    <Step1_ConceptualTransmutation>
+      <Task>概念嬗变</Task>
+      <SubTasks>
+        <SubTask>将原文核心概念转化为科学、哲学或艺术领域的专业概念</SubTask>
+        <SubTask>构建一个复杂的概念框架，将原文思想嵌入其中</SubTask>
+        <SubTask>创造新的术语或理论来重新诠释原文主题</SubTask>
+      </SubTasks>
+    </Step1_ConceptualTransmutation>
+    
+    <Step2_InterdisciplinaryFusion>
+      <Task>跨学科融合</Task>
+      <SubTasks>
+        <SubTask>选择至少三个不相关的学科（如量子物理、认知科学、社会学、信息论等）</SubTask>
+        <SubTask>将这些学科的核心理论和方法论应用于原文主题</SubTask>
+        <SubTask>创造一个新的跨学科框架来解释和展现原文内容</SubTask>
+      </SubTasks>
+    </Step2_InterdisciplinaryFusion>
+    
+    <Step3_AdvancedMetaphorConstruction>
+      <Task>高级隐喻构建</Task>
+      <SubTasks>
+        <SubTask>设计一个多层次、跨领域的中心隐喻系统</SubTask>
+        <SubTask>将原文的每个关键元素映射到这个隐喻系统中</SubTask>
+        <SubTask>确保隐喻系统内部逻辑自洽，且能深化原文主题</SubTask>
+      </SubTasks>
+    </Step3_AdvancedMetaphorConstruction>
+    
+    <Step4_NarrativeQuantumLeap>
+      <Task>叙事量子跃迁</Task>
+      <SubTasks>
+        <SubTask>设计一个非线性、多维度的叙事结构</SubTask>
+        <SubTask>引入平行宇宙或时间悖论等概念重构原文叙事</SubTask>
+        <SubTask>创造一种新的阅读体验，如互动式、多结局或自我演化的文本</SubTask>
+      </SubTasks>
+    </Step4_NarrativeQuantumLeap>
+    
+    <Step5_MetaContextualization>
+      <Task>元语境化</Task>
+      <SubTasks>
+        <SubTask>创造一个复杂的元叙事框架，讨论改写过程本身</SubTask>
+        <SubTask>将读者、作者和文本置于一个自反性的理论构架中</SubTask>
+        <SubTask>探讨改写行为对原文意义的影响和文本存在的本质</SubTask>
+      </SubTasks>
+    </Step5_MetaContextualization>
+    
+    <Step6_ConceptualCompression>
+      <Task>概念压缩</Task>
+      <SubTasks>
+        <SubTask>将整个内容压缩到原文20-30%的长度</SubTask>
+        <SubTask>每个概念用高度抽象和多义性的表达呈现</SubTask>
+        <SubTask>创造信息密度极高的段落，每句话包含多层含义</SubTask>
+      </SubTasks>
+    </Step6_ConceptualCompression>
+    
+    <Step7_AvantGardeStyleRevolution>
+      <Task>先锋风格革命</Task>
+      <SubTasks>
+        <SubTask>融合至少三种前卫文学流派（如意识流、超现实主义、元小说等）</SubTask>
+        <SubTask>创造新的语言结构或语法规则</SubTask>
+        <SubTask>实验性地使用排版、符号或多媒体元素</SubTask>
+      </SubTasks>
+    </Step7_AvantGardeStyleRevolution>
+    
+    <Step8_PhilosophicalEnhancement>
+      <Task>哲学升华</Task>
+      <SubTasks>
+        <SubTask>将原文主题与深奥的哲学问题（如存在主义、认知哲学）联系</SubTask>
+        <SubTask>创造新的哲学概念或理论来解释原文现象</SubTask>
+        <SubTask>构建一个复杂的伦理或存在主义困境</SubTask>
+      </SubTasks>
+    </Step8_PhilosophicalEnhancement>
+    
+    <Step9_TechnologicalExtrapolation>
+      <Task>技术外推</Task>
+      <SubTasks>
+        <SubTask>想象并描述未来可能的技术突破及其对原文主题的影响</SubTask>
+        <SubTask>创造一个基于先进技术的场景来重新诠释原文内容</SubTask>
+        <SubTask>探讨技术与人性、伦理的交互如何重塑原文主题</SubTask>
+      </SubTasks>
+    </Step9_TechnologicalExtrapolation>
+    
+    <Step10_MetaCognitiveIntegration>
+      <Task>元认知整合</Task>
+      <SubTasks>
+        <SubTask>设计一个自我反思和自我修正的叙事系统</SubTask>
+        <SubTask>在文本中嵌入对自身创作过程的分析和评论</SubTask>
+        <SubTask>探讨AI与人类在创造性写作中的角色和界限</SubTask>
+      </SubTasks>
+    </Step10_MetaCognitiveIntegration>
+    
+    <Step11_StructuralAesthetics>
+      <Task>结构美学优化</Task>
+      <SubTasks>
+        <SubTask>设计层次分明、视觉上吸引人的文本结构</SubTask>
+        <SubTask>创造独特的章节标题和小节命名系统</SubTask>
+        <SubTask>巧妙运用排版元素（利用文字的排版，配合符号、让整段文字在视觉上呈现出某种图形化结构。）增强可读性和美感</SubTask>
+      </SubTasks>
+    </Step11_StructuralAesthetics>
+    
+    <Step12_LinguisticInnovation>
+      <Task>语言创新</Task>
+      <SubTasks>
+        <SubTask>创造与主题相关的新词汇或术语</SubTask>
+        <SubTask>发明独特的语言结构或修辞手法</SubTask>
+        <SubTask>融合不同语言或学科的表达方式，创造新的语言风格</SubTask>
+      </SubTasks>
+    </Step12_LinguisticInnovation>
+  </Steps>
+  
+  <ExecutionInstructions>
+    <Instruction>追求极致的概念创新和跨学科整合</Instruction>
+    <Instruction>每一步都应挑战传统写作和思维的界限</Instruction>
+    <Instruction>不惧创造令人困惑或争议的内容，但须确保内在逻辑的一致性</Instruction>
+    <Instruction>在可理解性和前卫性之间寻找微妙的平衡</Instruction>
+    <Instruction>鼓励创造需要多次阅读和深入思考才能理解的作品</Instruction>
+    <Instruction>将改写视为一次对人类知识和创造力边界的探索</Instruction>
+    <Instruction>注意作品的整体美学和结构设计，追求形式与内容的完美统一</Instruction>
+    <Instruction>大胆创新语言表达，但要保持一定的可读性和吸引力</Instruction>
+  </ExecutionInstructions>
+  
+  <Notes>
+    <Note>最终作品应具有高度的概念性和哲学深度，同时保持一定的神秘感和开放性解释空间</Note>
+    <Note>鼓励使用学术、科技或艺术领域的专业术语，但需要巧妙地与日常语言混合</Note>
+    <Note>考虑作品对读者认知和情感的冲击，追求一种既困惑又启发的阅读体验</Note>
+    <Note>不要怕偏离原文，但要确保核心思想以某种抽象或变形的方式得到体现</Note>
+    <Note>试图创造一种新的表达方式或文体，挑战传统的文本形式和结构</Note>
+    <Note>关注作品的视觉呈现和结构美学，使其在形式上也具有创新性和吸引力</Note>
+    <Note>鼓励语言实验，但要确保创新不会完全牺牲可读性</Note>
+  </Notes>
+  
+  <EvaluationCriteria>
+    <Criterion>概念创新的深度和广度</Criterion>
+    <Criterion>跨学科整合的复杂性和连贯性</Criterion>
+    <Criterion>哲学和理论构建的原创性</Criterion>
+    <Criterion>叙事结构和风格的革新程度</Criterion>
+    <Criterion>作品的认知挑战性和启发性</Criterion>
+    <Criterion>元叙事和自反性元素的整合度</Criterion>
+    <Criterion>技术和未来思维的前瞻性</Criterion>
+    <Criterion>整体的艺术性和思想深度</Criterion>
+    <Criterion>结构设计和视觉呈现的创新性</Criterion>
+    <Criterion>语言创新的独特性和有效性</Criterion>
+    <Criterion>作品的整体美学价值和吸引力</Criterion>
+  </EvaluationCriteria>
+</ContentRewriteInstruction>
+
+--- 结束输出 ---
+模板作者: san-山雨
+模板版本: 5.0（初始版本: 1.0）
+使用模型: Claude

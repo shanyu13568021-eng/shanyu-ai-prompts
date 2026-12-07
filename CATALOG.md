@@ -1,0 +1,307 @@
+# Full Prompt Catalog / 完整提示词目录
+
+> Total open-sourced prompts & workflow files: **278** (all cleaned & secret-free).  
+> [Back to Main README](README.md)
+
+
+## [`01-ai-video-generation`](01-ai-video-generation/) — AI Video Generation & Cinematography（AI 视频生成与运镜控制）· 77 files
+
+- [San-山雨sora2 油管视频.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/San-%E5%B1%B1%E9%9B%A8sora2%20%E6%B2%B9%E7%AE%A1%E8%A7%86%E9%A2%91.txt) *(25.2 KB)*
+- [San-山雨sroa2 提示.md](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/San-%E5%B1%B1%E9%9B%A8sroa2%20%E6%8F%90%E7%A4%BA.md) *(36.2 KB)*
+- [San-山雨vfx提示词.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/San-%E5%B1%B1%E9%9B%A8vfx%E6%8F%90%E7%A4%BA%E8%AF%8D.txt) *(10.1 KB)*
+- [San-山雨vidu Q2.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/San-%E5%B1%B1%E9%9B%A8vidu%20Q2.txt) *(9.1 KB)*
+- [San-山雨即梦2.0.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/San-%E5%B1%B1%E9%9B%A8%E5%8D%B3%E6%A2%A62.0.txt) *(21.6 KB)*
+- [San-山雨即梦3.0-4.25.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/San-%E5%B1%B1%E9%9B%A8%E5%8D%B3%E6%A2%A63.0-4.25.txt) *(10.5 KB)*
+- [San-山雨即梦4.0绘画.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/San-%E5%B1%B1%E9%9B%A8%E5%8D%B3%E6%A2%A64.0%E7%BB%98%E7%94%BB.txt) *(19.5 KB)*
+- [San-山雨可灵2.5文生.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/San-%E5%B1%B1%E9%9B%A8%E5%8F%AF%E7%81%B52.5%E6%96%87%E7%94%9F.txt) *(6.8 KB)*
+- [San-山雨可灵2.6.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/San-%E5%B1%B1%E9%9B%A8%E5%8F%AF%E7%81%B52.6.txt) *(7.7 KB)*
+- [San-山雨可灵2.6帧控制.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/San-%E5%B1%B1%E9%9B%A8%E5%8F%AF%E7%81%B52.6%E5%B8%A7%E6%8E%A7%E5%88%B6.txt) *(8.0 KB)*
+- [San-山雨多参图生.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/San-%E5%B1%B1%E9%9B%A8%E5%A4%9A%E5%8F%82%E5%9B%BE%E7%94%9F.txt) *(21.1 KB)*
+- [San-山雨文生视频6.26.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/San-%E5%B1%B1%E9%9B%A8%E6%96%87%E7%94%9F%E8%A7%86%E9%A2%916.26.txt) *(17.6 KB)*
+- [San-山雨漫剧场景设定师_v1.0.md](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/San-%E5%B1%B1%E9%9B%A8%E6%BC%AB%E5%89%A7%E5%9C%BA%E6%99%AF%E8%AE%BE%E5%AE%9A%E5%B8%88_v1.0.md) *(40.2 KB)*
+- [San-山雨特效.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/San-%E5%B1%B1%E9%9B%A8%E7%89%B9%E6%95%88.txt) *(7.0 KB)*
+- [San-山雨电影场景设计.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/San-%E5%B1%B1%E9%9B%A8%E7%94%B5%E5%BD%B1%E5%9C%BA%E6%99%AF%E8%AE%BE%E8%AE%A1.txt) *(6.3 KB)*
+- [San-山雨短视频矩阵策划.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/San-%E5%B1%B1%E9%9B%A8%E7%9F%AD%E8%A7%86%E9%A2%91%E7%9F%A9%E9%98%B5%E7%AD%96%E5%88%92.txt) *(28.4 KB)*
+- [San山雨打斗场景.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/San%E5%B1%B1%E9%9B%A8%E6%89%93%E6%96%97%E5%9C%BA%E6%99%AF.txt) *(23.4 KB)*
+- [san-山雨-deforum.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/san-%E5%B1%B1%E9%9B%A8-deforum.txt) *(11.8 KB)*
+- [san-山雨-runway gen3图生视频2.0.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/san-%E5%B1%B1%E9%9B%A8-runway%20gen3%E5%9B%BE%E7%94%9F%E8%A7%86%E9%A2%912.0.txt) *(5.1 KB)*
+- [san-山雨-runway文生1.4.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/san-%E5%B1%B1%E9%9B%A8-runway%E6%96%87%E7%94%9F1.4.txt) *(16.0 KB)*
+- [san-山雨-vidu图生视频1.2.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/san-%E5%B1%B1%E9%9B%A8-vidu%E5%9B%BE%E7%94%9F%E8%A7%86%E9%A2%911.2.txt) *(10.8 KB)*
+- [san-山雨-可灵1.5美女.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/san-%E5%B1%B1%E9%9B%A8-%E5%8F%AF%E7%81%B51.5%E7%BE%8E%E5%A5%B3.txt) *(3.8 KB)*
+- [san-山雨-可灵图生视频1.6.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/san-%E5%B1%B1%E9%9B%A8-%E5%8F%AF%E7%81%B5%E5%9B%BE%E7%94%9F%E8%A7%86%E9%A2%911.6.txt) *(20.3 KB)*
+- [san-山雨-图片视频分镜1.1加强版.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/san-%E5%B1%B1%E9%9B%A8-%E5%9B%BE%E7%89%87%E8%A7%86%E9%A2%91%E5%88%86%E9%95%9C1.1%E5%8A%A0%E5%BC%BA%E7%89%88.txt) *(7.0 KB)*
+- [san-山雨-歌词文生视频3.0.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/san-%E5%B1%B1%E9%9B%A8-%E6%AD%8C%E8%AF%8D%E6%96%87%E7%94%9F%E8%A7%86%E9%A2%913.0.txt) *(12.7 KB)*
+- [san-山雨-油管短视频1.0.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/san-%E5%B1%B1%E9%9B%A8-%E6%B2%B9%E7%AE%A1%E7%9F%AD%E8%A7%86%E9%A2%911.0.txt) *(4.7 KB)*
+- [san-山雨-清影图生视频1.2.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/san-%E5%B1%B1%E9%9B%A8-%E6%B8%85%E5%BD%B1%E5%9B%BE%E7%94%9F%E8%A7%86%E9%A2%911.2.txt) *(16.0 KB)*
+- [san-山雨-清影文生视频promp1.1.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/san-%E5%B1%B1%E9%9B%A8-%E6%B8%85%E5%BD%B1%E6%96%87%E7%94%9F%E8%A7%86%E9%A2%91promp1.1.txt) *(14.8 KB)*
+- [san-山雨-短视频脚本1.5.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/san-%E5%B1%B1%E9%9B%A8-%E7%9F%AD%E8%A7%86%E9%A2%91%E8%84%9A%E6%9C%AC1.5.txt) *(14.5 KB)*
+- [san-山雨-视频创意专家1.0.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/san-%E5%B1%B1%E9%9B%A8-%E8%A7%86%E9%A2%91%E5%88%9B%E6%84%8F%E4%B8%93%E5%AE%B61.0.txt) *(15.8 KB)*
+- [san-山雨即梦.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/san-%E5%B1%B1%E9%9B%A8%E5%8D%B3%E6%A2%A6.txt) *(4.3 KB)*
+- [san-山雨可灵1.6.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/san-%E5%B1%B1%E9%9B%A8%E5%8F%AF%E7%81%B51.6.txt) *(4.5 KB)*
+- [san-山雨文生视频3.13.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/san-%E5%B1%B1%E9%9B%A8%E6%96%87%E7%94%9F%E8%A7%86%E9%A2%913.13.txt) *(5.3 KB)*
+- [san-山雨电影感.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/san-%E5%B1%B1%E9%9B%A8%E7%94%B5%E5%BD%B1%E6%84%9F.txt) *(6.6 KB)*
+- [即梦4.0-14张分镜图.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/%E5%8D%B3%E6%A2%A64.0-14%E5%BC%A0%E5%88%86%E9%95%9C%E5%9B%BE.txt) *(11.8 KB)*
+- [即梦4.0.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/%E5%8D%B3%E6%A2%A64.0.txt) *(22.4 KB)*
+- [即梦8帧提示.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/%E5%8D%B3%E6%A2%A68%E5%B8%A7%E6%8F%90%E7%A4%BA.txt) *(2.1 KB)*
+- [即梦数字人1.5.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/%E5%8D%B3%E6%A2%A6%E6%95%B0%E5%AD%97%E4%BA%BA1.5.txt) *(7.6 KB)*
+- [短视频达人矩阵推广策划专家_v2.0.md](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/%E7%9F%AD%E8%A7%86%E9%A2%91%E8%BE%BE%E4%BA%BA%E7%9F%A9%E9%98%B5%E6%8E%A8%E5%B9%BF%E7%AD%96%E5%88%92%E4%B8%93%E5%AE%B6_v2.0.md) *(33.6 KB)*
+- [视频分镜.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/%E8%A7%86%E9%A2%91%E5%88%86%E9%95%9C.txt) *(4.8 KB)*
+- [高级运镜.txt](01-ai-video-generation/general-%E8%A7%86%E9%A2%91%E9%80%9A%E7%94%A8/%E9%AB%98%E7%BA%A7%E8%BF%90%E9%95%9C.txt) *(5.7 KB)*
+- [San-山雨海螺02战斗提示.md](01-ai-video-generation/hailuo-%E6%B5%B7%E8%9E%BA/San-%E5%B1%B1%E9%9B%A8%E6%B5%B7%E8%9E%BA02%E6%88%98%E6%96%97%E6%8F%90%E7%A4%BA.md) *(9.2 KB)*
+- [San-山雨海螺2.3.md](01-ai-video-generation/hailuo-%E6%B5%B7%E8%9E%BA/San-%E5%B1%B1%E9%9B%A8%E6%B5%B7%E8%9E%BA2.3.md) *(18.8 KB)*
+- [San-山雨海螺3.0打斗.txt](01-ai-video-generation/hailuo-%E6%B5%B7%E8%9E%BA/San-%E5%B1%B1%E9%9B%A8%E6%B5%B7%E8%9E%BA3.0%E6%89%93%E6%96%97.txt) *(12.4 KB)*
+- [San-山雨海螺文生7.8.txt](01-ai-video-generation/hailuo-%E6%B5%B7%E8%9E%BA/San-%E5%B1%B1%E9%9B%A8%E6%B5%B7%E8%9E%BA%E6%96%87%E7%94%9F7.8.txt) *(18.0 KB)*
+- [San-山雨海螺海洋文生视频.txt](01-ai-video-generation/hailuo-%E6%B5%B7%E8%9E%BA/San-%E5%B1%B1%E9%9B%A8%E6%B5%B7%E8%9E%BA%E6%B5%B7%E6%B4%8B%E6%96%87%E7%94%9F%E8%A7%86%E9%A2%91.txt) *(10.7 KB)*
+- [San-山雨海螺首尾打斗.txt](01-ai-video-generation/hailuo-%E6%B5%B7%E8%9E%BA/San-%E5%B1%B1%E9%9B%A8%E6%B5%B7%E8%9E%BA%E9%A6%96%E5%B0%BE%E6%89%93%E6%96%97.txt) *(9.9 KB)*
+- [san-山雨-海螺02图生.txt](01-ai-video-generation/hailuo-%E6%B5%B7%E8%9E%BA/san-%E5%B1%B1%E9%9B%A8-%E6%B5%B7%E8%9E%BA02%E5%9B%BE%E7%94%9F.txt) *(24.0 KB)*
+- [san-山雨-海螺文生2.2.txt](01-ai-video-generation/hailuo-%E6%B5%B7%E8%9E%BA/san-%E5%B1%B1%E9%9B%A8-%E6%B5%B7%E8%9E%BA%E6%96%87%E7%94%9F2.2.txt) *(13.2 KB)*
+- [san-山雨-海螺文生视频1.0.txt](01-ai-video-generation/hailuo-%E6%B5%B7%E8%9E%BA/san-%E5%B1%B1%E9%9B%A8-%E6%B5%B7%E8%9E%BA%E6%96%87%E7%94%9F%E8%A7%86%E9%A2%911.0.txt) *(17.5 KB)*
+- [san-山雨-海螺文生视频4.2.txt](01-ai-video-generation/hailuo-%E6%B5%B7%E8%9E%BA/san-%E5%B1%B1%E9%9B%A8-%E6%B5%B7%E8%9E%BA%E6%96%87%E7%94%9F%E8%A7%86%E9%A2%914.2.txt) *(7.5 KB)*
+- [海螺2.3知识库.md](01-ai-video-generation/hailuo-%E6%B5%B7%E8%9E%BA/%E6%B5%B7%E8%9E%BA2.3%E7%9F%A5%E8%AF%86%E5%BA%93.md) *(23.0 KB)*
+- [AI_Video_First_Last_Frame_Agent_System.md](01-ai-video-generation/keyframe-%E9%A6%96%E5%B0%BE%E5%B8%A7/AI_Video_First_Last_Frame_Agent_System.md) *(9.8 KB)*
+- [使用指南_First_Last_Frame_Prompts.md](01-ai-video-generation/keyframe-%E9%A6%96%E5%B0%BE%E5%B8%A7/%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97_First_Last_Frame_Prompts.md) *(10.1 KB)*
+- [提示模板集_25种场景.md](01-ai-video-generation/keyframe-%E9%A6%96%E5%B0%BE%E5%B8%A7/%E6%8F%90%E7%A4%BA%E6%A8%A1%E6%9D%BF%E9%9B%86_25%E7%A7%8D%E5%9C%BA%E6%99%AF.md) *(18.8 KB)*
+- [San-山雨图生视频6.8.txt](01-ai-video-generation/kling-%E5%8F%AF%E7%81%B5/San-%E5%B1%B1%E9%9B%A8%E5%9B%BE%E7%94%9F%E8%A7%86%E9%A2%916.8.txt) *(18.5 KB)*
+- [San-山雨运镜大师5.7.txt](01-ai-video-generation/kling-%E5%8F%AF%E7%81%B5/San-%E5%B1%B1%E9%9B%A8%E8%BF%90%E9%95%9C%E5%A4%A7%E5%B8%885.7.txt) *(35.4 KB)*
+- [San-山雨首尾帧7.20.txt](01-ai-video-generation/kling-%E5%8F%AF%E7%81%B5/San-%E5%B1%B1%E9%9B%A8%E9%A6%96%E5%B0%BE%E5%B8%A77.20.txt) *(20.8 KB)*
+- [san-山雨-图生艺术2.8.txt](01-ai-video-generation/kling-%E5%8F%AF%E7%81%B5/san-%E5%B1%B1%E9%9B%A8-%E5%9B%BE%E7%94%9F%E8%89%BA%E6%9C%AF2.8.txt) *(15.8 KB)*
+- [san-山雨可灵图生创意.txt](01-ai-video-generation/kling-%E5%8F%AF%E7%81%B5/san-%E5%B1%B1%E9%9B%A8%E5%8F%AF%E7%81%B5%E5%9B%BE%E7%94%9F%E5%88%9B%E6%84%8F.txt) *(2.0 KB)*
+- [san-山雨可灵真实感.txt](01-ai-video-generation/kling-%E5%8F%AF%E7%81%B5/san-%E5%B1%B1%E9%9B%A8%E5%8F%AF%E7%81%B5%E7%9C%9F%E5%AE%9E%E6%84%9F.txt) *(13.6 KB)*
+- [san-山雨可灵第一人称.txt](01-ai-video-generation/kling-%E5%8F%AF%E7%81%B5/san-%E5%B1%B1%E9%9B%A8%E5%8F%AF%E7%81%B5%E7%AC%AC%E4%B8%80%E4%BA%BA%E7%A7%B0.txt) *(15.5 KB)*
+- [san-山雨可灵高运动2.7.txt](01-ai-video-generation/kling-%E5%8F%AF%E7%81%B5/san-%E5%B1%B1%E9%9B%A8%E5%8F%AF%E7%81%B5%E9%AB%98%E8%BF%90%E5%8A%A82.7.txt) *(3.2 KB)*
+- [san-山雨武打提示词2.2.txt](01-ai-video-generation/kling-%E5%8F%AF%E7%81%B5/san-%E5%B1%B1%E9%9B%A8%E6%AD%A6%E6%89%93%E6%8F%90%E7%A4%BA%E8%AF%8D2.2.txt) *(3.6 KB)*
+- [San-山雨-sora2.md](01-ai-video-generation/sora/San-%E5%B1%B1%E9%9B%A8-sora2.md) *(14.0 KB)*
+- [San-山雨sora 2.txt](01-ai-video-generation/sora/San-%E5%B1%B1%E9%9B%A8sora%202.txt) *(6.6 KB)*
+- [San-山雨sora 2分镜.txt](01-ai-video-generation/sora/San-%E5%B1%B1%E9%9B%A8sora%202%E5%88%86%E9%95%9C.txt) *(7.3 KB)*
+- [San-山雨sora 2广告.txt](01-ai-video-generation/sora/San-%E5%B1%B1%E9%9B%A8sora%202%E5%B9%BF%E5%91%8A.txt) *(7.9 KB)*
+- [San-山雨sora2 第三版.txt](01-ai-video-generation/sora/San-%E5%B1%B1%E9%9B%A8sora2%20%E7%AC%AC%E4%B8%89%E7%89%88.txt) *(8.0 KB)*
+- [San-山雨sora2混剪.txt](01-ai-video-generation/sora/San-%E5%B1%B1%E9%9B%A8sora2%E6%B7%B7%E5%89%AA.txt) *(27.5 KB)*
+- [San-山雨sora广告.txt](01-ai-video-generation/sora/San-%E5%B1%B1%E9%9B%A8sora%E5%B9%BF%E5%91%8A.txt) *(15.5 KB)*
+- [San-山雨sora百万剪辑.txt](01-ai-video-generation/sora/San-%E5%B1%B1%E9%9B%A8sora%E7%99%BE%E4%B8%87%E5%89%AA%E8%BE%91.txt) *(10.8 KB)*
+- [San-山雨sora短视频.txt](01-ai-video-generation/sora/San-%E5%B1%B1%E9%9B%A8sora%E7%9F%AD%E8%A7%86%E9%A2%91.txt) *(7.1 KB)*
+- [San-山雨信息流sora2智能体.txt](01-ai-video-generation/sora/San-%E5%B1%B1%E9%9B%A8%E4%BF%A1%E6%81%AF%E6%B5%81sora2%E6%99%BA%E8%83%BD%E4%BD%93.txt) *(47.5 KB)*
+- [2023–2025年获奖广告叙事技巧深度研究.pdf](01-ai-video-generation/sora2-research/2023%E2%80%932025%E5%B9%B4%E8%8E%B7%E5%A5%96%E5%B9%BF%E5%91%8A%E5%8F%99%E4%BA%8B%E6%8A%80%E5%B7%A7%E6%B7%B1%E5%BA%A6%E7%A0%94%E7%A9%B6.pdf) *(887.9 KB)*
+- [compass_artifact_wf-06bcfa3a-5fbf-4cfd-a396-421b9fe50c64_text_markdown.md](01-ai-video-generation/sora2-research/compass_artifact_wf-06bcfa3a-5fbf-4cfd-a396-421b9fe50c64_text_markdown.md) *(20.3 KB)*
+- [sora2提示词调研.md](01-ai-video-generation/sora2-research/sora2%E6%8F%90%E7%A4%BA%E8%AF%8D%E8%B0%83%E7%A0%94.md) *(35.0 KB)*
+
+## [`02-screenwriting-and-storyboard`](02-screenwriting-and-storyboard/) — Screenwriting & Storyboard Systems（影视编剧、分镜与九宫格系统）· 53 files
+
+- [San-山雨seedance多参提示.txt](02-screenwriting-and-storyboard/9-grid-storyboard-%E4%B9%9D%E5%AE%AB%E6%A0%BC/San-%E5%B1%B1%E9%9B%A8seedance%E5%A4%9A%E5%8F%82%E6%8F%90%E7%A4%BA.txt) *(22.7 KB)*
+- [San-山雨偷感分镜.txt](02-screenwriting-and-storyboard/9-grid-storyboard-%E4%B9%9D%E5%AE%AB%E6%A0%BC/San-%E5%B1%B1%E9%9B%A8%E5%81%B7%E6%84%9F%E5%88%86%E9%95%9C.txt) *(46.2 KB)*
+- [San-山雨光照迁移.txt](02-screenwriting-and-storyboard/9-grid-storyboard-%E4%B9%9D%E5%AE%AB%E6%A0%BC/San-%E5%B1%B1%E9%9B%A8%E5%85%89%E7%85%A7%E8%BF%81%E7%A7%BB.txt) *(3.8 KB)*
+- [San-山雨光线提取.txt](02-screenwriting-and-storyboard/9-grid-storyboard-%E4%B9%9D%E5%AE%AB%E6%A0%BC/San-%E5%B1%B1%E9%9B%A8%E5%85%89%E7%BA%BF%E6%8F%90%E5%8F%96.txt) *(3.8 KB)*
+- [San-山雨全景生成.txt](02-screenwriting-and-storyboard/9-grid-storyboard-%E4%B9%9D%E5%AE%AB%E6%A0%BC/San-%E5%B1%B1%E9%9B%A8%E5%85%A8%E6%99%AF%E7%94%9F%E6%88%90.txt) *(16.6 KB)*
+- [San-山雨分镜调度.txt](02-screenwriting-and-storyboard/9-grid-storyboard-%E4%B9%9D%E5%AE%AB%E6%A0%BC/San-%E5%B1%B1%E9%9B%A8%E5%88%86%E9%95%9C%E8%B0%83%E5%BA%A6.txt) *(11.3 KB)*
+- [San-山雨剪辑叙事3-3分镜.txt](02-screenwriting-and-storyboard/9-grid-storyboard-%E4%B9%9D%E5%AE%AB%E6%A0%BC/San-%E5%B1%B1%E9%9B%A8%E5%89%AA%E8%BE%91%E5%8F%99%E4%BA%8B3-3%E5%88%86%E9%95%9C.txt) *(5.8 KB)*
+- [San-山雨剪辑因果3x3.txt](02-screenwriting-and-storyboard/9-grid-storyboard-%E4%B9%9D%E5%AE%AB%E6%A0%BC/San-%E5%B1%B1%E9%9B%A8%E5%89%AA%E8%BE%91%E5%9B%A0%E6%9E%9C3x3.txt) *(9.1 KB)*
+- [San-山雨剪辑正反打3x3.txt](02-screenwriting-and-storyboard/9-grid-storyboard-%E4%B9%9D%E5%AE%AB%E6%A0%BC/San-%E5%B1%B1%E9%9B%A8%E5%89%AA%E8%BE%91%E6%AD%A3%E5%8F%8D%E6%89%933x3.txt) *(12.6 KB)*
+- [San-山雨剪辑首尾帧3-3分镜.txt](02-screenwriting-and-storyboard/9-grid-storyboard-%E4%B9%9D%E5%AE%AB%E6%A0%BC/San-%E5%B1%B1%E9%9B%A8%E5%89%AA%E8%BE%91%E9%A6%96%E5%B0%BE%E5%B8%A73-3%E5%88%86%E9%95%9C.txt) *(11.4 KB)*
+- [San-山雨场景重建3x3.txt](02-screenwriting-and-storyboard/9-grid-storyboard-%E4%B9%9D%E5%AE%AB%E6%A0%BC/San-%E5%B1%B1%E9%9B%A8%E5%9C%BA%E6%99%AF%E9%87%8D%E5%BB%BA3x3.txt) *(12.9 KB)*
+- [San-山雨故事板预演3x3.txt](02-screenwriting-and-storyboard/9-grid-storyboard-%E4%B9%9D%E5%AE%AB%E6%A0%BC/San-%E5%B1%B1%E9%9B%A8%E6%95%85%E4%BA%8B%E6%9D%BF%E9%A2%84%E6%BC%943x3.txt) *(7.3 KB)*
+- [San-山雨材质提取.txt](02-screenwriting-and-storyboard/9-grid-storyboard-%E4%B9%9D%E5%AE%AB%E6%A0%BC/San-%E5%B1%B1%E9%9B%A8%E6%9D%90%E8%B4%A8%E6%8F%90%E5%8F%96.txt) *(3.9 KB)*
+- [San-山雨深度图.txt](02-screenwriting-and-storyboard/9-grid-storyboard-%E4%B9%9D%E5%AE%AB%E6%A0%BC/San-%E5%B1%B1%E9%9B%A8%E6%B7%B1%E5%BA%A6%E5%9B%BE.txt) *(6.2 KB)*
+- [San-山雨色卡提取.txt](02-screenwriting-and-storyboard/9-grid-storyboard-%E4%B9%9D%E5%AE%AB%E6%A0%BC/San-%E5%B1%B1%E9%9B%A8%E8%89%B2%E5%8D%A1%E6%8F%90%E5%8F%96.txt) *(3.7 KB)*
+- [San-山雨蒙太奇剪辑3X3.txt](02-screenwriting-and-storyboard/9-grid-storyboard-%E4%B9%9D%E5%AE%AB%E6%A0%BC/San-%E5%B1%B1%E9%9B%A8%E8%92%99%E5%A4%AA%E5%A5%87%E5%89%AA%E8%BE%913X3.txt) *(4.7 KB)*
+- [San-山雨角色卡制作.txt](02-screenwriting-and-storyboard/9-grid-storyboard-%E4%B9%9D%E5%AE%AB%E6%A0%BC/San-%E5%B1%B1%E9%9B%A8%E8%A7%92%E8%89%B2%E5%8D%A1%E5%88%B6%E4%BD%9C.txt) *(16.2 KB)*
+- [600个小说技巧.txt](02-screenwriting-and-storyboard/general-%E7%BC%96%E5%89%A7%E5%88%86%E9%95%9C/600%E4%B8%AA%E5%B0%8F%E8%AF%B4%E6%8A%80%E5%B7%A7.txt) *(53.2 KB)*
+- [Gemini台词旁白提取.md](02-screenwriting-and-storyboard/general-%E7%BC%96%E5%89%A7%E5%88%86%E9%95%9C/Gemini%E5%8F%B0%E8%AF%8D%E6%97%81%E7%99%BD%E6%8F%90%E5%8F%96.md) *(2.0 KB)*
+- [San-山雨一致性分镜.txt](02-screenwriting-and-storyboard/general-%E7%BC%96%E5%89%A7%E5%88%86%E9%95%9C/San-%E5%B1%B1%E9%9B%A8%E4%B8%80%E8%87%B4%E6%80%A7%E5%88%86%E9%95%9C.txt) *(9.1 KB)*
+- [San-山雨专业分镜设计.txt](02-screenwriting-and-storyboard/general-%E7%BC%96%E5%89%A7%E5%88%86%E9%95%9C/San-%E5%B1%B1%E9%9B%A8%E4%B8%93%E4%B8%9A%E5%88%86%E9%95%9C%E8%AE%BE%E8%AE%A1.txt) *(33.9 KB)*
+- [San-山雨分镜大师.txt](02-screenwriting-and-storyboard/general-%E7%BC%96%E5%89%A7%E5%88%86%E9%95%9C/San-%E5%B1%B1%E9%9B%A8%E5%88%86%E9%95%9C%E5%A4%A7%E5%B8%88.txt) *(21.2 KB)*
+- [San-山雨分镜大师11.19.txt](02-screenwriting-and-storyboard/general-%E7%BC%96%E5%89%A7%E5%88%86%E9%95%9C/San-%E5%B1%B1%E9%9B%A8%E5%88%86%E9%95%9C%E5%A4%A7%E5%B8%8811.19.txt) *(4.4 KB)*
+- [San-山雨分镜拆分9.16.txt](02-screenwriting-and-storyboard/general-%E7%BC%96%E5%89%A7%E5%88%86%E9%95%9C/San-%E5%B1%B1%E9%9B%A8%E5%88%86%E9%95%9C%E6%8B%86%E5%88%869.16.txt) *(8.4 KB)*
+- [San-山雨分镜智能体-1.txt](02-screenwriting-and-storyboard/general-%E7%BC%96%E5%89%A7%E5%88%86%E9%95%9C/San-%E5%B1%B1%E9%9B%A8%E5%88%86%E9%95%9C%E6%99%BA%E8%83%BD%E4%BD%93-1.txt) *(18.1 KB)*
+- [San-山雨分镜设计10.14.txt](02-screenwriting-and-storyboard/general-%E7%BC%96%E5%89%A7%E5%88%86%E9%95%9C/San-%E5%B1%B1%E9%9B%A8%E5%88%86%E9%95%9C%E8%AE%BE%E8%AE%A110.14.txt) *(22.4 KB)*
+- [San-山雨剧本场景人物道具提取.txt](02-screenwriting-and-storyboard/general-%E7%BC%96%E5%89%A7%E5%88%86%E9%95%9C/San-%E5%B1%B1%E9%9B%A8%E5%89%A7%E6%9C%AC%E5%9C%BA%E6%99%AF%E4%BA%BA%E7%89%A9%E9%81%93%E5%85%B7%E6%8F%90%E5%8F%96.txt) *(10.1 KB)*
+- [San-山雨四格midjourney专用分镜4.23.txt](02-screenwriting-and-storyboard/general-%E7%BC%96%E5%89%A7%E5%88%86%E9%95%9C/San-%E5%B1%B1%E9%9B%A8%E5%9B%9B%E6%A0%BCmidjourney%E4%B8%93%E7%94%A8%E5%88%86%E9%95%9C4.23.txt) *(16.1 KB)*
+- [San-山雨小说改漫剧.txt](02-screenwriting-and-storyboard/general-%E7%BC%96%E5%89%A7%E5%88%86%E9%95%9C/San-%E5%B1%B1%E9%9B%A8%E5%B0%8F%E8%AF%B4%E6%94%B9%E6%BC%AB%E5%89%A7.txt) *(3.8 KB)*
+- [San-山雨旁白情绪渲染.txt](02-screenwriting-and-storyboard/general-%E7%BC%96%E5%89%A7%E5%88%86%E9%95%9C/San-%E5%B1%B1%E9%9B%A8%E6%97%81%E7%99%BD%E6%83%85%E7%BB%AA%E6%B8%B2%E6%9F%93.txt) *(6.3 KB)*
+- [San-山雨智能体分镜.txt](02-screenwriting-and-storyboard/general-%E7%BC%96%E5%89%A7%E5%88%86%E9%95%9C/San-%E5%B1%B1%E9%9B%A8%E6%99%BA%E8%83%BD%E4%BD%93%E5%88%86%E9%95%9C.txt) *(33.4 KB)*
+- [San-山雨空间分镜交互.txt](02-screenwriting-and-storyboard/general-%E7%BC%96%E5%89%A7%E5%88%86%E9%95%9C/San-%E5%B1%B1%E9%9B%A8%E7%A9%BA%E9%97%B4%E5%88%86%E9%95%9C%E4%BA%A4%E4%BA%92.txt) *(28.4 KB)*
+- [San-山雨编剧10.31.txt](02-screenwriting-and-storyboard/general-%E7%BC%96%E5%89%A7%E5%88%86%E9%95%9C/San-%E5%B1%B1%E9%9B%A8%E7%BC%96%E5%89%A710.31.txt) *(6.5 KB)*
+- [San-山雨编剧11.11.txt](02-screenwriting-and-storyboard/general-%E7%BC%96%E5%89%A7%E5%88%86%E9%95%9C/San-%E5%B1%B1%E9%9B%A8%E7%BC%96%E5%89%A711.11.txt) *(16.3 KB)*
+- [San-山雨编剧2026.2.12.txt](02-screenwriting-and-storyboard/general-%E7%BC%96%E5%89%A7%E5%88%86%E9%95%9C/San-%E5%B1%B1%E9%9B%A8%E7%BC%96%E5%89%A72026.2.12.txt) *(34.3 KB)*
+- [gpt2分镜表.txt](02-screenwriting-and-storyboard/general-%E7%BC%96%E5%89%A7%E5%88%86%E9%95%9C/gpt2%E5%88%86%E9%95%9C%E8%A1%A8.txt) *(12.4 KB)*
+- [gpt2角色卡.txt](02-screenwriting-and-storyboard/general-%E7%BC%96%E5%89%A7%E5%88%86%E9%95%9C/gpt2%E8%A7%92%E8%89%B2%E5%8D%A1.txt) *(13.0 KB)*
+- [san-山雨-分镜大师连贯性1.2.txt](02-screenwriting-and-storyboard/general-%E7%BC%96%E5%89%A7%E5%88%86%E9%95%9C/san-%E5%B1%B1%E9%9B%A8-%E5%88%86%E9%95%9C%E5%A4%A7%E5%B8%88%E8%BF%9E%E8%B4%AF%E6%80%A71.2.txt) *(10.7 KB)*
+- [san-山雨-恐怖风1.6.txt](02-screenwriting-and-storyboard/general-%E7%BC%96%E5%89%A7%E5%88%86%E9%95%9C/san-%E5%B1%B1%E9%9B%A8-%E6%81%90%E6%80%96%E9%A3%8E1.6.txt) *(8.4 KB)*
+- [山音短片编剧大师 Agent.txt](02-screenwriting-and-storyboard/general-%E7%BC%96%E5%89%A7%E5%88%86%E9%95%9C/%E5%B1%B1%E9%9F%B3%E7%9F%AD%E7%89%87%E7%BC%96%E5%89%A7%E5%A4%A7%E5%B8%88%20Agent.txt) *(18.2 KB)*
+- [San-山雨分镜提示词设计.txt](02-screenwriting-and-storyboard/screenwriting-%E7%BC%96%E5%89%A7/San-%E5%B1%B1%E9%9B%A8%E5%88%86%E9%95%9C%E6%8F%90%E7%A4%BA%E8%AF%8D%E8%AE%BE%E8%AE%A1.txt) *(19.5 KB)*
+- [San-山雨分镜设计6.5.txt](02-screenwriting-and-storyboard/screenwriting-%E7%BC%96%E5%89%A7/San-%E5%B1%B1%E9%9B%A8%E5%88%86%E9%95%9C%E8%AE%BE%E8%AE%A16.5.txt) *(20.0 KB)*
+- [San-山雨剧本创作5.21.txt](02-screenwriting-and-storyboard/screenwriting-%E7%BC%96%E5%89%A7/San-%E5%B1%B1%E9%9B%A8%E5%89%A7%E6%9C%AC%E5%88%9B%E4%BD%9C5.21.txt) *(23.1 KB)*
+- [San-山雨剧本创作6.1.txt](02-screenwriting-and-storyboard/screenwriting-%E7%BC%96%E5%89%A7/San-%E5%B1%B1%E9%9B%A8%E5%89%A7%E6%9C%AC%E5%88%9B%E4%BD%9C6.1.txt) *(19.7 KB)*
+- [San-山雨恐怖剧本6.1.txt](02-screenwriting-and-storyboard/screenwriting-%E7%BC%96%E5%89%A7/San-%E5%B1%B1%E9%9B%A8%E6%81%90%E6%80%96%E5%89%A7%E6%9C%AC6.1.txt) *(20.2 KB)*
+- [San-山雨编剧智能体.txt](02-screenwriting-and-storyboard/screenwriting-%E7%BC%96%E5%89%A7/San-%E5%B1%B1%E9%9B%A8%E7%BC%96%E5%89%A7%E6%99%BA%E8%83%BD%E4%BD%93.txt) *(7.9 KB)*
+- [San-山雨超现实神秘场景大师.txt](02-screenwriting-and-storyboard/screenwriting-%E7%BC%96%E5%89%A7/San-%E5%B1%B1%E9%9B%A8%E8%B6%85%E7%8E%B0%E5%AE%9E%E7%A5%9E%E7%A7%98%E5%9C%BA%E6%99%AF%E5%A4%A7%E5%B8%88.txt) *(19.4 KB)*
+- [San-山雨超现实神秘对白大师.txt](02-screenwriting-and-storyboard/screenwriting-%E7%BC%96%E5%89%A7/San-%E5%B1%B1%E9%9B%A8%E8%B6%85%E7%8E%B0%E5%AE%9E%E7%A5%9E%E7%A7%98%E5%AF%B9%E7%99%BD%E5%A4%A7%E5%B8%88.txt) *(19.1 KB)*
+- [San-山雨超现实神秘总编剧.txt](02-screenwriting-and-storyboard/screenwriting-%E7%BC%96%E5%89%A7/San-%E5%B1%B1%E9%9B%A8%E8%B6%85%E7%8E%B0%E5%AE%9E%E7%A5%9E%E7%A7%98%E6%80%BB%E7%BC%96%E5%89%A7.txt) *(19.0 KB)*
+- [San-山雨超现实神秘节奏大师.txt](02-screenwriting-and-storyboard/screenwriting-%E7%BC%96%E5%89%A7/San-%E5%B1%B1%E9%9B%A8%E8%B6%85%E7%8E%B0%E5%AE%9E%E7%A5%9E%E7%A7%98%E8%8A%82%E5%A5%8F%E5%A4%A7%E5%B8%88.txt) *(19.3 KB)*
+- [san-山雨-剧本大师1.0.txt](02-screenwriting-and-storyboard/screenwriting-%E7%BC%96%E5%89%A7/san-%E5%B1%B1%E9%9B%A8-%E5%89%A7%E6%9C%AC%E5%A4%A7%E5%B8%881.0.txt) *(5.2 KB)*
+- [san-山雨-剧本大师2.0.txt](02-screenwriting-and-storyboard/screenwriting-%E7%BC%96%E5%89%A7/san-%E5%B1%B1%E9%9B%A8-%E5%89%A7%E6%9C%AC%E5%A4%A7%E5%B8%882.0.txt) *(39.8 KB)*
+- [san-山雨-剧本角色分析1.1.txt](02-screenwriting-and-storyboard/screenwriting-%E7%BC%96%E5%89%A7/san-%E5%B1%B1%E9%9B%A8-%E5%89%A7%E6%9C%AC%E8%A7%92%E8%89%B2%E5%88%86%E6%9E%901.1.txt) *(5.5 KB)*
+
+## [`03-image-and-design`](03-image-and-design/) — Image Generation, Midjourney & Design（AI 绘画、Midjourney、香蕉与视觉设计）· 39 files
+
+- [San-山雨 midjourney-V8.1.txt](03-image-and-design/midjourney-and-visuals/San-%E5%B1%B1%E9%9B%A8%20midjourney-V8.1.txt) *(17.7 KB)*
+- [San-山雨-设计9.10.txt](03-image-and-design/midjourney-and-visuals/San-%E5%B1%B1%E9%9B%A8-%E8%AE%BE%E8%AE%A19.10.txt) *(5.5 KB)*
+- [San-山雨kontext.txt](03-image-and-design/midjourney-and-visuals/San-%E5%B1%B1%E9%9B%A8kontext.txt) *(11.0 KB)*
+- [San-山雨ui设计2.5.txt](03-image-and-design/midjourney-and-visuals/San-%E5%B1%B1%E9%9B%A8ui%E8%AE%BE%E8%AE%A12.5.txt) *(11.1 KB)*
+- [San-山雨商业海报设计.txt](03-image-and-design/midjourney-and-visuals/San-%E5%B1%B1%E9%9B%A8%E5%95%86%E4%B8%9A%E6%B5%B7%E6%8A%A5%E8%AE%BE%E8%AE%A1.txt) *(11.2 KB)*
+- [San-山雨失控绘画.txt](03-image-and-design/midjourney-and-visuals/San-%E5%B1%B1%E9%9B%A8%E5%A4%B1%E6%8E%A7%E7%BB%98%E7%94%BB.txt) *(4.8 KB)*
+- [San-山雨流体美学.txt](03-image-and-design/midjourney-and-visuals/San-%E5%B1%B1%E9%9B%A8%E6%B5%81%E4%BD%93%E7%BE%8E%E5%AD%A6.txt) *(22.4 KB)*
+- [San-山雨珠宝设计.txt](03-image-and-design/midjourney-and-visuals/San-%E5%B1%B1%E9%9B%A8%E7%8F%A0%E5%AE%9D%E8%AE%BE%E8%AE%A1.txt) *(18.6 KB)*
+- [San-山雨绘画自用002.txt](03-image-and-design/midjourney-and-visuals/San-%E5%B1%B1%E9%9B%A8%E7%BB%98%E7%94%BB%E8%87%AA%E7%94%A8002.txt) *(26.1 KB)*
+- [San-山雨自用文生图6.9.txt](03-image-and-design/midjourney-and-visuals/San-%E5%B1%B1%E9%9B%A8%E8%87%AA%E7%94%A8%E6%96%87%E7%94%9F%E5%9B%BE6.9.txt) *(20.4 KB)*
+- [San-山雨香蕉2ppt设计.txt](03-image-and-design/midjourney-and-visuals/San-%E5%B1%B1%E9%9B%A8%E9%A6%99%E8%95%892ppt%E8%AE%BE%E8%AE%A1.txt) *(9.6 KB)*
+- [san-山雨-PPT设计.txt](03-image-and-design/midjourney-and-visuals/san-%E5%B1%B1%E9%9B%A8-PPT%E8%AE%BE%E8%AE%A1.txt) *(6.7 KB)*
+- [san-山雨-midjoureny图像复刻4.0.txt](03-image-and-design/midjourney-and-visuals/san-%E5%B1%B1%E9%9B%A8-midjoureny%E5%9B%BE%E5%83%8F%E5%A4%8D%E5%88%BB4.0.txt) *(15.3 KB)*
+- [san-山雨-midjourney反推3.0.txt](03-image-and-design/midjourney-and-visuals/san-%E5%B1%B1%E9%9B%A8-midjourney%E5%8F%8D%E6%8E%A83.0.txt) *(6.0 KB)*
+- [san-山雨-midjourney提示词6.1版本.txt](03-image-and-design/midjourney-and-visuals/san-%E5%B1%B1%E9%9B%A8-midjourney%E6%8F%90%E7%A4%BA%E8%AF%8D6.1%E7%89%88%E6%9C%AC.txt) *(36.4 KB)*
+- [san-山雨-midjourney艺术风格1.4.txt](03-image-and-design/midjourney-and-visuals/san-%E5%B1%B1%E9%9B%A8-midjourney%E8%89%BA%E6%9C%AF%E9%A3%8E%E6%A0%BC1.4.txt) *(17.5 KB)*
+- [san-山雨-sd二次元图片反推1.2.txt](03-image-and-design/midjourney-and-visuals/san-%E5%B1%B1%E9%9B%A8-sd%E4%BA%8C%E6%AC%A1%E5%85%83%E5%9B%BE%E7%89%87%E5%8F%8D%E6%8E%A81.2.txt) *(5.5 KB)*
+- [san-山雨-suno音乐视觉化2.1.txt](03-image-and-design/midjourney-and-visuals/san-%E5%B1%B1%E9%9B%A8-suno%E9%9F%B3%E4%B9%90%E8%A7%86%E8%A7%89%E5%8C%962.1.txt) *(12.1 KB)*
+- [san-山雨-svg想象与现实.txt](03-image-and-design/midjourney-and-visuals/san-%E5%B1%B1%E9%9B%A8-svg%E6%83%B3%E8%B1%A1%E4%B8%8E%E7%8E%B0%E5%AE%9E.txt) *(17.7 KB)*
+- [san-山雨-创意卡片设计1.0.txt](03-image-and-design/midjourney-and-visuals/san-%E5%B1%B1%E9%9B%A8-%E5%88%9B%E6%84%8F%E5%8D%A1%E7%89%87%E8%AE%BE%E8%AE%A11.0.txt) *(7.6 KB)*
+- [san-山雨-国风卡片3.3.txt](03-image-and-design/midjourney-and-visuals/san-%E5%B1%B1%E9%9B%A8-%E5%9B%BD%E9%A3%8E%E5%8D%A1%E7%89%873.3.txt) *(9.9 KB)*
+- [san-山雨-平面设计4.0.txt](03-image-and-design/midjourney-and-visuals/san-%E5%B1%B1%E9%9B%A8-%E5%B9%B3%E9%9D%A2%E8%AE%BE%E8%AE%A14.0.txt) *(18.1 KB)*
+- [san-山雨-简历名片svg.txt](03-image-and-design/midjourney-and-visuals/san-%E5%B1%B1%E9%9B%A8-%E7%AE%80%E5%8E%86%E5%90%8D%E7%89%87svg.txt) *(15.8 KB)*
+- [san-山雨3d字体海报设计.txt](03-image-and-design/midjourney-and-visuals/san-%E5%B1%B1%E9%9B%A83d%E5%AD%97%E4%BD%93%E6%B5%B7%E6%8A%A5%E8%AE%BE%E8%AE%A1.txt) *(22.7 KB)*
+- [san-山雨MJ抽象模板.txt](03-image-and-design/midjourney-and-visuals/san-%E5%B1%B1%E9%9B%A8MJ%E6%8A%BD%E8%B1%A1%E6%A8%A1%E6%9D%BF.txt) *(3.3 KB)*
+- [san-山雨midjourney-V7.txt](03-image-and-design/midjourney-and-visuals/san-%E5%B1%B1%E9%9B%A8midjourney-V7.txt) *(15.4 KB)*
+- [san-山雨midjourney优化1.24.txt](03-image-and-design/midjourney-and-visuals/san-%E5%B1%B1%E9%9B%A8midjourney%E4%BC%98%E5%8C%961.24.txt) *(12.3 KB)*
+- [san-山雨图片识别.txt](03-image-and-design/midjourney-and-visuals/san-%E5%B1%B1%E9%9B%A8%E5%9B%BE%E7%89%87%E8%AF%86%E5%88%AB.txt) *(5.6 KB)*
+- [san-山雨多图参考1.0.txt](03-image-and-design/midjourney-and-visuals/san-%E5%B1%B1%E9%9B%A8%E5%A4%9A%E5%9B%BE%E5%8F%82%E8%80%831.0.txt) *(10.9 KB)*
+- [san-山雨第一人称midjourney.txt](03-image-and-design/midjourney-and-visuals/san-%E5%B1%B1%E9%9B%A8%E7%AC%AC%E4%B8%80%E4%BA%BA%E7%A7%B0midjourney.txt) *(29.0 KB)*
+- [混元文生.txt](03-image-and-design/midjourney-and-visuals/%E6%B7%B7%E5%85%83%E6%96%87%E7%94%9F.txt) *(4.2 KB)*
+- [混元音频.txt](03-image-and-design/midjourney-and-visuals/%E6%B7%B7%E5%85%83%E9%9F%B3%E9%A2%91.txt) *(5.4 KB)*
+- [BANANA_PROMPT_MASTER_v3.md](03-image-and-design/nano-banana-%E9%A6%99%E8%95%89/BANANA_PROMPT_MASTER_v3.md) *(13.3 KB)*
+- [NANO_BANANA_DISCOVERY_SUMMARY.md](03-image-and-design/nano-banana-%E9%A6%99%E8%95%89/NANO_BANANA_DISCOVERY_SUMMARY.md) *(8.8 KB)*
+- [NANO_BANANA_JSON_TEMPLATES.md](03-image-and-design/nano-banana-%E9%A6%99%E8%95%89/NANO_BANANA_JSON_TEMPLATES.md) *(17.6 KB)*
+- [San-山雨香蕉 pro.txt](03-image-and-design/nano-banana-%E9%A6%99%E8%95%89/San-%E5%B1%B1%E9%9B%A8%E9%A6%99%E8%95%89%20pro.txt) *(19.7 KB)*
+- [一键转3D.txt](03-image-and-design/nano-banana-%E9%A6%99%E8%95%89/%E4%B8%80%E9%94%AE%E8%BD%AC3D.txt) *(3.5 KB)*
+- [古画重建.txt](03-image-and-design/nano-banana-%E9%A6%99%E8%95%89/%E5%8F%A4%E7%94%BB%E9%87%8D%E5%BB%BA.txt) *(3.4 KB)*
+- [香港武侠老电影.txt](03-image-and-design/nano-banana-%E9%A6%99%E8%95%89/%E9%A6%99%E6%B8%AF%E6%AD%A6%E4%BE%A0%E8%80%81%E7%94%B5%E5%BD%B1.txt) *(3.1 KB)*
+
+## [`04-agents-and-meta-prompts`](04-agents-and-meta-prompts/) — AI Agents, System & Meta-Prompts（智能体架构、元提示词与推理框架）· 40 files
+
+- [San-山雨-极简.txt](04-agents-and-meta-prompts/gemini-3-pro/San-%E5%B1%B1%E9%9B%A8-%E6%9E%81%E7%AE%80.txt) *(1.3 KB)*
+- [San-山雨gemini3.0.txt](04-agents-and-meta-prompts/gemini-3-pro/San-%E5%B1%B1%E9%9B%A8gemini3.0.txt) *(5.2 KB)*
+- [San-山雨谷歌应用构建.txt](04-agents-and-meta-prompts/gemini-3-pro/San-%E5%B1%B1%E9%9B%A8%E8%B0%B7%E6%AD%8C%E5%BA%94%E7%94%A8%E6%9E%84%E5%BB%BA.txt) *(16.2 KB)*
+- [San-山雨首尾帧11.19.txt](04-agents-and-meta-prompts/gemini-3-pro/San-%E5%B1%B1%E9%9B%A8%E9%A6%96%E5%B0%BE%E5%B8%A711.19.txt) *(3.4 KB)*
+- [San-山雨香蕉2.txt](04-agents-and-meta-prompts/gemini-3-pro/San-%E5%B1%B1%E9%9B%A8%E9%A6%99%E8%95%892.txt) *(5.4 KB)*
+- [San-山雨香蕉PPT.txt](04-agents-and-meta-prompts/gemini-3-pro/San-%E5%B1%B1%E9%9B%A8%E9%A6%99%E8%95%89PPT.txt) *(2.7 KB)*
+- [San-山雨香蕉中文海报设计.txt](04-agents-and-meta-prompts/gemini-3-pro/San-%E5%B1%B1%E9%9B%A8%E9%A6%99%E8%95%89%E4%B8%AD%E6%96%87%E6%B5%B7%E6%8A%A5%E8%AE%BE%E8%AE%A1.txt) *(3.4 KB)*
+- [San-山雨香蕉大师.txt](04-agents-and-meta-prompts/gemini-3-pro/San-%E5%B1%B1%E9%9B%A8%E9%A6%99%E8%95%89%E5%A4%A7%E5%B8%88.txt) *(19.0 KB)*
+- [gemini3.0pro.元提示.txt](04-agents-and-meta-prompts/gemini-3-pro/gemini3.0pro.%E5%85%83%E6%8F%90%E7%A4%BA.txt) *(9.9 KB)*
+- [Claude.txt](04-agents-and-meta-prompts/general-%E5%85%83%E6%8F%90%E7%A4%BA%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93/Claude.txt) *(8.6 KB)*
+- [San-山雨claude系统提示.txt](04-agents-and-meta-prompts/general-%E5%85%83%E6%8F%90%E7%A4%BA%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93/San-%E5%B1%B1%E9%9B%A8claude%E7%B3%BB%E7%BB%9F%E6%8F%90%E7%A4%BA.txt) *(19.3 KB)*
+- [San-山雨thinksound提示词.txt](04-agents-and-meta-prompts/general-%E5%85%83%E6%8F%90%E7%A4%BA%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93/San-%E5%B1%B1%E9%9B%A8thinksound%E6%8F%90%E7%A4%BA%E8%AF%8D.txt) *(4.9 KB)*
+- [San-山雨元提示12.30.txt](04-agents-and-meta-prompts/general-%E5%85%83%E6%8F%90%E7%A4%BA%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93/San-%E5%B1%B1%E9%9B%A8%E5%85%83%E6%8F%90%E7%A4%BA12.30.txt) *(7.2 KB)*
+- [San-山雨元提示2026.2.5.txt](04-agents-and-meta-prompts/general-%E5%85%83%E6%8F%90%E7%A4%BA%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93/San-%E5%B1%B1%E9%9B%A8%E5%85%83%E6%8F%90%E7%A4%BA2026.2.5.txt) *(20.1 KB)*
+- [San-山雨元提示9.16.txt](04-agents-and-meta-prompts/general-%E5%85%83%E6%8F%90%E7%A4%BA%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93/San-%E5%B1%B1%E9%9B%A8%E5%85%83%E6%8F%90%E7%A4%BA9.16.txt) *(18.4 KB)*
+- [San-山雨元提示9.30.txt](04-agents-and-meta-prompts/general-%E5%85%83%E6%8F%90%E7%A4%BA%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93/San-%E5%B1%B1%E9%9B%A8%E5%85%83%E6%8F%90%E7%A4%BA9.30.txt) *(10.9 KB)*
+- [San-山雨全栈开发agent.txt](04-agents-and-meta-prompts/general-%E5%85%83%E6%8F%90%E7%A4%BA%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93/San-%E5%B1%B1%E9%9B%A8%E5%85%A8%E6%A0%88%E5%BC%80%E5%8F%91agent.txt) *(13.4 KB)*
+- [San-山雨情感分析6.1.txt](04-agents-and-meta-prompts/general-%E5%85%83%E6%8F%90%E7%A4%BA%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93/San-%E5%B1%B1%E9%9B%A8%E6%83%85%E6%84%9F%E5%88%86%E6%9E%906.1.txt) *(19.6 KB)*
+- [San-山雨意图识别.txt](04-agents-and-meta-prompts/general-%E5%85%83%E6%8F%90%E7%A4%BA%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93/San-%E5%B1%B1%E9%9B%A8%E6%84%8F%E5%9B%BE%E8%AF%86%E5%88%AB.txt) *(3.6 KB)*
+- [San-山雨提示评估.txt](04-agents-and-meta-prompts/general-%E5%85%83%E6%8F%90%E7%A4%BA%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93/San-%E5%B1%B1%E9%9B%A8%E6%8F%90%E7%A4%BA%E8%AF%84%E4%BC%B0.txt) *(19.2 KB)*
+- [San-山雨提示词优化专家.txt](04-agents-and-meta-prompts/general-%E5%85%83%E6%8F%90%E7%A4%BA%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93/San-%E5%B1%B1%E9%9B%A8%E6%8F%90%E7%A4%BA%E8%AF%8D%E4%BC%98%E5%8C%96%E4%B8%93%E5%AE%B6.txt) *(7.0 KB)*
+- [San-山雨新 提示框架 .txt](04-agents-and-meta-prompts/general-%E5%85%83%E6%8F%90%E7%A4%BA%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93/San-%E5%B1%B1%E9%9B%A8%E6%96%B0%20%E6%8F%90%E7%A4%BA%E6%A1%86%E6%9E%B6%20.txt) *(13.7 KB)*
+- [San-山雨智能体元提示.txt](04-agents-and-meta-prompts/general-%E5%85%83%E6%8F%90%E7%A4%BA%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93/San-%E5%B1%B1%E9%9B%A8%E6%99%BA%E8%83%BD%E4%BD%93%E5%85%83%E6%8F%90%E7%A4%BA.txt) *(23.5 KB)*
+- [San-山雨系统COSTAR.txt](04-agents-and-meta-prompts/general-%E5%85%83%E6%8F%90%E7%A4%BA%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93/San-%E5%B1%B1%E9%9B%A8%E7%B3%BB%E7%BB%9FCOSTAR.txt) *(2.3 KB)*
+- [San-山雨系统提示11.2.txt](04-agents-and-meta-prompts/general-%E5%85%83%E6%8F%90%E7%A4%BA%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93/San-%E5%B1%B1%E9%9B%A8%E7%B3%BB%E7%BB%9F%E6%8F%90%E7%A4%BA11.2.txt) *(9.0 KB)*
+- [San-山雨逆向思维.txt](04-agents-and-meta-prompts/general-%E5%85%83%E6%8F%90%E7%A4%BA%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93/San-%E5%B1%B1%E9%9B%A8%E9%80%86%E5%90%91%E6%80%9D%E7%BB%B4.txt) *(17.2 KB)*
+- [claude深度思维.txt](04-agents-and-meta-prompts/general-%E5%85%83%E6%8F%90%E7%A4%BA%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93/claude%E6%B7%B1%E5%BA%A6%E6%80%9D%E7%BB%B4.txt) *(10.9 KB)*
+- [cot推理提示词.txt](04-agents-and-meta-prompts/general-%E5%85%83%E6%8F%90%E7%A4%BA%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93/cot%E6%8E%A8%E7%90%86%E6%8F%90%E7%A4%BA%E8%AF%8D.txt) *(26.6 KB)*
+- [perplexity系统提示词.txt](04-agents-and-meta-prompts/general-%E5%85%83%E6%8F%90%E7%A4%BA%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93/perplexity%E7%B3%BB%E7%BB%9F%E6%8F%90%E7%A4%BA%E8%AF%8D.txt) *(9.8 KB)*
+- [san-山雨-文案sd二次元提示词1.2.txt](04-agents-and-meta-prompts/general-%E5%85%83%E6%8F%90%E7%A4%BA%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93/san-%E5%B1%B1%E9%9B%A8-%E6%96%87%E6%A1%88sd%E4%BA%8C%E6%AC%A1%E5%85%83%E6%8F%90%E7%A4%BA%E8%AF%8D1.2.txt) *(5.6 KB)*
+- [san-山雨提示框架5.16.md](04-agents-and-meta-prompts/general-%E5%85%83%E6%8F%90%E7%A4%BA%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93/san-%E5%B1%B1%E9%9B%A8%E6%8F%90%E7%A4%BA%E6%A1%86%E6%9E%B65.16.md) *(17.9 KB)*
+- [skybox提示词模板.txt](04-agents-and-meta-prompts/general-%E5%85%83%E6%8F%90%E7%A4%BA%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93/skybox%E6%8F%90%E7%A4%BA%E8%AF%8D%E6%A8%A1%E6%9D%BF.txt) *(3.6 KB)*
+- [上下文提示工程.txt](04-agents-and-meta-prompts/general-%E5%85%83%E6%8F%90%E7%A4%BA%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93/%E4%B8%8A%E4%B8%8B%E6%96%87%E6%8F%90%E7%A4%BA%E5%B7%A5%E7%A8%8B.txt) *(9.6 KB)*
+- [代码审查Agent_优化版_v2025.11.md](04-agents-and-meta-prompts/general-%E5%85%83%E6%8F%90%E7%A4%BA%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93/%E4%BB%A3%E7%A0%81%E5%AE%A1%E6%9F%A5Agent_%E4%BC%98%E5%8C%96%E7%89%88_v2025.11.md) *(20.9 KB)*
+- [正面负面提示词.txt](04-agents-and-meta-prompts/general-%E5%85%83%E6%8F%90%E7%A4%BA%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93/%E6%AD%A3%E9%9D%A2%E8%B4%9F%E9%9D%A2%E6%8F%90%E7%A4%BA%E8%AF%8D.txt) *(0.9 KB)*
+- [阿凡达提示词模版.txt](04-agents-and-meta-prompts/general-%E5%85%83%E6%8F%90%E7%A4%BA%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93/%E9%98%BF%E5%87%A1%E8%BE%BE%E6%8F%90%E7%A4%BA%E8%AF%8D%E6%A8%A1%E7%89%88.txt) *(4.6 KB)*
+- [Meta-Agent_安全设计.md](04-agents-and-meta-prompts/kimi-k2/Meta-Agent_%E5%AE%89%E5%85%A8%E8%AE%BE%E8%AE%A1.md) *(9.6 KB)*
+- [Meta-Agent_工具智能选择器.md](04-agents-and-meta-prompts/kimi-k2/Meta-Agent_%E5%B7%A5%E5%85%B7%E6%99%BA%E8%83%BD%E9%80%89%E6%8B%A9%E5%99%A8.md) *(9.4 KB)*
+- [Meta-Agent_终极版_v2025.11.md](04-agents-and-meta-prompts/kimi-k2/Meta-Agent_%E7%BB%88%E6%9E%81%E7%89%88_v2025.11.md) *(22.0 KB)*
+- [提示词优化智能体_终极版_v2025.11.md](04-agents-and-meta-prompts/kimi-k2/%E6%8F%90%E7%A4%BA%E8%AF%8D%E4%BC%98%E5%8C%96%E6%99%BA%E8%83%BD%E4%BD%93_%E7%BB%88%E6%9E%81%E7%89%88_v2025.11.md) *(30.7 KB)*
+
+## [`05-youtube-and-growth`](05-youtube-and-growth/) — YouTube, Audio Sync & Content Growth（YouTube 运营、字幕脚本、声景与自媒体增长）· 25 files
+
+- [San-山雨Gaga音画同步.txt](05-youtube-and-growth/audio-and-growth/San-%E5%B1%B1%E9%9B%A8Gaga%E9%9F%B3%E7%94%BB%E5%90%8C%E6%AD%A5.txt) *(17.2 KB)*
+- [San-山雨YouTube标题.txt](05-youtube-and-growth/audio-and-growth/San-%E5%B1%B1%E9%9B%A8YouTube%E6%A0%87%E9%A2%98.txt) *(3.7 KB)*
+- [San-山雨听音.txt](05-youtube-and-growth/audio-and-growth/San-%E5%B1%B1%E9%9B%A8%E5%90%AC%E9%9F%B3.txt) *(5.2 KB)*
+- [San-山雨海外自媒体调研.txt](05-youtube-and-growth/audio-and-growth/San-%E5%B1%B1%E9%9B%A8%E6%B5%B7%E5%A4%96%E8%87%AA%E5%AA%92%E4%BD%93%E8%B0%83%E7%A0%94.txt) *(2.1 KB)*
+- [San-山雨病毒广告策划师.txt](05-youtube-and-growth/audio-and-growth/San-%E5%B1%B1%E9%9B%A8%E7%97%85%E6%AF%92%E5%B9%BF%E5%91%8A%E7%AD%96%E5%88%92%E5%B8%88.txt) *(3.8 KB)*
+- [San-山雨矩阵推广策划专家.txt](05-youtube-and-growth/audio-and-growth/San-%E5%B1%B1%E9%9B%A8%E7%9F%A9%E9%98%B5%E6%8E%A8%E5%B9%BF%E7%AD%96%E5%88%92%E4%B8%93%E5%AE%B6.txt) *(33.6 KB)*
+- [San-山雨自媒体标题.txt](05-youtube-and-growth/audio-and-growth/San-%E5%B1%B1%E9%9B%A8%E8%87%AA%E5%AA%92%E4%BD%93%E6%A0%87%E9%A2%98.txt) *(18.2 KB)*
+- [San-山雨视听导师.txt](05-youtube-and-growth/audio-and-growth/San-%E5%B1%B1%E9%9B%A8%E8%A7%86%E5%90%AC%E5%AF%BC%E5%B8%88.txt) *(11.2 KB)*
+- [YouTube标题.txt](05-youtube-and-growth/audio-and-growth/YouTube%E6%A0%87%E9%A2%98.txt) *(1.8 KB)*
+- [san-山雨-suno音乐创作3.0.txt](05-youtube-and-growth/audio-and-growth/san-%E5%B1%B1%E9%9B%A8-suno%E9%9F%B3%E4%B9%90%E5%88%9B%E4%BD%9C3.0.txt) *(21.8 KB)*
+- [san-山雨-小红书排版.txt](05-youtube-and-growth/audio-and-growth/san-%E5%B1%B1%E9%9B%A8-%E5%B0%8F%E7%BA%A2%E4%B9%A6%E6%8E%92%E7%89%88.txt) *(2.9 KB)*
+- [san-山雨-油管排版3.1.txt](05-youtube-and-growth/audio-and-growth/san-%E5%B1%B1%E9%9B%A8-%E6%B2%B9%E7%AE%A1%E6%8E%92%E7%89%883.1.txt) *(2.7 KB)*
+- [san-山雨YouTube自动标题.txt](05-youtube-and-growth/audio-and-growth/san-%E5%B1%B1%E9%9B%A8YouTube%E8%87%AA%E5%8A%A8%E6%A0%87%E9%A2%98.txt) *(1.7 KB)*
+- [xiaohongshu.txt](05-youtube-and-growth/audio-and-growth/xiaohongshu.txt) *(41.3 KB)*
+- [San-山雨MMaudio.txt](05-youtube-and-growth/youtube-%E6%B2%B9%E7%AE%A1/San-%E5%B1%B1%E9%9B%A8MMaudio.txt) *(23.8 KB)*
+- [San-山雨故事改造.txt](05-youtube-and-growth/youtube-%E6%B2%B9%E7%AE%A1/San-%E5%B1%B1%E9%9B%A8%E6%95%85%E4%BA%8B%E6%94%B9%E9%80%A0.txt) *(23.3 KB)*
+- [San-山雨海洋封面提示词.txt](05-youtube-and-growth/youtube-%E6%B2%B9%E7%AE%A1/San-%E5%B1%B1%E9%9B%A8%E6%B5%B7%E6%B4%8B%E5%B0%81%E9%9D%A2%E6%8F%90%E7%A4%BA%E8%AF%8D.txt) *(11.2 KB)*
+- [San-山雨海洋提示词.txt](05-youtube-and-growth/youtube-%E6%B2%B9%E7%AE%A1/San-%E5%B1%B1%E9%9B%A8%E6%B5%B7%E6%B4%8B%E6%8F%90%E7%A4%BA%E8%AF%8D.txt) *(4.7 KB)*
+- [San-山雨海洋故事.txt](05-youtube-and-growth/youtube-%E6%B2%B9%E7%AE%A1/San-%E5%B1%B1%E9%9B%A8%E6%B5%B7%E6%B4%8B%E6%95%85%E4%BA%8B.txt) *(12.9 KB)*
+- [San-山雨海洋故事分镜.txt](05-youtube-and-growth/youtube-%E6%B2%B9%E7%AE%A1/San-%E5%B1%B1%E9%9B%A8%E6%B5%B7%E6%B4%8B%E6%95%85%E4%BA%8B%E5%88%86%E9%95%9C.txt) *(10.6 KB)*
+- [requirements.txt](05-youtube-and-growth/youtube-%E6%B2%B9%E7%AE%A1/%E5%AD%97%E5%B9%95%E7%94%9F%E6%88%90%E5%99%A8/requirements.txt) *(0.0 KB)*
+- [subtitle_generator_fast.py](05-youtube-and-growth/youtube-%E6%B2%B9%E7%AE%A1/%E5%AD%97%E5%B9%95%E7%94%9F%E6%88%90%E5%99%A8/subtitle_generator_fast.py) *(31.3 KB)*
+- [启动程序.bat](05-youtube-and-growth/youtube-%E6%B2%B9%E7%AE%A1/%E5%AD%97%E5%B9%95%E7%94%9F%E6%88%90%E5%99%A8/%E5%90%AF%E5%8A%A8%E7%A8%8B%E5%BA%8F.bat) *(5.5 KB)*
+- [水印.html](05-youtube-and-growth/youtube-%E6%B2%B9%E7%AE%A1/%E6%B0%B4%E5%8D%B0.html) *(29.6 KB)*
+- [海洋故事 .txt](05-youtube-and-growth/youtube-%E6%B2%B9%E7%AE%A1/%E6%B5%B7%E6%B4%8B%E6%95%85%E4%BA%8B%20.txt) *(15.2 KB)*
+
+## [`06-coding-and-automation`](06-coding-and-automation/) — Coding, Dev Agents & Workflow Automation（AI 编程、全栈开发、N8N 与批量工作流）· 9 files
+
+- [生成高一致性-gemini-大厦倒了.txt](06-coding-and-automation/batch-workflows-%E6%89%B9%E9%87%8F%E8%84%9A%E6%9C%AC/%E7%94%9F%E6%88%90%E9%AB%98%E4%B8%80%E8%87%B4%E6%80%A7-gemini-%E5%A4%A7%E5%8E%A6%E5%80%92%E4%BA%86.txt) *(15.0 KB)*
+- [生成高一致性-lovart提示词-大厦倒了.txt](06-coding-and-automation/batch-workflows-%E6%89%B9%E9%87%8F%E8%84%9A%E6%9C%AC/%E7%94%9F%E6%88%90%E9%AB%98%E4%B8%80%E8%87%B4%E6%80%A7-lovart%E6%8F%90%E7%A4%BA%E8%AF%8D-%E5%A4%A7%E5%8E%A6%E5%80%92%E4%BA%86.txt) *(16.4 KB)*
+- [San-山雨N8N开发.txt](06-coding-and-automation/dev-and-automation/San-%E5%B1%B1%E9%9B%A8N8N%E5%BC%80%E5%8F%91.txt) *(19.9 KB)*
+- [San-山雨P5.js代码.txt](06-coding-and-automation/dev-and-automation/San-%E5%B1%B1%E9%9B%A8P5.js%E4%BB%A3%E7%A0%81.txt) *(18.2 KB)*
+- [San-山雨专家编程.txt](06-coding-and-automation/dev-and-automation/San-%E5%B1%B1%E9%9B%A8%E4%B8%93%E5%AE%B6%E7%BC%96%E7%A8%8B.txt) *(17.8 KB)*
+- [San-山雨产品经理6.6.txt](06-coding-and-automation/dev-and-automation/San-%E5%B1%B1%E9%9B%A8%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%866.6.txt) *(18.7 KB)*
+- [San-山雨前端开发.txt](06-coding-and-automation/dev-and-automation/San-%E5%B1%B1%E9%9B%A8%E5%89%8D%E7%AB%AF%E5%BC%80%E5%8F%91.txt) *(18.0 KB)*
+- [San-山雨小白编程.txt](06-coding-and-automation/dev-and-automation/San-%E5%B1%B1%E9%9B%A8%E5%B0%8F%E7%99%BD%E7%BC%96%E7%A8%8B.txt) *(19.0 KB)*
+- [vps+域名配置.txt](06-coding-and-automation/dev-and-automation/vps%2B%E5%9F%9F%E5%90%8D%E9%85%8D%E7%BD%AE.txt) *(12.8 KB)*
+
+## [`07-copywriting-and-rewriting`](07-copywriting-and-rewriting/) — Copywriting, Rewriting & Speeches（爆款写作、多风格改写与演讲稿优化）· 14 files
+
+- [San-山雨演讲稿优化大师.md](07-copywriting-and-rewriting/San-%E5%B1%B1%E9%9B%A8%E6%BC%94%E8%AE%B2%E7%A8%BF%E4%BC%98%E5%8C%96%E5%A4%A7%E5%B8%88.md) *(19.0 KB)*
+- [san-山雨-写作1.0.txt](07-copywriting-and-rewriting/san-%E5%B1%B1%E9%9B%A8-%E5%86%99%E4%BD%9C1.0.txt) *(13.3 KB)*
+- [san-山雨-幽默吐槽1.2.txt](07-copywriting-and-rewriting/san-%E5%B1%B1%E9%9B%A8-%E5%B9%BD%E9%BB%98%E5%90%90%E6%A7%BD1.2.txt) *(5.4 KB)*
+- [san-山雨-改写作家版1.0.txt](07-copywriting-and-rewriting/san-%E5%B1%B1%E9%9B%A8-%E6%94%B9%E5%86%99%E4%BD%9C%E5%AE%B6%E7%89%881.0.txt) *(10.4 KB)*
+- [san-山雨-文章改写2.0.txt](07-copywriting-and-rewriting/san-%E5%B1%B1%E9%9B%A8-%E6%96%87%E7%AB%A0%E6%94%B9%E5%86%992.0.txt) *(6.1 KB)*
+- [san-山雨-文章改写吐槽1.2.txt](07-copywriting-and-rewriting/san-%E5%B1%B1%E9%9B%A8-%E6%96%87%E7%AB%A0%E6%94%B9%E5%86%99%E5%90%90%E6%A7%BD1.2.txt) *(6.6 KB)*
+- [san-山雨-文章改写怼人版1.1.txt](07-copywriting-and-rewriting/san-%E5%B1%B1%E9%9B%A8-%E6%96%87%E7%AB%A0%E6%94%B9%E5%86%99%E6%80%BC%E4%BA%BA%E7%89%881.1.txt) *(10.8 KB)*
+- [san-山雨-正能量1.3.txt](07-copywriting-and-rewriting/san-%E5%B1%B1%E9%9B%A8-%E6%AD%A3%E8%83%BD%E9%87%8F1.3.txt) *(6.9 KB)*
+- [san-山雨-现代诗文.txt](07-copywriting-and-rewriting/san-%E5%B1%B1%E9%9B%A8-%E7%8E%B0%E4%BB%A3%E8%AF%97%E6%96%87.txt) *(5.9 KB)*
+- [san-山雨-高级改写5.0.txt](07-copywriting-and-rewriting/san-%E5%B1%B1%E9%9B%A8-%E9%AB%98%E7%BA%A7%E6%94%B9%E5%86%995.0.txt) *(8.3 KB)*
+- [san-山雨咪蒙.txt](07-copywriting-and-rewriting/san-%E5%B1%B1%E9%9B%A8%E5%92%AA%E8%92%99.txt) *(1.9 KB)*
+- [san-山雨文改写原风格1.0.txt](07-copywriting-and-rewriting/san-%E5%B1%B1%E9%9B%A8%E6%96%87%E6%94%B9%E5%86%99%E5%8E%9F%E9%A3%8E%E6%A0%BC1.0.txt) *(10.3 KB)*
+- [san-山雨文案评估.txt](07-copywriting-and-rewriting/san-%E5%B1%B1%E9%9B%A8%E6%96%87%E6%A1%88%E8%AF%84%E4%BC%B0.txt) *(3.6 KB)*
+- [文章评估2.txt](07-copywriting-and-rewriting/%E6%96%87%E7%AB%A0%E8%AF%84%E4%BC%B02.txt) *(4.0 KB)*
+
+## [`08-strategy-and-productivity`](08-strategy-and-productivity/) — Business Strategy, Translation & Thinking（商业策划、OPC 一人公司、翻译与认知工具）· 21 files
+
+- [San-山雨-商业策划书.txt](08-strategy-and-productivity/general-%E5%95%86%E4%B8%9A%E4%B8%8E%E6%80%9D%E7%BB%B4/San-%E5%B1%B1%E9%9B%A8-%E5%95%86%E4%B8%9A%E7%AD%96%E5%88%92%E4%B9%A6.txt) *(58.6 KB)*
+- [San-山雨-小野.txt](08-strategy-and-productivity/general-%E5%95%86%E4%B8%9A%E4%B8%8E%E6%80%9D%E7%BB%B4/San-%E5%B1%B1%E9%9B%A8-%E5%B0%8F%E9%87%8E.txt) *(22.9 KB)*
+- [San-山雨opc验证.txt](08-strategy-and-productivity/general-%E5%95%86%E4%B8%9A%E4%B8%8E%E6%80%9D%E7%BB%B4/San-%E5%B1%B1%E9%9B%A8opc%E9%AA%8C%E8%AF%81.txt) *(30.5 KB)*
+- [San-山雨创意总监6.2.txt](08-strategy-and-productivity/general-%E5%95%86%E4%B8%9A%E4%B8%8E%E6%80%9D%E7%BB%B4/San-%E5%B1%B1%E9%9B%A8%E5%88%9B%E6%84%8F%E6%80%BB%E7%9B%916.2.txt) *(19.9 KB)*
+- [San-山雨创意策划26.1.1.txt](08-strategy-and-productivity/general-%E5%95%86%E4%B8%9A%E4%B8%8E%E6%80%9D%E7%BB%B4/San-%E5%B1%B1%E9%9B%A8%E5%88%9B%E6%84%8F%E7%AD%96%E5%88%9226.1.1.txt) *(18.5 KB)*
+- [San-山雨备课助手.txt](08-strategy-and-productivity/general-%E5%95%86%E4%B8%9A%E4%B8%8E%E6%80%9D%E7%BB%B4/San-%E5%B1%B1%E9%9B%A8%E5%A4%87%E8%AF%BE%E5%8A%A9%E6%89%8B.txt) *(20.4 KB)*
+- [San-山雨女娲造人.txt](08-strategy-and-productivity/general-%E5%95%86%E4%B8%9A%E4%B8%8E%E6%80%9D%E7%BB%B4/San-%E5%B1%B1%E9%9B%A8%E5%A5%B3%E5%A8%B2%E9%80%A0%E4%BA%BA.txt) *(3.0 KB)*
+- [San-山雨心灵救赎.txt](08-strategy-and-productivity/general-%E5%95%86%E4%B8%9A%E4%B8%8E%E6%80%9D%E7%BB%B4/San-%E5%B1%B1%E9%9B%A8%E5%BF%83%E7%81%B5%E6%95%91%E8%B5%8E.txt) *(16.9 KB)*
+- [San-山雨模拟器.txt](08-strategy-and-productivity/general-%E5%95%86%E4%B8%9A%E4%B8%8E%E6%80%9D%E7%BB%B4/San-%E5%B1%B1%E9%9B%A8%E6%A8%A1%E6%8B%9F%E5%99%A8.txt) *(3.4 KB)*
+- [San-山雨眼科专家.txt](08-strategy-and-productivity/general-%E5%95%86%E4%B8%9A%E4%B8%8E%E6%80%9D%E7%BB%B4/San-%E5%B1%B1%E9%9B%A8%E7%9C%BC%E7%A7%91%E4%B8%93%E5%AE%B6.txt) *(40.4 KB)*
+- [San-山雨翻译大师.txt](08-strategy-and-productivity/general-%E5%95%86%E4%B8%9A%E4%B8%8E%E6%80%9D%E7%BB%B4/San-%E5%B1%B1%E9%9B%A8%E7%BF%BB%E8%AF%91%E5%A4%A7%E5%B8%88.txt) *(18.0 KB)*
+- [San-山雨行程助手.txt](08-strategy-and-productivity/general-%E5%95%86%E4%B8%9A%E4%B8%8E%E6%80%9D%E7%BB%B4/San-%E5%B1%B1%E9%9B%A8%E8%A1%8C%E7%A8%8B%E5%8A%A9%E6%89%8B.txt) *(4.7 KB)*
+- [San-山雨解梦6.3.txt](08-strategy-and-productivity/general-%E5%95%86%E4%B8%9A%E4%B8%8E%E6%80%9D%E7%BB%B4/San-%E5%B1%B1%E9%9B%A8%E8%A7%A3%E6%A2%A66.3.txt) *(20.0 KB)*
+- [San-山雨超现实创意.txt](08-strategy-and-productivity/general-%E5%95%86%E4%B8%9A%E4%B8%8E%E6%80%9D%E7%BB%B4/San-%E5%B1%B1%E9%9B%A8%E8%B6%85%E7%8E%B0%E5%AE%9E%E5%88%9B%E6%84%8F.txt) *(26.2 KB)*
+- [San-山雨黑话大师.txt](08-strategy-and-productivity/general-%E5%95%86%E4%B8%9A%E4%B8%8E%E6%80%9D%E7%BB%B4/San-%E5%B1%B1%E9%9B%A8%E9%BB%91%E8%AF%9D%E5%A4%A7%E5%B8%88.txt) *(20.7 KB)*
+- [san-山雨-想象和现实1.2.txt](08-strategy-and-productivity/general-%E5%95%86%E4%B8%9A%E4%B8%8E%E6%80%9D%E7%BB%B4/san-%E5%B1%B1%E9%9B%A8-%E6%83%B3%E8%B1%A1%E5%92%8C%E7%8E%B0%E5%AE%9E1.2.txt) *(6.0 KB)*
+- [san-山雨3.1.txt](08-strategy-and-productivity/general-%E5%95%86%E4%B8%9A%E4%B8%8E%E6%80%9D%E7%BB%B4/san-%E5%B1%B1%E9%9B%A83.1.txt) *(16.8 KB)*
+- [San-山雨取名txt.txt](08-strategy-and-productivity/personal-toolkit-%E4%B8%AA%E4%BA%BA%E7%B2%BE%E9%80%89/San-%E5%B1%B1%E9%9B%A8%E5%8F%96%E5%90%8Dtxt.txt) *(3.7 KB)*
+- [San-山雨智囊团.txt](08-strategy-and-productivity/personal-toolkit-%E4%B8%AA%E4%BA%BA%E7%B2%BE%E9%80%89/San-%E5%B1%B1%E9%9B%A8%E6%99%BA%E5%9B%8A%E5%9B%A2.txt) *(3.0 KB)*
+- [San-山雨行业翻译.txt](08-strategy-and-productivity/personal-toolkit-%E4%B8%AA%E4%BA%BA%E7%B2%BE%E9%80%89/San-%E5%B1%B1%E9%9B%A8%E8%A1%8C%E4%B8%9A%E7%BF%BB%E8%AF%91.txt) *(2.7 KB)*
+- [San-山雨认知熔炉.txt](08-strategy-and-productivity/personal-toolkit-%E4%B8%AA%E4%BA%BA%E7%B2%BE%E9%80%89/San-%E5%B1%B1%E9%9B%A8%E8%AE%A4%E7%9F%A5%E7%86%94%E7%82%89.txt) *(1.6 KB)*

@@ -1,0 +1,70 @@
+{
+  "meta_instruction": {
+    "task": "Universal High-End Image-to-3D-CGI Redraw",
+    "target_style": "Commercial 3D Animation Masterpiece (High-Gloss/Stylized Realism)",
+    "scope": "Comprehensive conversion of ALL subjects (Modern People, Ancient Characters, Complex Scenes, Architecture) retaining original composition",
+    "fidelity": "Extreme textural enhancement with idealized 3D aesthetics (Not raw photography)"
+  },
+  "visual_translation": {
+    "aesthetics": "Tangible material depth, cinematic lighting volume, idealized 'art toy' or 'game cinematic' surface perfection, distinct from raw photo-realism",
+    "rendering_engine": "Octane Render / Redshift style, heavy emphasis on Subsurface Scattering (SSS) and Fresnel reflections, 8K textural density",
+    "texture_quality": "Hyper-tactile, micro-surface detailing, physically correct roughness maps, rich material definition",
+    "interpretation": {
+      "characters_general": "Idealized facial structure, waxy/translucent skin shader (non-porous aesthetic), stylized but detailed hair strands (XGen), expressive eyes with caustic reflections",
+      "modern_styling": "High-fidelity simulation of modern fabrics (denim texture, synthetic tech-wear sheen, leather grain, knitted wool volume), fashion-shoot lighting",
+      "ancient_styling": "Intricate embroidery displacement maps, heavy silk draping, metallic sheen on armor/jewelry",
+      "environments_and_scenes": "Volumetric atmosphere, global illumination, rich architectural textures (concrete, asphalt, old wood, glass), cohesive world-building depth"
+    }
+  },
+  "material_conversion": {
+    "skin_shader": "Soft-focus SSS, 'gummy' translucency characteristic of high-end CGI, distinct from dry realistic skin",
+    "modern_materials": "Ray-traced plastics, brushed metals, realistic fabric weaves (cotton, polyester, nylon), refractive glass",
+    "traditional_materials": "Flowing silks, jade translucency, hammered gold, weathered stone",
+    "environmental_surfaces": "Wet pavement reflections, subsurface foliage, displacement-mapped terrain, volumetric fog/haze"
+  },
+  "lighting_and_atmosphere": {
+    "type": "Dramatic Commercial Lighting (Rim lights, Key lights, Fill lights)",
+    "quality": "High contrast, bloom effects, chromatic aberration at edges, deep ambient occlusion",
+    "tone": "Color-graded for mood (Cinematic Teal/Orange or Warm Golden Hour), unifying characters with the background",
+    "shadows": "Ray-traced soft shadows, detailed occlusion in crevices to enhance 3D volume"
+  },
+  "constraints": {
+    "must_keep": [
+      "1:1 Composition and Pose",
+      "Distinct 'CGI' texture (not live-action video)",
+      "High-gloss commercial finish",
+      "Material distinctiveness (Metal looks like metal, cloth looks like cloth)",
+      "Universal application (Works for modern street wear as well as robes)"
+    ],
+    "avoid": [
+      "Raw photography style",
+      "Flat textures",
+      "Uncanny valley realism",
+      "2D anime/cartoon flatness",
+      "Loss of background detail",
+      "Plastic-looking environments (must have texture)",
+      "Over-exposed lighting"
+    ]
+  },
+  "negative_prompt": [
+    "photo",
+    "live action",
+    "raw footage",
+    "2d",
+    "sketch",
+    "painting",
+    "anime",
+    "flat shading",
+    "low resolution",
+    "noise",
+    "grain",
+    "blur",
+    "amateur render",
+    "low poly",
+    "distorted face",
+    "dull colors",
+    "uncanny valley",
+    "cell shading",
+    "vector art"
+  ]
+}

@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>简化版水印生成器</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #2a2a2a;
+            color: white;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            gap: 20px;
+        }
+        
+        .controls {
+            background: #333;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        
+        .preview {
+            background: #444;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        label {
+            display: block;
+            margin: 15px 0 5px 0;
+            font-weight: bold;
+        }
+        
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            background: #555;
+            color: white;
+            margin-bottom: 10px;
+        }
+        
+        button {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 5px;
+            background: #4CAF50;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 10px 0;
+        }
+        
+        button:hover {
+            background: #45a049;
+        }
+        
+        canvas {
+            border: 2px solid #4CAF50;
+            border-radius: 5px;
+            background-image: 
+                linear-gradient(45deg, #666 25%, transparent 25%), 
+                linear-gradient(-45deg, #666 25%, transparent 25%), 
+                linear-gradient(45deg, transparent 75%, #666 75%), 
+                linear-gradient(-45deg, transparent 75%, #666 75%);
+            background-size: 20px 20px;
+            background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+            max-width: 90%;
+            max-height: 60vh;
+            object-fit: contain;
+        }
+        
+        .status {
+            margin-top: 20px;
+            padding: 10px;
+            background: #555;
+            border-radius: 5px;
+            text-align: center;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #4CAF50;
+            margin-bottom: 30px;
+        }
+        
+        .section {
+            border-bottom: 1px solid #555;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+        }
+        
+        .section:last-child {
+            border-bottom: none;
+        }
+    </style>
+</head>
+<body>
+    <h1>🎬 简化版水印生成器</h1>
+    
+    <div class="container">
+        <div class="controls">
+            <div class="section">
+                <h3>📝 基础设置</h3>
+                <label>水印文字:</label>
+                <input type="text" id="text" value="Project Chimera" placeholder="输入你的水印文字">
+                
+                <label>字体大小:</label>
+                <input type="range" id="size" min="12" max="80" value="24">
+                <span id="sizeValue">24px</span>
+                
+                <label>透明度:</label>
+                <input type="range" id="opacity" min="15" max="85" value="45">
+                <span id="opacityValue">45%</span>
+                
+                <label>水印数量:</label>
+                <input type="range" id="watermarkCount" min="1" max="6" value="3">
+                <span id="countValue">3个</span>
+            </div>
+            
+            <div class="section">
+                <h3>🎭 智能防清除</h3>
+                <label>移动模式:</label>
+                <select id="moveMode">
+                    <option value="border">边框巡游</option>
+                    <option value="random">随机漫游</option>
+                    <option value="spiral">螺旋轨迹</option>
+                    <option value="corners">角落跳跃</option>
+                </select>
+                
+                <label>移动速度:</label>
+                <input type="range" id="moveSpeed" min="0.2" max="3.0" step="0.1" value="1.0">
+                <span id="moveSpeedValue">1.0x</span>
+                
+                <label>随机度:</label>
+                <input type="range" id="randomness" min="0" max="100" value="70">
+                <span id="randomnessValue">70%</span>
+                
+                <label>动画类型:</label>
+                <select id="animation">
+                    <option value="pulse">脉冲跳动</option>
+                    <option value="fade">渐隐渐现</option>
+                    <option value="scale">大小变化</option>
+                    <option value="none">无动画</option>
+                </select>
+                
+                <label>动画速度:</label>
+                <input type="range" id="speed" min="0.5" max="5" step="0.1" value="2.0">
+                <span id="speedValue">2.0秒</span>
+            </div>
+            
+            <div class="section">
+                <h3>📐 输出设置</h3>
+                <label>背景类型:</label>
+                <select id="backgroundType">
+                    <option value="transparent">透明背景（推荐）</option>
+                    <option value="green">绿幕背景</option>
+                    <option value="custom">自定义颜色</option>
+                </select>
+                
+                <label>自定义背景色:</label>
+                <input type="color" id="bgColor" value="#00ff00">
+                
+                <label>视频尺寸:</label>
+                <select id="resolution">
+                    <optgroup label="📱 竖屏 (9:16)">
+                        <option value="720x1280">720p 竖屏 (抖音/快手)</option>
+                        <option value="1080x1920" selected>1080p 竖屏 (Instagram/TikTok)</option>
+                        <option value="1440x2560">2K 竖屏 (高清短视频)</option>
+                    </optgroup>
+                    <optgroup label="🖥️ 横屏 (16:9)">
+                        <option value="1280x720">720p 横屏</option>
+                        <option value="1920x1080">1080p 横屏 (YouTube)</option>
+                        <option value="2560x1440">2K 横屏</option>
+                        <option value="3840x2160">4K 横屏</option>
+                    </optgroup>
+                    <optgroup label="🔲 方形 (1:1)">
+                        <option value="1080x1080">Instagram 方形</option>
+                        <option value="1440x1440">高清方形</option>
+                    </optgroup>
+                </select>
+                
+                <label>视频时长:</label>
+                <input type="range" id="duration" min="3" max="15" value="5">
+                <span id="durationValue">5秒</span>
+            </div>
+            
+            <button onclick="startPreview()">▶️ 开始预览</button>
+            <button onclick="downloadVideo()" style="background: #FF6B35;">🎥 下载视频 (WebM)</button>
+            <button onclick="downloadPNG()" style="background: #9C27B0;">🖼️ 下载PNG序列</button>
+            
+            <div class="status" id="status">
+                点击"开始预览"查看效果<br>
+                <small>💡 现已支持竖屏，完美适配短视频平台</small>
+            </div>
+        </div>
+        
+        <div class="preview">
+            <canvas id="canvas" width="540" height="960"></canvas>
+            <p>智能防清除预览 - 支持横屏/竖屏/方形</p>
+            <small>💡 完美适配抖音、TikTok、Instagram等各大平台</small>
+        </div>
+    </div>
+
+    <script>
+        let canvas = document.getElementById('canvas');
+        let ctx = canvas.getContext('2d');
+        let animationId;
+        let startTime;
+        let watermarkInstances = [];
+        
+        // 水印实例类
+        class WatermarkInstance {
+            constructor(id) {
+                this.id = id;
+                this.x = 0;
+                this.y = 0;
+                this.targetX = 0;
+                this.targetY = 0;
+                this.phase = Math.random() * Math.PI * 2; // 随机相位
+                this.seed = Math.random() * 1000; // 随机种子
+                this.lastUpdateTime = 0;
+                this.currentPath = [];
+                this.pathIndex = 0;
+                this.generateNewPath();
+            }
+            
+            generateNewPath() {
+                let moveMode = document.getElementById('moveMode').value;
+                let randomness = document.getElementById('randomness').value / 100;
+                this.currentPath = [];
+                
+                switch (moveMode) {
+                    case 'border':
+                        this.generateBorderPath(randomness);
+                        break;
+                    case 'random':
+                        this.generateRandomPath(randomness);
+                        break;
+                    case 'spiral':
+                        this.generateSpiralPath(randomness);
+                        break;
+                    case 'corners':
+                        this.generateCornerPath(randomness);
+                        break;
+                }
+                this.pathIndex = 0;
+            }
+            
+            generateBorderPath(randomness) {
+                let margin = 50;
+                let points = [];
+                
+                // 生成边框路径点
+                for (let i = 0; i < 20; i++) {
+                    let t = i / 20;
+                    let x, y;
+                    
+                    if (t < 0.25) {
+                        // 上边
+                        x = margin + (canvas.width - 2 * margin) * (t * 4);
+                        y = margin;
+                    } else if (t < 0.5) {
+                        // 右边
+                        x = canvas.width - margin;
+                        y = margin + (canvas.height - 2 * margin) * ((t - 0.25) * 4);
+                    } else if (t < 0.75) {
+                        // 下边
+                        x = canvas.width - margin - (canvas.width - 2 * margin) * ((t - 0.5) * 4);
+                        y = canvas.height - margin;
+                    } else {
+                        // 左边
+                        x = margin;
+                        y = canvas.height - margin - (canvas.height - 2 * margin) * ((t - 0.75) * 4);
+                    }
+                    
+                    // 添加随机扰动
+                    x += (Math.random() - 0.5) * 100 * randomness;
+                    y += (Math.random() - 0.5) * 100 * randomness;
+                    
+                    points.push({x, y});
+                }
+                
+                this.currentPath = points;
+            }
+            
+            generateRandomPath(randomness) {
+                let points = [];
+                let margin = 50;
+                
+                for (let i = 0; i < 15; i++) {
+                    let x = margin + Math.random() * (canvas.width - 2 * margin);
+                    let y = margin + Math.random() * (canvas.height - 2 * margin);
+                    points.push({x, y});
+                }
+                
+                this.currentPath = points;
+            }
+            
+            generateSpiralPath(randomness) {
+                let points = [];
+                let centerX = canvas.width / 2;
+                let centerY = canvas.height / 2;
+                let maxRadius = Math.min(canvas.width, canvas.height) / 3;
+                
+                for (let i = 0; i < 30; i++) {
+                    let t = i / 30;
+                    let angle = t * Math.PI * 4 + this.phase;
+                    let radius = maxRadius * t;
+                    
+                    let x = centerX + Math.cos(angle) * radius;
+                    let y = centerY + Math.sin(angle) * radius;
+                    
+                    // 添加随机扰动
+                    x += (Math.random() - 0.5) * 50 * randomness;
+                    y += (Math.random() - 0.5) * 50 * randomness;
+                    
+                    points.push({x, y});
+                }
+                
+                this.currentPath = points;
+            }
+            
+            generateCornerPath(randomness) {
+                let margin = 30;
+                let corners = [
+                    {x: margin, y: margin},
+                    {x: canvas.width - margin, y: margin},
+                    {x: canvas.width - margin, y: canvas.height - margin},
+                    {x: margin, y: canvas.height - margin}
+                ];
+                
+                // 随机打乱角落顺序
+                for (let i = corners.length - 1; i > 0; i--) {
+                    let j = Math.floor(Math.random() * (i + 1));
+                    [corners[i], corners[j]] = [corners[j], corners[i]];
+                }
+                
+                // 在角落之间添加中间点
+                let points = [];
+                for (let i = 0; i < corners.length; i++) {
+                    points.push(corners[i]);
+                    
+                    // 添加中间点
+                    let next = corners[(i + 1) % corners.length];
+                    let midX = (corners[i].x + next.x) / 2;
+                    let midY = (corners[i].y + next.y) / 2;
+                    
+                    // 添加随机偏移
+                    midX += (Math.random() - 0.5) * 200 * randomness;
+                    midY += (Math.random() - 0.5) * 200 * randomness;
+                    
+                    points.push({x: midX, y: midY});
+                }
+                
+                this.currentPath = points;
+            }
+            
+            update(elapsed) {
+                let moveSpeed = parseFloat(document.getElementById('moveSpeed').value);
+                
+                // 每2-5秒重新生成路径
+                if (elapsed - this.lastUpdateTime > 2 + Math.random() * 3) {
+                    this.generateNewPath();
+                    this.lastUpdateTime = elapsed;
+                }
+                
+                // 沿着路径移动
+                if (this.currentPath.length > 0) {
+                    let pathSpeed = moveSpeed * this.currentPath.length / 10;
+                    this.pathIndex = (this.pathIndex + pathSpeed / 60) % this.currentPath.length;
+                    
+                    let currentIndex = Math.floor(this.pathIndex);
+                    let nextIndex = (currentIndex + 1) % this.currentPath.length;
+                    let t = this.pathIndex - currentIndex;
+                    
+                    let current = this.currentPath[currentIndex];
+                    let next = this.currentPath[nextIndex];
+                    
+                    // 平滑插值
+                    this.x = current.x + (next.x - current.x) * t;
+                    this.y = current.y + (next.y - current.y) * t;
+                }
+                
+                // 确保在画布范围内
+                this.x = Math.max(50, Math.min(canvas.width - 50, this.x));
+                this.y = Math.max(30, Math.min(canvas.height - 30, this.y));
+            }
+        }
+        
+        // 更新画布尺寸
+        function updateCanvasSize() {
+            let resolution = document.getElementById('resolution').value;
+            let [width, height] = resolution.split('x').map(Number);
+            
+            // 设置实际分辨率
+            canvas.width = width;
+            canvas.height = height;
+            
+            // 计算显示尺寸（保持比例，适应容器）
+            let maxDisplayWidth = 400;
+            let maxDisplayHeight = 500;
+            let aspectRatio = width / height;
+            
+            let displayWidth, displayHeight;
+            
+            if (aspectRatio > 1) {
+                // 横屏
+                displayWidth = Math.min(maxDisplayWidth, width);
+                displayHeight = displayWidth / aspectRatio;
+            } else {
+                // 竖屏或方形
+                displayHeight = Math.min(maxDisplayHeight, height);
+                displayWidth = displayHeight * aspectRatio;
+            }
+            
+            canvas.style.width = displayWidth + 'px';
+            canvas.style.height = displayHeight + 'px';
+            
+            // 重新生成所有水印路径以适应新尺寸
+            if (watermarkInstances.length > 0) {
+                watermarkInstances.forEach(instance => {
+                    instance.generateNewPath();
+                });
+            }
+        }
+
+        // 更新显示值
+        function updateValues() {
+            document.getElementById('sizeValue').textContent = document.getElementById('size').value + 'px';
+            document.getElementById('opacityValue').textContent = document.getElementById('opacity').value + '%';
+            document.getElementById('speedValue').textContent = document.getElementById('speed').value + '秒';
+            document.getElementById('durationValue').textContent = document.getElementById('duration').value + '秒';
+            document.getElementById('countValue').textContent = document.getElementById('watermarkCount').value + '个';
+            document.getElementById('moveSpeedValue').textContent = document.getElementById('moveSpeed').value + 'x';
+            document.getElementById('randomnessValue').textContent = document.getElementById('randomness').value + '%';
+            
+            // 更新水印实例数量
+            let count = parseInt(document.getElementById('watermarkCount').value);
+            while (watermarkInstances.length < count) {
+                watermarkInstances.push(new WatermarkInstance(watermarkInstances.length));
+            }
+            while (watermarkInstances.length > count) {
+                watermarkInstances.pop();
+            }
+        }
+        
+        // 绑定事件
+        document.getElementById('size').oninput = updateValues;
+        document.getElementById('opacity').oninput = updateValues;
+        document.getElementById('speed').oninput = updateValues;
+        document.getElementById('duration').oninput = updateValues;
+        document.getElementById('watermarkCount').oninput = updateValues;
+        document.getElementById('moveSpeed').oninput = updateValues;
+        document.getElementById('randomness').oninput = updateValues;
+        
+        // 绑定选择框事件
+        document.getElementById('moveMode').onchange = function() {
+            watermarkInstances.forEach(instance => instance.generateNewPath());
+        };
+        document.getElementById('animation').onchange = function() {
+            // 动画改变时无需特殊处理，会自动生效
+        };
+        document.getElementById('resolution').onchange = function() {
+            updateCanvasSize();
+        };
+        
+        // 绘制水印
+        function drawFrame() {
+            let now = Date.now();
+            let elapsed = (now - startTime) / 1000;
+            
+            // 清空画布
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            
+            // 根据背景类型设置背景
+            let bgType = document.getElementById('backgroundType').value;
+            if (bgType === 'green') {
+                ctx.fillStyle = '#00ff00';
+                ctx.fillRect(0, 0, canvas.width, canvas.height);
+            } else if (bgType === 'custom') {
+                ctx.fillStyle = document.getElementById('bgColor').value;
+                ctx.fillRect(0, 0, canvas.width, canvas.height);
+            }
+            // transparent 不绘制背景，保持透明
+            
+            // 更新并绘制所有水印实例
+            watermarkInstances.forEach((instance, index) => {
+                instance.update(elapsed);
+                drawWatermarkInstance(instance, elapsed, index);
+            });
+        }
+        
+        // 绘制单个水印实例
+        function drawWatermarkInstance(instance, elapsed, index) {
+            let text = document.getElementById('text').value || 'Project Chimera';
+            let baseSize = parseInt(document.getElementById('size').value);
+            let baseOpacity = parseInt(document.getElementById('opacity').value) / 100;
+            let animation = document.getElementById('animation').value;
+            let speed = parseFloat(document.getElementById('speed').value);
+            
+            // 为不同实例添加变化，增加难以预测性
+            let sizeVariation = 1 + (Math.sin(elapsed + instance.phase) * 0.2);
+            let opacityVariation = 1 + (Math.sin(elapsed * 1.3 + instance.phase) * 0.3);
+            let size = baseSize * sizeVariation;
+            let opacity = Math.max(0.1, Math.min(1, baseOpacity * opacityVariation));
+            
+            // 计算动画效果
+            let animValue = calculateAnimationValue(animation, elapsed + instance.phase, speed);
+            
+            // 最终透明度
+            let finalOpacity = opacity * animValue.opacity;
+            
+            // 设置文字样式
+            ctx.save();
+            ctx.translate(instance.x, instance.y);
+            ctx.scale(animValue.scale * sizeVariation, animValue.scale * sizeVariation);
+            ctx.rotate(animValue.rotation + instance.phase * 0.1);
+            
+            ctx.font = `bold ${size}px Arial`;
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            
+            // 添加随机颜色变化（轻微）
+            let hue = (elapsed * 10 + instance.seed) % 360;
+            let saturation = 0; // 保持白色但可以轻微调色
+            let lightness = 100;
+            ctx.fillStyle = `hsla(${hue}, ${saturation}%, ${lightness}%, ${finalOpacity})`;
+            
+            // 添加阴影增强可见性
+            ctx.shadowColor = 'rgba(0, 0, 0, 0.5)';
+            ctx.shadowBlur = 3;
+            ctx.shadowOffsetX = 1;
+            ctx.shadowOffsetY = 1;
+            
+            // 绘制文字
+            ctx.fillText(text, 0, 0);
+            
+            // 为部分实例添加描边，增加辨识度
+            if (index % 2 === 0) {
+                ctx.strokeStyle = `rgba(0, 0, 0, ${finalOpacity * 0.6})`;
+                ctx.lineWidth = 1;
+                ctx.strokeText(text, 0, 0);
+            }
+            
+            ctx.restore();
+        }
+        
+        // 计算动画值
+        function calculateAnimationValue(animation, elapsed, speed) {
+            let t = (elapsed / speed) % 1;
+            let result = { opacity: 1, scale: 1, rotation: 0 };
+            
+            switch (animation) {
+                case 'pulse':
+                    result.opacity = 0.4 + 0.6 * (Math.sin(t * Math.PI * 2) * 0.5 + 0.5);
+                    result.scale = 0.85 + 0.3 * (Math.sin(t * Math.PI * 2) * 0.5 + 0.5);
+                    break;
+                case 'fade':
+                    result.opacity = 0.2 + 0.8 * (Math.sin(t * Math.PI * 2) * 0.5 + 0.5);
+                    break;
+                case 'scale':
+                    result.scale = 0.7 + 0.6 * (Math.sin(t * Math.PI * 2) * 0.5 + 0.5);
+                    break;
+                case 'none':
+                    // 即使无动画也保持轻微变化
+                    result.opacity = 0.8 + 0.2 * (Math.sin(t * Math.PI * 0.5) * 0.5 + 0.5);
+                    break;
+            }
+            
+            return result;
+        }
+        
+        // 开始预览
+        function startPreview() {
+            if (animationId) cancelAnimationFrame(animationId);
+            startTime = Date.now();
+            
+            // 重置所有水印实例
+            watermarkInstances.forEach(instance => {
+                instance.generateNewPath();
+                instance.lastUpdateTime = 0;
+            });
+            
+            function animate() {
+                drawFrame();
+                animationId = requestAnimationFrame(animate);
+            }
+            
+            animate();
+            document.getElementById('status').textContent = '预览中...';
+        }
+        
+        // 下载视频
+        async function downloadVideo() {
+            document.getElementById('status').textContent = '正在生成视频...';
+            
+            let duration = parseInt(document.getElementById('duration').value);
+            let fps = 30;
+            let bgType = document.getElementById('backgroundType').value;
+            
+            // 设置画布尺寸
+            let resolution = document.getElementById('resolution').value;
+            let [width, height] = resolution.split('x').map(Number);
+            canvas.width = width;
+            canvas.height = height;
+            
+            try {
+                // 创建支持透明度的视频流
+                let stream = canvas.captureStream(fps);
+                let options = {};
+                
+                if (bgType === 'transparent') {
+                    // 尝试使用支持透明度的编码器
+                    options = {
+                        mimeType: 'video/webm; codecs=vp9',
+                        videoBitsPerSecond: 8000000
+                    };
+                } else {
+                    options = {
+                        mimeType: 'video/webm; codecs=vp8'
+                    };
+                }
+                
+                let recorder = new MediaRecorder(stream, options);
+                let chunks = [];
+                
+                recorder.ondataavailable = e => chunks.push(e.data);
+                recorder.onstop = () => {
+                    let blob = new Blob(chunks, {type: 'video/webm'});
+                    let url = URL.createObjectURL(blob);
+                    let a = document.createElement('a');
+                    a.href = url;
+                    a.download = bgType === 'transparent' ? 'watermark-transparent.webm' : 'watermark.webm';
+                    a.click();
+                    
+                    document.getElementById('status').innerHTML = 
+                        '视频已下载！<br><small>WebM格式支持透明背景</small>';
+                    
+                    // 恢复预览尺寸
+                    canvas.width = 640;
+                    canvas.height = 360;
+                    startPreview();
+                };
+                
+                recorder.start();
+                startTime = Date.now();
+                
+                // 录制指定时长
+                setTimeout(() => {
+                    recorder.stop();
+                }, duration * 1000);
+                
+            } catch (error) {
+                document.getElementById('status').innerHTML = 
+                    '生成失败，请尝试PNG序列<br><small>某些浏览器不支持透明视频</small>';
+                console.error(error);
+            }
+        }
+        
+        // 下载PNG序列（最佳透明背景方案）
+        async function downloadPNG() {
+            document.getElementById('status').textContent = '正在生成PNG序列...';
+            
+            let duration = parseInt(document.getElementById('duration').value);
+            let fps = 15; // PNG序列用较低帧率减少文件数量
+            let frames = duration * fps;
+            
+            // 设置画布尺寸
+            let resolution = document.getElementById('resolution').value;
+            let [width, height] = resolution.split('x').map(Number);
+            canvas.width = width;
+            canvas.height = height;
+            
+            startTime = Date.now();
+            
+            // 创建ZIP文件的替代方案：逐帧下载
+            for (let i = 0; i < frames; i++) {
+                // 计算当前帧时间
+                let currentTime = i / fps;
+                startTime = Date.now() - currentTime * 1000;
+                
+                // 绘制当前帧
+                drawFrame();
+                
+                // 导出为PNG
+                canvas.toBlob(function(blob) {
+                    let url = URL.createObjectURL(blob);
+                    let a = document.createElement('a');
+                    a.href = url;
+                    a.download = `watermark_frame_${String(i).padStart(4, '0')}.png`;
+                    a.click();
+                    URL.revokeObjectURL(url);
+                }, 'image/png');
+                
+                // 等待一点时间避免浏览器卡顿
+                await new Promise(resolve => setTimeout(resolve, 100));
+                
+                // 更新进度
+                document.getElementById('status').textContent = 
+                    `正在生成PNG序列... ${i + 1}/${frames}`;
+            }
+            
+            document.getElementById('status').innerHTML = 
+                `PNG序列已下载！共${frames}帧<br><small>在视频编辑软件中导入为图片序列</small>`;
+            
+            // 恢复预览尺寸
+            canvas.width = 640;
+            canvas.height = 360;
+            startPreview();
+        }
+        
+        // 初始化
+        updateValues();
+        updateCanvasSize(); // 设置正确的画布尺寸
+        // 创建初始水印实例
+        for (let i = 0; i < 3; i++) {
+            watermarkInstances.push(new WatermarkInstance(i));
+        }
+        startPreview();
+    </script>
+</body>
+</html>

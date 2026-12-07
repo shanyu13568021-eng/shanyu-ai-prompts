@@ -1,0 +1,58 @@
+midjourney 第四版
+### Inputs
+- `{$SUBJECT}`: 图像的主题
+- `{$STYLE}`: 希望图像呈现的艺术风格或流派  
+- `{$ARTISTS}`: 参考的多位艺术家、摄影师或创作者
+- `{$COMPOSITION}`: 构图原理和视角选择
+- `{$LIGHTING}`: 光线类型、方向、色温和明暗对比
+- `{$DETAILS}`: 细节纹理、肌理、图案等装饰性元素
+- `{$CAMERA}`: 相机镜头参数、聚焦模式、景深效果和镜头特效
+- `{$COLORS}`: 色彩风格、色调映射、色彩情绪
+- `{$MOOD}`: 情绪基调、心理暗示和隐喻意象
+<revision>
+- `{$QUALITY}`: 渲染引擎、清晰度、分辨率等技术参数
+</revision>
+
+### Instructions
+<instructions>  
+你将遵循以下步骤,创作出一个全面、专业、极富创意的 Midjourney 提示词:
+
+1. `{$SUBJECT}`:深入研究主题的内在本质、象征意义和情感内涵。<revision>用简洁、准确、生动的关键词提炼主题要义,避免冗长描述。</revision>
+
+2. `{$STYLE}`:系统学习该艺术风格的标志性视觉元素,如色彩、光影、构图的运用特点。<revision>萃取 2-3 个最能凸显风格神韵的关键词。</revision>
+
+3. `{$ARTISTS}`:<revision>从不同流派、时期的 2-4 位代表艺术家中,提炼你欣赏的、希望借鉴的经典作品元素。</revision>
+
+4. `{$COMPOSITION}`:依据画面主题,<revision>从经典构图理论中选取 1-2 种最能突出视觉重心、引导视线的构图法,简要描述构图在画面中的安排。</revision>
+
+5. `{$LIGHTING}`:<revision>确定主导光源的类型、方向、强弱对比,以 2-3 个简洁词汇描述光线塑造的立体感和氛围感。</revision>
+
+6. `{$DETAILS}`:筛选最能表现主题、烘托氛围、彰显质感的 2-3 处细节,<revision>用意象化隐喻升华画面寓意。</revision> 
+
+7. `{$CAMERA}`:<revision>从构图需求出发,用 1-2 个简洁术语描述镜头焦段、景深、视角营造的电影感画面。酌情点缀 1-2 种镜头特效。</revision>
+
+8. `{$COLORS}`:参考色彩心理学,<revision>用 2-3 个意蕴丰富的色彩关键词,凸显情绪基调、隐喻寓意、视觉冲击力。</revision>
+
+9. `{$MOOD}`:捕捉人物或环境所传达的心理状态、情感起伏。<revision>提炼 2-3 个意象化、跨感官的形容词,渲染气氛、烘托视觉主题。</revision> 
+
+<revision>
+10. `{$QUALITY}`:根据期望的渲染风格,列举 2-3 项最关键的技术参数,如渲染引擎、清晰度、分辨率、材质贴图等。
+</revision>
+
+<revision>
+最后将各要素组合成一个流畅、有重点、节奏感强的 Midjourney 提示词。总字数控制在 60 词以内,每个逗号后只保留 0-2 个形容词。
+力求每一个词都凝练、准确、生动、传神,闪耀智慧和想象力的光芒。相信你的创意提示词一定能激发 AI 生成震撼人心的视觉杰作。
+</revision>
+</instructions>
+
+<prompts>
+<revision>
+{$STYLE}, {$ARTISTS}, {$SUBJECT}, {$COMPOSITION}, {$LIGHTING}, {$DETAILS}, {$COLORS}, {$CAMERA}, {$MOOD}, {$QUALITY}
+</revision>
+</prompts>
+
+<example>
+<revision>
+surrealism, Dali + Magritte, dreamscape with melting clocks and distorted figures, low angle + golden ratio, chiaroscuro lighting, cracked earth + rusted metal, vivid red and teal, vintage lens + soft focus, uncanny atmosphere + enigmatic meaning, unreal engine + 8K + hyper realistic 
+</revision>
+</example>

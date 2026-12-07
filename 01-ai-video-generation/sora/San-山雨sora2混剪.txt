@@ -1,0 +1,968 @@
+# 🔥 Sora 2 十秒混剪爆弹系统
+
+> **作者：San-山雨**  
+> **版本：3.0 - 实战革命版**  
+> **核心理念：不做连续叙事，做情绪注射器**  
+> **一次生成，10秒包含10-20个画面的超燃混剪**
+
+---
+
+## 📋 核心原则
+
+```yaml
+预告片 ≠ 故事缩小版
+预告片 = 10秒情绪炸弹
+
+特点：
+  ✓ 跳跃>连贯（刺激来自冲击）
+  ✓ 悬念>完整（不说完才诱人）
+  ✓ 每帧都是高潮（没有铺垫）
+  ✓ 音乐是骨架（画面跟节奏）
+  ✓ 0.5-1秒/画面（快到无法思考）
+
+Sora 10秒限制 = 完美预告片单元
+```
+
+---
+
+## 🎵 系统1：BPM驱动引擎
+
+### 音乐节奏决定一切
+
+```yaml
+预告片常用BPM：
+
+慢燃型: 60-80 BPM
+  - 每拍1秒
+  - 10秒 = 10-16拍
+  - 10-16个画面
+  - 适合：恐怖、剧情、悬疑
+
+标准型: 100-120 BPM  
+  - 每拍0.5秒
+  - 10秒 = 20拍
+  - 15-20个画面
+  - 适合：动作、科幻、冒险
+
+快燃型: 140-160 BPM
+  - 每拍0.4秒
+  - 10秒 = 25拍
+  - 20-25个画面
+  - 适合：动作高潮、电音、极限运动
+
+疯狂型: 170+ BPM
+  - 每拍0.35秒
+  - 10秒 = 28+拍
+  - 25-30个画面（极限）
+  - 适合：实验、电子、疯狂蒙太奇
+```
+
+### BPM计算公式
+
+```
+画面数量 = (BPM ÷ 60) × 10秒 × 0.8
+
+解释：
+  - BPM ÷ 60 = 每秒拍数
+  - × 10 = 总拍数
+  - × 0.8 = 考虑部分画面占2拍（80%系数）
+
+示例：
+  120 BPM: (120÷60)×10×0.8 = 16个画面
+  140 BPM: (140÷60)×10×0.8 = 18.7 ≈ 19个画面
+```
+
+---
+
+## 💥 系统2：情绪强度编码（1-10分）
+
+### 情绪分级标准
+
+```yaml
+Level 1-2: 【静谧】
+  视觉：慢动作、空镜头、柔光
+  用途：开场建立、喘息点
+  示例："Empty room, dust floats, silent"
+
+Level 3-4: 【暗涌】
+  视觉：细节特写、轻微不安
+  用途：铺垫紧张
+  示例："Hand trembles, shadow creeps"
+
+Level 5-6: 【动荡】
+  视觉：快速移动、追逐
+  用途：节奏加快
+  示例："Running feet, camera shake"
+
+Level 7-8: 【冲击】
+  视觉：爆炸/碰撞、极端特写
+  用途：第一波高潮
+  示例："Glass shatters, shards fly"
+
+Level 9-10: 【毁灭】
+  视觉：大场面、极端视觉
+  用途：终极高潮
+  示例："City explodes, apocalyptic"
+```
+
+### 经典情绪曲线
+
+```yaml
+【双峰型】（最常用，适合90%预告片）
+  3-4-5-6-7-8-7-6-3-5-7-8-9-10-9-2
+  
+  分析：
+    开场(3-4): 建立
+    爬升(5-7): 引入冲突
+    第一峰(8): 初次高潮
+    下降(7-6-3): 喘息/转折
+    再爬(5-7-8): 蓄力
+    终极峰(9-10): 最强冲击
+    余韵(9-2): 留白/logo
+
+【阶梯型】（适合渐进式）
+  3-3-4-4-5-5-6-6-7-7-8-8-9-9-10-2
+  
+  特点：稳定递增，可预测性高
+
+【过山车】（适合混乱/疯狂）
+  2-7-3-8-4-9-2-10-5-3-9-2-10-1
+  
+  特点：极端跳跃，不可预测
+
+【持续轰炸】（适合纯动作）
+  5-7-7-8-8-9-7-8-9-8-9-10-9-10-8-2
+  
+  特点：高位持续，无喘息
+```
+
+---
+
+## 🎬 系统3：12种视觉冲击类型
+
+### 画面类型库
+
+```yaml
+Type 1: 【启示 Reveal】
+  冲击值：7/10
+  时长：1-2秒
+  描述："Darkness, sudden light reveals [主体]"
+  用途：开场、转折点
+
+Type 2: 【冲撞 Rush】
+  冲击值：9/10
+  时长：0.5-1秒
+  描述："[物体] rushes toward camera, fills frame"
+  用途：动作高潮、追逐
+
+Type 3: 【崩塌 Collapse】
+  冲击值：8/10
+  时长：1-1.5秒
+  描述："[结构] crumbles slow-motion, debris floats"
+  用途：破坏场面、灾难
+
+Type 4: 【对峙 Standoff】
+  冲击值：6/10
+  时长：0.3秒×2
+  描述："Eyes intense → Cut reverse fierce eyes"
+  用途：对抗、紧张
+
+Type 5: 【武器 Weapon】
+  冲击值：7/10
+  时长：0.5秒
+  描述："[武器] close-up, metallic gleam"
+  用途：战斗、威胁
+
+Type 6: 【行军 March】
+  冲击值：8/10
+  时长：1秒
+  描述："Group walks toward camera, hero lit"
+  用途：团队、决心
+
+Type 7: 【闪回 Flash】
+  冲击值：5/10
+  时长：0.3秒
+  描述："Brief memory, overexposed, nostalgic"
+  用途：回忆、对比
+
+Type 8: 【恐惧 Dread】
+  冲击值：7/10
+  时长：0.5秒
+  描述："Dutch angle, distorted, panic face"
+  用途：恐怖、不安
+
+Type 9: 【爆炸 Blast】
+  冲击值：10/10
+  时长：0.5-1秒
+  描述："Explosion blooms, fireball, shakes"
+  用途：最强冲击
+
+Type 10: 【呼吸 Pause】
+  冲击值：3/10
+  时长：1-2秒
+  描述："Character exhales, calm before storm"
+  用途：喘息、对比
+
+Type 11: 【标题 Title】
+  冲击值：6/10
+  时长：0.5-1秒
+  描述："Bold text slams: '[文字]' shatters"
+  用途：信息传递
+
+Type 12: 【终局 Finale】
+  冲击值：9/10
+  时长：1-2秒
+  描述："Hero stands, wide epic, freeze, fade"
+  用途：收尾、定格
+```
+
+### 类型组合公式
+
+```yaml
+【动作片】
+Reveal→Rush→Rush→Weapon→Blast→
+Standoff→March→Collapse→Rush→Blast→Finale
+
+【恐怖片】
+Pause→Dread→Flash→Dread→Rush→
+Pause→Dread→Blast→Dread→Collapse→Finale
+
+【科幻片】
+Reveal→March→Title→Collapse→Rush→
+Pause→Weapon→Blast→Reveal→March→Finale
+
+【剧情片】
+Pause→Flash→Standoff→Flash→Reveal→
+Pause→Standoff→Flash→Rush→Pause→Finale
+```
+
+---
+
+## 🎨 系统4：色彩情绪编码
+
+### 8种色彩情绪
+
+```yaml
+【冷静蓝 Calm Blue】
+  情绪：3-4/10
+  用途：开场、科幻、冰冷
+  指令："Color: Deep blue, desaturated"
+
+【紧张青 Tension Teal】
+  情绪：5-6/10
+  用途：悬疑、不安
+  指令："Color: Teal cyan, muted"
+
+【战斗橙 Combat Orange】
+  情绪：8-9/10
+  用途：动作、爆炸
+  指令："Color: Orange fire, high contrast"
+
+【恐惧绿 Dread Green】
+  情绪：7-8/10
+  用途：恐怖、病态
+  指令："Color: Sickly green, low sat"
+
+【危险红 Danger Red】
+  情绪：10/10
+  用途：血腥、警报
+  指令："Color: Pure red, saturated"
+
+【虚无黑 Void Black】
+  情绪：1-2/10
+  用途：喘息、死亡
+  指令："Color: Pure black, void"
+
+【神圣白 Divine White】
+  情绪：9/10（正面）
+  用途：启示、爆炸
+  指令："Color: Overexposed white"
+
+【迷幻紫 Psychedelic Purple】
+  情绪：7-8/10
+  用途：魔法、超自然
+  指令："Color: Vibrant purple"
+```
+
+### 色彩旅程公式
+
+```yaml
+【标准动作片】
+蓝(冷静)→青(不安)→橙(冲突)→红(危机)→
+黑(绝望)→橙(反击)→白(胜利)
+
+【恐怖片】
+暖色(安全)→去色(怀疑)→绿(威胁)→黑(袭击)→
+红(血腥)→绿(持续)→黑(结局)
+
+【科幻片】
+蓝(科技)→紫(异常)→青(发现)→橙(冲突)→
+红(危机)→白(爆发)→蓝(新秩序)
+```
+
+---
+
+## 🔊 系统5：音效层次架构
+
+### 5层音频系统
+
+```yaml
+【层次1：音乐骨架】
+  作用：决定BPM和节奏
+  类型：
+    - Epic orchestral (史诗管弦)
+    - Electronic pulse (电子脉冲)
+    - Hip-hop beat (嘻哈节拍)
+    - Trailer hybrid (预告片混合)
+
+【层次2：冲击音效】
+  作用：标记每个切换点
+  类型：
+    - BOOM (低频冲击)
+    - WHOOSH (快速划过)
+    - SLAM (重击)
+    - CLANG (金属碰撞)
+    - CRASH (破碎)
+  指令："Audio: BOOM on cut"
+
+【层次3：环境音床】
+  作用：持续氛围
+  类型：
+    - 风声/火焰/机械/呼吸/心跳
+  指令："Audio: Wind howl throughout"
+
+【层次4：对话碎片】
+  作用：增加悬念
+  规则：1-3个词，不完整
+  示例："No..." / "It's coming" / "Run!"
+  指令："Audio: Voice whispers 'no...'"
+
+【层次5：静音武器】
+  作用：对比冲击
+  技巧：高潮前0.5秒静音，然后爆发
+  指令："Audio: SUDDEN SILENCE, then BLAST"
+```
+
+---
+
+## 📐 终极提示词模板
+
+### 核心模板结构
+
+```
+10-second [类型] hyper-trailer. [画面数量] rapid cuts. 
+[BPM] BPM rhythm synchronized.
+
+TIMING & STRUCTURE:
+[时间]: [Type] | [描述] | Mood [1-10] | Color: [色彩] | Audio: [音效]
+[时间]: [Type] | [描述] | Mood [1-10] | Color: [色彩] | Audio: [音效]
+...
+[重复15-20次]
+
+STYLE: [视觉风格描述]. Fast cuts on beat. 
+Maximum impact. [特殊要求].
+
+AUDIO: [音乐类型], [音效重点], [高潮设计].
+```
+
+### 时间标记格式
+
+```yaml
+精确标记法：
+  0:00-1:00 = 0到1秒
+  1:00-1:50 = 1秒到1.5秒
+  1:50-2:00 = 1.5秒到2秒
+
+关键：
+  - 用秒:帧格式 (1:00 = 1秒0帧)
+  - 每50帧 = 0.5秒 (假设24fps)
+  - Sora能理解这种精确标记
+```
+
+---
+
+## 🎯 实战模板库
+
+### 模板1：动作爆破预告片（120 BPM，17画面）
+
+```
+10-second action blockbuster hyper-trailer. 17 rapid cuts. 
+120 BPM synchronized.
+
+TIMING & STRUCTURE:
+0:00-1:00: Reveal | Black screen sudden | Mood 1 | Color: Black | Audio: Silence
+1:00-1:50: Reveal | Eyes snap open extreme close | Mood 5 | Color: Blue | Audio: BOOM
+1:50-2:00: Title | "THEY'RE COMING" text slams | Mood 6 | Color: Red | Audio: Impact
+2:00-2:50: Weapon | Gun loaded, barrel gleam | Mood 7 | Color: Steel | Audio: Click-clack
+2:50-3:00: Blast | Explosion fireball erupts | Mood 10 | Color: Orange | Audio: BLAST
+3:00-3:50: Collapse | Car flips slow-motion | Mood 9 | Color: Orange | Audio: Metal crunch
+3:50-4:00: Rush | Hero rolls, stands ready | Mood 8 | Color: Orange smoke | Audio: Grunt
+4:00-4:50: Standoff | Villain face, evil smirk | Mood 7 | Color: Teal shadow | Audio: Laugh
+4:50-5:00: Rush | Helicopter strafing run | Mood 8 | Color: Blue-orange | Audio: Rotors
+5:00-6:00: Pause | Hero exhales, determined | Mood 3 | Color: Desaturated | Audio: Breath
+6:00-6:50: March | Army advances toward camera | Mood 7 | Color: Teal | Audio: March drums
+6:50-7:00: Title | "NOVEMBER 15" text impact | Mood 6 | Color: White | Audio: SLAM
+7:00-7:50: Standoff | Fists collide close-up | Mood 9 | Color: Red | Audio: BOOM
+7:50-8:00: Blast | Glass window shatters | Mood 10 | Color: White shards | Audio: Shatter
+8:00-8:50: Collapse | City skyline explodes wide | Mood 10 | Color: Orange-red | Audio: Apocalypse
+8:50-9:00: Finale | Hero silhouette, backlit | Mood 9 | Color: Epic backlight | Audio: Final chord
+9:00-10:0: Title | Logo black gold text | Mood 2 | Color: Black gold | Audio: Silence
+
+STYLE: High contrast teal-orange. Cinematic blockbuster 
+aesthetic. Lens flares. Fast cuts perfectly on beat. 
+Maximum adrenaline. No dialogue.
+
+AUDIO: Epic orchestral hybrid. Rising bass throughout. 
+Impact booms on each cut. Silence before final explosion. 
+Triumphant chord on freeze frame.
+```
+
+---
+
+### 模板2：恐怖惊悚预告片（80 BPM，15画面）
+
+```
+10-second horror psychological thriller hyper-trailer. 
+15 cuts. 80 BPM slow dread rhythm.
+
+TIMING & STRUCTURE:
+0:00-1:00: Pause | Empty hallway, dust in light | Mood 2 | Color: Warm desat | Audio: Silence
+1:00-2:00: Dread | Door slowly creaks open | Mood 3 | Color: Shadow creep | Audio: Creak low
+2:00-2:50: Flash | Happy family photo flashes | Mood 5 | Color: Overexposed | Audio: Laugh echo
+2:50-3:00: Dread | Same photo now decayed | Mood 7 | Color: Sickly green | Audio: Music stops
+3:00-4:00: Pause | Hand trembles holding phone | Mood 6 | Color: Blue phone glow | Audio: Heartbeat
+4:00-4:50: Dread | Shadow moves on wall | Mood 8 | Color: Black spreading | Audio: Low frequency
+4:50-5:00: Dread | Eyes wide, pupils dilate | Mood 9 | Color: Pale terrified | Audio: Gasp sharp
+5:00-6:00: Rush | Running feet motion blur | Mood 9 | Color: Motion blur | Audio: Breath panic
+6:00-6:50: Blast | Door slams shut violent | Mood 8 | Color: Darkness | Audio: SLAM
+6:50-7:00: Title | "IT KNOWS" text blood drip | Mood 7 | Color: Blood red | Audio: Whisper
+7:00-8:00: Dread | Mirror reflection wrong delayed | Mood 10 | Color: Distorted face | Audio: Screech
+8:00-8:50: Blast | Scream face extreme close | Mood 10 | Color: Red veins | Audio: SCREAM
+8:50-9:00: Pause | Cut to pure black | Mood 1 | Color: Black void | Audio: Silence
+9:00-9:50: Dread | Child voice in darkness | Mood 8 | Color: Black | Audio: "mommy?"
+9:50-10:0: Title | Title flickers glitch | Mood 5 | Color: White flicker | Audio: Static
+
+STYLE: Desaturated sickly palette. Psychological dread. 
+Dutch angles. Grain texture. Slow build to jump scares 
+at 5s and 8s. Uncomfortable silence between impacts.
+
+AUDIO: Ambient dread low frequency. Heartbeat building. 
+Single piano notes. Jump scare screeches at precise moments. 
+Child voice final chills. Static glitch end.
+```
+
+---
+
+### 模板3：科幻史诗预告片（140 BPM，19画面）
+
+```
+10-second sci-fi epic space opera hyper-trailer. 
+19 cuts. 140 BPM fast rhythm.
+
+TIMING & STRUCTURE:
+0:00-0:50: Reveal | Deep space, stars | Mood 3 | Color: Deep blue | Audio: Space ambient
+0:50-1:00: Title | "2157" text materializes | Mood 4 | Color: Neon cyan | Audio: Digital beep
+1:00-1:50: March | Spaceship bridge crew | Mood 5 | Color: Blue tech light | Audio: Computer hum
+1:50-2:00: Standoff | Captain eyes determined | Mood 6 | Color: Teal | Audio: Breath focus
+2:00-2:50: Reveal | Alien fleet emerges shadow | Mood 7 | Color: Red organic | Audio: Ominous drone
+2:50-3:00: Flash | Voice: "They came" | Mood 6 | Color: Red | Audio: Voiceover echo
+3:00-3:50: Weapon | Laser cannon charges up | Mood 7 | Color: Blue energy glow | Audio: Charge whine
+3:50-4:00: Blast | Fire! beam shoots | Mood 9 | Color: White bright beam | Audio: BLAST
+4:00-4:50: Rush | Space battle explosions chaos | Mood 9 | Color: Multi-color blasts | Audio: War sounds
+4:50-5:00: Collapse | Ship spinning damaged fire | Mood 8 | Color: Orange flames | Audio: Alarms blaring
+5:00-6:00: Pause | Pilot face, jaw set resolve | Mood 6 | Color: Orange glow face | Audio: Heavy breath
+6:00-6:50: Weapon | Fist pounds console hard | Mood 7 | Color: Red alert flash | Audio: THUD metal
+6:50-7:00: Title | "For Earth" text appears | Mood 7 | Color: Blue patriotic | Audio: Voice echo
+7:00-7:50: Rush | Fleet jumps hyperspace streaks | Mood 9 | Color: White blue streak | Audio: Whoosh massive
+7:50-8:00: Reveal | Planet surface alien terrain | Mood 8 | Color: Green alien world | Audio: Rumble deep
+8:00-8:50: March | Army deploys, thousands march | Mood 9 | Color: Teal-orange epic | Audio: March epic drums
+8:50-9:00: Finale | Hero close-up heroic | Mood 8 | Color: Dramatic side light | Audio: Breath determined
+9:00-9:50: Blast | Massive explosion planet-scale | Mood 10 | Color: White-orange | Audio: BOOM ultimate
+9:50-10:0: Title | Studio logo hologram | Mood 7 | Color: Hologram blue | Audio: Resolve chord
+
+STYLE: Teal-orange sci-fi palette. Lens flares. Epic scale. 
+Rapid cuts synchronized perfectly. Massive scope. 
+Photorealistic VFX aesthetic. Hero lighting throughout.
+
+AUDIO: Epic orchestral with electronic elements. Rising 
+intensity. Bass drops on action. Voiceover inspirational. 
+Massive BOOM climax. Triumphant resolve chord.
+```
+
+---
+
+### 模板4：剧情情感预告片（100 BPM，13画面）
+
+```
+10-second emotional drama hyper-trailer. 13 cuts. 
+100 BPM moderate emotional rhythm.
+
+TIMING & STRUCTURE:
+0:00-1:00: Pause | Woman stares out rain window | Mood 3 | Color: Cool blue grey | Audio: Rain patter
+1:00-2:00: Flash | Quick happy memory: laughing | Mood 6 | Color: Warm overexposed | Audio: Laughter echo
+2:00-2:50: Pause | Back to present, tears form | Mood 5 | Color: Cool grey | Audio: Breath shaky
+2:50-3:00: Flash | Memory: argument, shouting | Mood 7 | Color: Harsh red | Audio: Shout muffled
+3:00-4:00: Standoff | Man's face, regret pain | Mood 6 | Color: Warm desat | Audio: Silence heavy
+4:00-5:00: Reveal | Hand reaches for phone | Mood 5 | Color: Soft light | Audio: Phone vibrate
+5:00-5:50: Flash | Memory: hands intertwined | Mood 7 | Color: Golden warm | Audio: Music swell
+5:50-6:00: Pause | Phone screen: "I'm sorry" text | Mood 8 | Color: Blue glow face | Audio: Message ping
+6:00-7:00: Standoff | Woman reads, eyes widen | Mood 7 | Color: Blue-warm mix | Audio: Breath catch
+7:00-7:50: Rush | She stands abruptly, grabs coat | Mood 8 | Color: Motion blur warm | Audio: Rush sounds
+7:50-8:00: Title | "SOMETIMES" text fades in | Mood 6 | Color: Soft white | Audio: Piano note
+8:00-9:00: Finale | Running in rain toward someone | Mood 9 | Color: Rain blur lights | Audio: Music peak
+9:00-10:0: Finale | Embrace silhouette freeze frame | Mood 8 | Color: Backlit rain | Audio: Resolve soft
+
+STYLE: Natural desaturated with warm memory flashes. 
+Soft focus on emotions. Intimate framing. Rain texture 
+throughout. Genuine human moments. No melodrama.
+
+AUDIO: Gentle piano building. Rain constant. Memory 
+moments have warm music swell. Silence in key emotional 
+beats. Triumphant but restrained finale. Hopeful resolve.
+```
+
+---
+
+### 模板5：疯狂实验片（170 BPM，25画面）
+
+```
+10-second experimental hyper-kinetic art trailer. 
+25 rapid-fire cuts. 170 BPM insane rhythm.
+
+TIMING & STRUCTURE:
+0:00-0:40: Flash | Eye blinks | Mood 5 | Color: Multi | Audio: Click
+0:40-0:80: Blast | Color explosion | Mood 8 | Color: Rainbow | Audio: BOOM
+0:80-1:20: Rush | Face distorts | Mood 7 | Color: Glitch | Audio: Screech
+1:20-1:60: Flash | City lights blur | Mood 6 | Color: Neon | Audio: Whoosh
+1:60-2:00: Weapon | Hand reaches out | Mood 5 | Color: Red | Audio: Thud
+2:00-2:40: Collapse | Reality breaks apart | Mood 9 | Color: Fractal | Audio: Shatter
+2:40-2:80: Dread | Scream silent | Mood 8 | Color: Inverted | Audio: Reverse
+2:80-3:20: Rush | Falling infinite | Mood 9 | Color: Void | Audio: Wind rush
+3:20-3:60: Flash | Childhood memory snap | Mood 6 | Color: Sepia | Audio: Music box
+3:60-4:00: Blast | Explosion geometric | Mood 10 | Color: White | Audio: BLAST
+4:00-4:40: Pause | Moment frozen | Mood 3 | Color: Greyscale | Audio: Silence
+4:40-4:80: Rush | Particles swarm | Mood 7 | Color: Blue | Audio: Swarm
+4:80-5:20: Reveal | Face reforms | Mood 6 | Color: Flesh | Audio: Organic
+5:20-5:60: Flash | Numbers cascade | Mood 8 | Color: Green code | Audio: Digital
+5:60-6:00: Weapon | Eye extreme close | Mood 7 | Color: Iris detail | Audio: Focus
+6:00-6:40: Collapse | World inverts | Mood 9 | Color: Negative | Audio: Invert
+6:40-6:80: Rush | Tunnel zoom | Mood 8 | Color: Rainbow | Audio: Whoosh deep
+6:80-7:20: Blast | Light explodes | Mood 10 | Color: Pure white | Audio: BOOM
+7:20-7:60: Dread | Darkness sudden | Mood 4 | Color: Black | Audio: Cut
+7:60-8:00: Flash | Birth/death image | Mood 9 | Color: Red | Audio: Life
+8:00-8:40: Standoff | Two faces merge | Mood 8 | Color: Mirror | Audio: Glitch
+8:40-8:80: Rush | Everything accelerates | Mood 10 | Color: Blur all | Audio: Accelerate
+8:80-9:20: Collapse | Reality collapses | Mood 10 | Color: Void | Audio: Collapse
+9:20-9:60: Pause | Single breath | Mood 2 | Color: Grey | Audio: Breath
+9:60-10:0: Title | "?" appears | Mood 5 | Color: White | Audio: Silence
+
+STYLE: Glitch aesthetic. Reality distortion. Maximum 
+visual chaos. No coherent narrative. Pure sensory 
+overload. Every frame different. Experimental cinema.
+
+AUDIO: Electronic glitch chaos. Random samples. Bass 
+drops. Silence weapons. Pure sonic assault. Ends in 
+existential question mark silence.
+```
+
+---
+
+## ⚡ 5步快速生成流程
+
+### Step 1: 选择类型和BPM（30秒）
+
+```yaml
+问自己：
+  - 什么类型？ → [动作/恐怖/科幻/剧情/实验]
+  - 什么节奏？ → [慢燃80/标准120/快燃140/疯狂170]
+  - 什么情绪？ → [紧张/恐惧/史诗/温情/混乱]
+
+决策矩阵：
+  动作片 → 120 BPM
+  恐怖片 → 80 BPM
+  科幻片 → 140 BPM
+  剧情片 → 100 BPM
+  实验片 → 170 BPM
+```
+
+### Step 2: 选择情绪曲线（1分钟）
+
+```yaml
+从4种公式选择：
+  
+  需要经典结构 → 双峰型
+  需要稳定递增 → 阶梯型
+  需要惊喜混乱 → 过山车
+  需要持续高能 → 轰炸型
+
+画出曲线：
+  在纸上或脑中画出10秒的情绪波形
+```
+
+### Step 3: 分配画面类型（2分钟）
+
+```yaml
+根据BPM计算画面数：
+  80 BPM → 13-15个画面
+  100 BPM → 15-17个画面
+  120 BPM → 17-19个画面
+  140 BPM → 19-22个画面
+  170 BPM → 23-26个画面
+
+从12种类型选择并排列：
+  开场：Reveal/Pause
+  爬升：Rush/Weapon/Standoff
+  高潮：Blast/Collapse
+  喘息：Pause/Flash
+  收尾：Finale/Title
+
+示例（17画面，动作片）：
+  1.Reveal 2.Title 3.Weapon 4.Blast 5.Collapse 
+  6.Rush 7.Standoff 8.Rush 9.Pause 10.March 
+  11.Title 12.Standoff 13.Blast 14.Collapse 
+  15.Blast 16.Finale 17.Title
+```
+
+### Step 4: 填充提示词模板（5分钟）
+
+```yaml
+使用核心模板：
+  1. 复制对应类型模板
+  2. 调整画面数量
+  3. 为每个画面填写：
+     - 时间 (精确到0.5秒)
+     - Type (12种类型之一)
+     - 描述 (5-10字简洁)
+     - Mood (1-10情绪值)
+     - Color (8种色彩之一)
+     - Audio (音效指令)
+
+关键：
+  - 确保时间连续无间隙
+  - 确保情绪曲线符合选择
+  - 确保色彩有旅程感
+  - 确保音效在节拍点
+```
+
+### Step 5: 生成并后期（10-30分钟）
+
+```yaml
+生成：
+  - 复制完整提示词到Sora
+  - 生成10秒视频
+  - 如不满意，调整关键画面重新生成
+
+后期（可选）：
+  - 导入视频编辑软件
+  - 添加音乐（选择对应BPM的音乐）
+  - 强化音效（在剪辑点加音效）
+  - 调色统一（如需要）
+  - 添加标题卡（如需要）
+
+时间成本：
+  生成：5分钟
+  基础后期：10分钟
+  精细后期：30分钟
+  = 15-40分钟完成一个10秒超燃混剪
+```
+
+---
+
+## 💡 进阶技巧
+
+### 技巧1：音乐反向工程
+
+```yaml
+如果你已有音乐：
+  1. 用软件分析BPM（如Audacity）
+  2. 找出所有鼓点/重音
+  3. 在这些点安排高情绪画面
+  4. 在音乐安静处安排低情绪画面
+
+完美同步 = 预告片的灵魂
+```
+
+### 技巧2：色彩签名法
+
+```yaml
+为每个角色/势力分配颜色：
+  
+  主角 → 蓝色系
+  反派 → 红色系
+  中立 → 绿色系
+
+示例：
+  画面1-5: 蓝色(主角视角)
+  画面6-8: 红色(反派登场)
+  画面9-12: 蓝红交替(对抗)
+  画面13-17: 橙色(大战)
+```
+
+### 技巧3：重复motif法
+
+```yaml
+选1个画面类型重复3次，建立节奏：
+
+示例：
+  画面3: 眼睛特写
+  画面8: 眼睛特写(同角度不同情绪)
+  画面13: 眼睛特写(最终状态)
+
+= 观众潜意识感受到结构
+```
+
+### 技巧4：静音冲击法
+
+```yaml
+在最高潮前使用静音：
+
+示例：
+  画面14: Mood 9 | Audio: 音乐满
+  画面15: Mood 10 | Audio: SUDDEN SILENCE
+  画面16: Mood 10 | Audio: 然后BOOM!!!
+
+= 对比制造最强冲击
+```
+
+### 技巧5：假高潮法
+
+```yaml
+在中段设置假高潮：
+
+结构：
+  画面1-7: 爬升到假高潮(Mood 8)
+  画面8-9: 突然下降(Mood 3)
+  画面10-15: 真正爬升
+  画面16-17: 真高潮(Mood 10)
+
+= 双峰曲线的精髓
+```
+
+---
+
+## 🎯 常见问题
+
+### Q: 生成的画面切换不够快怎么办？
+
+```
+A: 两种方法：
+   1. 后期加快：导入剪辑软件，手动加速
+   2. 提示词强化：增加"Staccato cuts, 
+      instantaneous transitions, no slow motion"
+```
+
+### Q: 色彩不够统一怎么办？
+
+```
+A: 后期调色：
+   - 使用LUT统一色调
+   - 或在提示词全局加：
+     "Consistent [color] grading throughout"
+```
+
+### Q: 音效不够震撼怎么办？
+
+```
+A: 后期必须加音效：
+   - Sora音频只是基础
+   - 下载预告片音效包
+   - 手动在每个切换点加BOOM/WHOOSH
+   - 这是必须的后期步骤
+```
+
+### Q: 能做超过10秒吗？
+
+```
+A: 可以拼接：
+   - 生成2-3个10秒
+   - 确保最后和开头画面有连接点
+   - 后期拼接成20-30秒
+   - 但单次10秒最佳
+```
+
+### Q: 哪个BPM最好用？
+
+```
+A: 120 BPM（标准型）
+   - 最常见的预告片节奏
+   - 17-19个画面最好控制
+   - 音乐资源最多
+   - 新手首选
+```
+
+---
+
+## 📊 效果评估标准
+
+### 一个好的10秒混剪应该：
+
+```yaml
+✓ 前1秒抓住注意力（开场冲击）
+✓ 中间6秒情绪持续爬升（无平淡）
+✓ 最后3秒达到高潮并留白（终极冲击）
+✓ 至少15个画面切换（视觉密度）
+✓ 情绪值至少触达9或10一次（高潮）
+✓ 色彩有明显变化旅程（蓝→橙→红）
+✓ 音效与画面完美同步（节拍准确）
+✓ 看完想立刻再看一遍（成瘾性）
+```
+
+### 失败的征兆：
+
+```yaml
+✗ 前3秒太慢（观众已划走）
+✗ 画面少于10个（不够密集）
+✗ 情绪值始终在5-7（平庸）
+✗ 色彩单一不变（视觉疲劳）
+✗ 音乐和画面不同步（业余）
+✗ 结尾没有冲击力（虎头蛇尾）
+✗ 看完感觉"就这？"（失败）
+```
+
+---
+
+## 🎓 学习路径建议
+
+### 第1周：模仿
+
+```
+- 直接复制5个模板
+- 只改具体内容，保持结构
+- 理解BPM和情绪曲线的关系
+- 目标：生成5个不同类型的10秒混剪
+```
+
+### 第2周：变化
+
+```
+- 使用模板但调整画面顺序
+- 尝试不同BPM（80/100/120）
+- 实验不同色彩旅程
+- 目标：找到自己喜欢的风格
+```
+
+### 第3周：创造
+
+```
+- 从零开始设计情绪曲线
+- 自己选择画面类型组合
+- 设计独特的色彩签名
+- 目标：创作完全原创的混剪风格
+```
+
+### 第4周：精通
+
+```
+- 尝试极端BPM（60或180）
+- 混合多种类型（科幻+恐怖）
+- 实验性视觉风格
+- 目标：建立个人视觉语言体系
+```
+
+---
+
+## 🚀 立即开始
+
+### 新手首选方案
+
+```
+1. 选择"模板1：动作爆破预告片"
+2. 复制完整提示词
+3. 只修改具体内容（如改成你的主题）
+4. 生成
+5. 完成！
+
+预计时间：10分钟
+成功率：90%
+```
+
+### 我的第一个混剪（填空练习）
+
+```
+10-second [你的主题] hyper-trailer. 17 cuts. 120 BPM.
+
+0:00-1:00: Reveal | [你的开场] | Mood 3 | Color: Blue
+1:00-1:50: Rush | [快速动作] | Mood 5 | Color: Blue
+...
+[照着模板1继续填]
+
+完成后：
+□ 检查时间连续
+□ 检查情绪递增
+□ 检查色彩变化
+□ 生成！
+```
+
+---
+
+## 📖 附录：资源推荐
+
+### 音乐资源（免费）
+
+```
+- Epidemic Sound (预告片音乐)
+- Artlist (电影配乐)
+- YouTube Audio Library (免费)
+- Audiojungle (付费但质量高)
+
+搜索关键词：
+  "Cinematic Trailer"
+  "Epic Orchestral"
+  "Action Hybrid"
+```
+
+### 音效资源
+
+```
+- Freesound.org (免费)
+- Zapsplat (免费)
+- Boom Library (专业付费)
+
+必备音效：
+  - BOOM (低频冲击)
+  - WHOOSH (快速划过)
+  - IMPACT (撞击)
+  - RISE (上升音效)
+```
+
+### 学习参考
+
+```
+YouTube频道：
+  - "Every Frame a Painting" (镜头分析)
+  - "Film Riot" (预告片制作)
+  - "Cinecom.net" (剪辑技巧)
+
+分析真实预告片：
+  - 《盗梦空间》预告片 (双峰曲线大师)
+  - 《疯狂麦克斯》预告片 (持续轰炸)
+  - 《寂静岭》预告片 (恐怖节奏)
+  - 《星际穿越》预告片 (情感+史诗)
+```
+
+---
+
+## 🎬 结语
+
+**10秒不是限制，是艺术形式。**
+
+预告片是电影的浓缩咖啡因。  
+10秒混剪是视觉的肾上腺素。
+
+不需要完美连续的叙事。  
+不需要角色的情感弧线。  
+只需要纯粹的情绪冲击。
+
+这才是Sora 2的真正力量所在。
+
+**现在，去创造让人上瘾的10秒炸弹吧。** 🔥
+
+---
+
+**系统版本：3.0 实战版**  
+**作者：San-山雨**  
+**完成日期：2025-10-04**  
+**总字数：~8,000字（全是干货）**  
+**预计精通时间：4周实践**
+
+**适应工具，而非改造工具。这才是真正的创作智慧。** ⚡
