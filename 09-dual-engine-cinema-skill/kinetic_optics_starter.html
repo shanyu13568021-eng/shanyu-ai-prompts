@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dual-Engine Cinema Starter — C-Infinity SpeedRamp & Lab Slider (@OPCshanyu MIT)</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    min-height: 100vh; background: #080a0e; color: #f5f5f7;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; padding: 24px;
+  }
+  .bar {
+    width: min(1120px, 96vw); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+    font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 13px; letter-spacing: 0.08em; color: #b8bec9;
+  }
+  .bar b { color: #f6b042; }
+  .controls { display: flex; gap: 10px; align-items: center; }
+  button, label.btn {
+    background: #14171f; color: #f5f5f7; border: 1px solid rgba(246,176,66,0.45);
+    padding: 8px 14px; font-family: inherit; font-size: 12px; letter-spacing: 0.1em; cursor: pointer;
+  }
+  button.active { background: #f6b042; color: #080a0e; font-weight: 700; }
+  input[type=file] { display: none; }
+  .stage {
+    position: relative; width: min(1120px, 96vw); aspect-ratio: 16 / 9; overflow: hidden;
+    background: #0d1016; border: 1px solid rgba(255,255,255,0.12);
+  }
+  .layer { position: absolute; inset: 0; background-size: cover; background-position: center; }
+  .layer-clay { background-image: linear-gradient(135deg, #2b2f38, #171a20); }
+  .layer-final { background-image: linear-gradient(135deg, #0d1a16, #14100a); }
+  .seam {
+    position: absolute; top: -10%; bottom: -10%; width: 2px; background: #f6b042;
+    box-shadow: 0 0 18px rgba(246,176,66,0.9); pointer-events: none;
+  }
+  .tag {
+    position: absolute; top: 18px; padding: 6px 12px; background: rgba(8,10,14,0.82);
+    font-family: ui-monospace, Consolas, monospace; font-size: 12px; letter-spacing: 0.16em;
+  }
+  .tag-l { left: 18px; border-left: 2px solid #94a3b8; color: #cbd5e1; }
+  .tag-r { right: 18px; border-right: 2px solid #f6b042; color: #f6b042; }
+</style>
+</head>
+<body>
+  <div class="bar">
+    <div><b>@OPCSHANYU</b> · DUAL-ENGINE CINEMA STARTER (MIT) · <span id="curveLbl">C-INFINITY SPEEDRAMP</span></div>
+    <div class="controls">
+      <button id="btnCinf" class="active">C-INF SPEEDRAMP</button>
+      <button id="btnLin">NAIVE LINEAR (AI SLOP)</button>
+      <button id="btnWipe">28° GLASS WIPE</button>
+      <label class="btn">LOAD CLAY PNG<input id="inClay" type="file" accept="image/*"></label>
+      <label class="btn">LOAD FINAL PNG<input id="inFinal" type="file" accept="image/*"></label>
+    </div>
+  </div>
+  <div class="stage" id="stage">
+    <div class="layer layer-final" id="layerFinal"></div>
+    <div class="layer layer-clay" id="layerClay"></div>
+    <div class="seam" id="seam"></div>
+    <div class="tag tag-l">PASS 1 · BLENDER CLAY</div>
+    <div class="tag tag-r">PASS 3 · CYCLES OPTIX + WEBGL2</div>
+  </div>
+<script>
+// Core C-infinity smooth ramp (zero dead frame-0 standstill, zero harsh linear snap)
+function speedRamp(t, vStart = 0.24) {
+  const x = Math.max(0, Math.min(1, t));
+  const smooth = x * x * x * (x * (x * 6 - 15) + 10); // C2 quintic smootherstep
+  return vStart * x + (1 - vStart) * smooth;
+}
+
+let mode = 'cinf'; // 'cinf' | 'linear' | 'wipe28'
+const clayEl = document.getElementById('layerClay');
+const finalEl = document.getElementById('layerFinal');
+const seamEl = document.getElementById('seam');
+const lblEl = document.getElementById('curveLbl');
+
+function bindFile(inputId, el) {
+  document.getElementById(inputId).addEventListener('change', (e) => {
+    const f = e.target.files?.[0];
+    if (f) el.style.backgroundImage = `url(${URL.createObjectURL(f)})`;
+  });
+}
+bindFile('inClay', clayEl);
+bindFile('inFinal', finalEl);
+
+for (const [id, m, txt] of [
+  ['btnCinf', 'cinf', 'C-INFINITY SPEEDRAMP'],
+  ['btnLin', 'linear', 'NAIVE LINEAR (AI SLOP)'],
+  ['btnWipe', 'wipe28', '28° OPTICAL GLASS WIPE'],
+]) {
+  document.getElementById(id).onclick = () => {
+    mode = m; lblEl.textContent = txt;
+    document.querySelectorAll('button').forEach(b => b.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+  };
+}
+
+const t0 = performance.now();
+function tick(now) {
+  const cyc = ((now - t0) / 3600) % 2;
+  const raw = cyc <= 1 ? cyc : 2 - cyc;
+  const p = mode === 'linear' ? raw : speedRamp(raw, 0.24);
+  const pct = 12 + p * 76;
+  if (mode === 'wipe28') {
+    const tilt = 14;
+    clayEl.style.clipPath = `polygon(0 0, ${pct + tilt}% 0, ${pct - tilt}% 100%, 0 100%)`;
+    seamEl.style.left = `${pct}%`;
+    seamEl.style.transform = 'rotate(28deg)';
+  } else {
+    clayEl.style.clipPath = `inset(0 ${100 - pct}% 0 0)`;
+    seamEl.style.left = `${pct}%`;
+    seamEl.style.transform = 'rotate(0deg)';
+  }
+  requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+</script>
+</body>
+</html>
