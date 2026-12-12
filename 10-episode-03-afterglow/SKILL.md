@@ -1,16 +1,24 @@
 ---
-name: afterglow-first-shot
-description: Plan, build and verify a four-second Blender 5.1 product shot. Use for the Shanyu Episode 3 perfume exercise, one-variable cap tests and first-shot adaptations.
+name: shanyu-shot-workshop
+description: Help someone run or adapt the six offline Shanyu Workshop 03 exercises in Blender 5.1 and a local browser. Use for one-change comparisons, frame checks, sound timing, lighting and the final wipe.
 ---
 
-# A first shot in Blender
+# Shanyu Workshop 03
 
-Start with [README.md](README.md) and [PRODUCT_BRIEF.md](PRODUCT_BRIEF.md). Ask what the viewer should notice. Choose one 96-frame camera move at 24 fps and one revision with an observable result. If the user wants the perfume demo, run [FIRST_SHOT.py](FIRST_SHOT.py) in a new Blender project after reading it. No network or paid service is required.
+Read [README.md](README.md). For a first visit, open the [illustrated bottle guide](01-bottle/START_HERE.html). Use [START_HERE.html](START_HERE.html) to choose another exercise. This compact assistant guide covers the public teaching scenes. The original film used separate production scenes.
 
-## Make a controlled comparison
+## Work one change at a time
 
-1. Keep the script, input assets and earlier outputs intact. Use a new scene and separate output directories. Start with CPU Cycles previews at 1280 × 720, 16 samples.
-2. Verify the camera and render frames 1, 48 and 96. Check the silhouette, label, contact and lighting in the saved images. If you cannot inspect images directly, tell the user what remains unverified.
-3. Change only the named finish. The bundled test edits line 5 from `FINISH = 'COPPER'` to `FINISH = 'SILVER'`. Repeat at the same frames. Check camera poses, exposure, label placement and the unchanged gold ring. Keep the rendered results and a short account of any defect.
-4. For a new product, follow [MASTER_PROMPT.md](MASTER_PROMPT.md) and build new geometry. Confirm how much rendering the user wants before running expensive jobs. If a full sequence was requested, verify the frame count and reopen the four-second encoded file.
-5. Use [QUALITY_CHECKLIST.md](QUALITY_CHECKLIST.md) and [TROUBLESHOOTING.md](TROUBLESHOOTING.md). State which checks ran, which assumptions you made and which checks remain open. Keep outputs local unless sharing is authorized.
+1. Identify the detail the viewer should notice, the frame where it matters and the one control to vary. If the user already named the exercise, go directly to it.
+2. Keep the source files and earlier results intact. Read the selected script first. Use a new Blender scene, CPU Cycles and fresh output paths. Keep browser exercises local. No network access, account or paid service is needed.
+3. Compare the same frame in both versions. Keep the camera, lighting and playback rate fixed unless one of them is the chosen variable. Render only the scope requested. Reopen saved results with the intended tool.
+4. Report the changed control, where to look, what you observed and what remains unverified. Distinguish authored motion from measured physics. If you cannot run Blender or inspect a rendered image, state that limit.
+
+## Pick a test
+
+- **Bottle** — Read [the first-shot instructions](01-bottle/README.md). Compare copper and silver at 1, 48 and 96. Keep the neck ring gold. For a different product, use [the brief](01-bottle/PRODUCT_BRIEF.md) and [three prompts](01-bottle/MASTER_PROMPT.md) to choose a camera move before building new geometry.
+- **Contact** — Follow [the contact study](02-contact/README.md). Compare `LINK_CONTACT` on and off at 48. Restore the link before changing `SQUASH`. Check the approach and release too.
+- **Piano** — Follow [the piano study](03-piano/README.md). Compare the strike at 32 with the rebound at 44. In the separate spiral, vary `RISE_PER_TURN` and compare frame 96.
+- **Sound** — Open [sound studies](04-sound/index.html). Compare Drive off and on, then compare hit onsets at browser frames 48 and 60. This independent player starts at zero. See [the audio notes](04-sound/README.md) for the calculation and [Listening to a cut](SOUND_DESIGN.md) for optional prompts and mix checks.
+- **Light** — In [LIGHTING.py](05-light/LIGHTING.py), switch `TEST_LIGHT` off. Check the label at the same exposure. Use [the calculator](05-light/calculator.html) with actual timing and file sizes when available. Label estimates clearly.
+- **Edit** — Open [the edit exercise](06-edit/index.html). Align first frames, match both rates to 24 fps and inspect the glass outline throughout the wipe. For an exported movie, reopen it and check the first, middle and final frames.

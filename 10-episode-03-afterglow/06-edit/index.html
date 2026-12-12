@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>06 · Copper or silver? | OPC Shanyu</title>
+<style>
+:root{--paper:#0b0e12;--ivory:#f4f1e9;--ash:#afb8c3;--rule:#323940;--gold:#f0bf81;--panel:#12171d;--silver:#cfdeea;--copper:#dc9967;--mono:ui-monospace,Consolas,"Courier New",monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ivory);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+main{width:min(1280px,92vw);margin:auto;padding:clamp(18px,3vw,48px) 0}
+header,.meta,.switch,.transport,.jumps,.topline,.data{display:flex;align-items:center}
+header,.topline,.jumps,.meta{justify-content:space-between}
+header{border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:clamp(20px,2.5vw,35px)}
+.meta,.sig,.data,.jumptext,.label{font:500 12px/1.5 var(--mono);letter-spacing:.09em;text-transform:uppercase}
+.sig{letter-spacing:.12em;color:var(--gold)}
+.sig i{display:inline-block;height:10px;width:2px;margin-right:9px;background:currentColor}
+.meta{color:var(--ash);gap:16px}
+.hint{display:block;color:var(--ash);margin:6px 0 24px;font-size:clamp(15px,1.3vw,18px)}
+h1,h2,p{margin:0}
+h1{font:400 clamp(36px,4vw,58px)/1.06 Georgia,"Times New Roman",serif;letter-spacing:-.04em}
+.topline{margin-bottom:0;gap:14px}
+.data{gap:10px;color:var(--ash)}
+.data span{border-left:1px solid var(--rule);padding-left:12px}
+.layout{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(296px,1fr);gap:clamp(28px,3.4vw,52px);align-items:start}
+.viewer{min-width:0}
+.stage{position:relative;isolation:isolate;overflow:hidden;cursor:ew-resize;aspect-ratio:16/9;background:#0c1219;touch-action:pan-y;user-select:none;outline-offset:4px;--split:50%}
+canvas{width:100%;height:100%;display:block;pointer-events:none}
+.rail{position:absolute;left:var(--split);top:0;bottom:0;width:1.5px;transform:translateX(-50%);background:#fff0d2;box-shadow:0 0 3px #000a;pointer-events:none}
+.grip{display:grid;place-items:center;position:absolute;top:75%;left:clamp(20px,var(--split),calc(100% - 20px));transform:translate(-50%,-50%);width:37px;height:37px;border:1px solid #fff0d2;color:#fff0d2;background:#101418ed;border-radius:50%;pointer-events:none}
+.stage[data-edge="true"] .grip,.stage[data-edge="true"] .rail{opacity:0}
+.stage[data-edge="true"]:focus-visible .grip{opacity:1}
+#notice{position:absolute;inset:0;display:grid;place-items:center;padding:18px;background:#10141a;text-align:center;color:var(--ivory)}
+#notice[hidden]{display:none}
+button,input{font:inherit;color:inherit;touch-action:manipulation}
+button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;background:transparent;padding:6px 14px;border:1px solid var(--rule);border-radius:4px;cursor:pointer;font-weight:500;font-size:14px;white-space:nowrap}
+button:hover{background:#232930}
+button:focus-visible,input:focus-visible,.stage:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.switch{padding:0;margin:0;justify-content:space-between;gap:8px;border-bottom:1px solid var(--rule)}
+.switch button{min-height:47px;padding:8px 10px;border-color:transparent;color:var(--ash);border-bottom:2px solid transparent;border-radius:0}
+.switch [aria-pressed="true"]{border-bottom-color:var(--gold);color:var(--ivory)}
+.swatch{width:10px;height:10px;background:var(--silver);border-radius:50%}
+.copper{background:var(--copper)}
+.transport{margin:16px 0 8px;gap:8px}
+#play{background:var(--gold);color:#181108;border-color:var(--gold);min-width:112px;font-weight:650}
+#play:hover{background:#ffd49a}
+#play .pause,#play.playing .go{display:none}
+#play.playing .pause{display:inline}
+.icon{padding:6px 12px}
+svg{display:block;flex:none}
+output{margin-left:auto;white-space:nowrap;font:14px/1.3 var(--mono);font-variant-numeric:tabular-nums;color:var(--ash)}
+output b{color:var(--ivory);font-size:20px;font-weight:500}
+#time{appearance:none;background:transparent;width:100%;height:30px;cursor:pointer;margin:0;display:block;--progress:0%;accent-color:var(--gold)}
+#time::-webkit-slider-runnable-track{height:4px;background:linear-gradient(to right,var(--gold) var(--progress),#3b424a var(--progress))}
+#time::-webkit-slider-thumb{appearance:none;width:14px;height:14px;border-radius:50%;background:var(--gold);margin-top:-5px}
+#time::-moz-range-track{height:4px;background:#3b424a}
+#time::-moz-range-progress{background:var(--gold);height:4px}
+#time::-moz-range-thumb{width:14px;height:14px;border:0;border-radius:50%;background:var(--gold)}
+.jumps button{font:13px var(--mono);min-height:36px;padding:6px 10px;color:var(--ash);border-color:transparent}
+.jumps button[aria-pressed="true"]{color:var(--gold);background:#f1b66e0e;border-color:#e5a56150}
+aside{border-top:1px solid var(--rule);padding-top:16px}
+aside .label{color:var(--gold);margin-bottom:8px}
+h2{font:400 clamp(27px,2.2vw,34px)/1.13 Georgia,"Times New Roman",serif;letter-spacing:-.025em}
+ol{list-style:none;padding:0;margin:16px 0 22px;counter-reset:step}
+li{counter-increment:step;position:relative;padding-left:34px;margin:0 0 16px}
+li::before{content:counter(step,decimal-leading-zero);position:absolute;top:3px;left:0;color:var(--gold);font:13px var(--mono)}
+aside p,li{color:var(--ash);font-size:15px;line-height:1.48}
+li strong{display:block;font-size:16px;color:var(--ivory);margin-bottom:3px;font-weight:600}
+em{font-style:normal;color:var(--ivory)}
+code{font:13px/1.5 var(--mono);color:#e3e1dc}
+.note{border-top:1px solid var(--rule);padding-top:14px}
+.note strong{display:block;color:var(--ivory);font-weight:600;margin-bottom:5px}
+.note p{font-size:14px}
+.note p+p{margin-top:8px}
+@media(max-width:950px){main{width:min(760px,92vw)}.layout{grid-template-columns:1fr;gap:26px}.hint{margin-bottom:18px}.data{display:none}.transport{margin-top:14px}.switch button{min-height:44px}.jumps button{min-height:40px}}
+@media(max-width:530px){.sig,.meta{font-size:11px}.meta{gap:8px}.meta span:last-child{display:none}main{padding-top:18px}.switch{gap:0}.switch button{padding:6px 7px;font-size:13px;gap:6px}.grip{width:31px;height:31px;top:78%}.transport{gap:6px}button{min-height:42px}#play{min-width:88px;padding:7px 10px;font-size:14px}.icon{padding:6px 11px}output{font-size:12px}output b{font-size:17px}.jumps button{font-size:12px;padding:6px}.hint{font-size:15px}h1{font-size:38px}li{padding-left:30px}.swatch{width:8px;height:8px}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="sig"><i></i>OPC Shanyu</div><div class="meta"><span>06 / The edit</span><span>Afterglow</span></div></header>
+<div class="topline"><h1>Copper or silver?</h1><div class="data">24 fps <span>96 frames</span><span>4 seconds</span></div></div>
+<p class="hint" id="hint">Drag the line across the cap. Watch the edge of the bottle for a jump.</p>
+<div class="layout">
+<section class="viewer" aria-label="Compare the two finishes">
+<div class="stage" id="stage" role="slider" aria-label="Silver coverage" aria-describedby="hint" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
+<canvas id="image" width="960" height="540" aria-label="Silver finish on the left and copper finish on the right"></canvas>
+<div class="rail" aria-hidden="true"></div>
+<div class="grip" aria-hidden="true"><svg width="24" height="16" viewBox="0 0 24 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4 4 8l4 4m8-8 4 4-4 4"/></svg></div>
+<div id="notice" role="status">Loading the first pair…</div>
+</div>
+<div class="switch" role="group" aria-label="Finish">
+<button data-split="100"><span class="swatch"></span>All silver</button>
+<button data-split="50" aria-pressed="true">Split</button>
+<button data-split="0">All copper<span class="swatch copper"></span></button>
+</div>
+<div class="transport">
+<button id="play" type="button"><svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><path class="go" d="M2 1 13 7 2 13Z"/><path class="pause" d="M2 1h4v12H2zm6 0h4v12H8z"/></svg><span>Play</span></button>
+<button class="icon" id="prev" aria-label="Previous frame" title="Previous frame"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M2 2h2v12H2zm12 0L5 8l9 6Z"/></svg></button>
+<button class="icon" id="next" aria-label="Next frame" title="Next frame"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M12 2h2v12h-2zM2 2l9 6-9 6Z"/></svg></button>
+<output id="frame" for="time" aria-live="off"><b>001</b> / 096</output>
+</div>
+<input type="range" id="time" min="1" max="96" value="1" step="1" aria-label="Frame number">
+<div class="jumps" role="group" aria-label="Jump to frame">
+<button data-jump="1">Frame 1</button><button data-jump="48">Frame 48</button><button data-jump="96">Frame 96</button>
+</div>
+</section>
+<aside>
+<div class="label">In your video editor</div>
+<h2>Build the wipe</h2>
+<ol>
+<li><strong>Import two image sequences</strong>From your renders, choose the first copper PNG and enable <em>Image Sequence</em>. Repeat for silver. Set both to <em>24 fps</em>.</li>
+<li><strong>Line up the tracks</strong>Put copper on <em>V1</em> and silver above it on <em>V2</em>. Start both at frame 1. Toggle V2 at frames 1, 48 and 96. The label should stay in place.</li>
+<li><strong>Reveal silver from the left</strong>On V2, animate <em>Crop Right</em> from 100% at frame 1 to 0% at frame 96. Keep the left edge fixed. Ease in and out. At frame 48 the line should cross the cap.</li>
+</ol>
+<div class="note"><strong>What you export</strong>
+<p>A PNG sequence gives you a separate still for every frame. At 24 fps, 96 images play for four seconds. Export both tracks together as one movie to keep the timing and the wipe.</p>
+<p>This offline viewer uses smaller JPEG copies. Keep the <code>frames</code> folder next to <code>index.html</code>.</p>
+</div>
+</aside>
+</div>
+<noscript>Enable JavaScript to compare these local image sequences.</noscript>
+</main>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const stage = $('stage'), canvas = $('image'), ctx = canvas.getContext('2d', {alpha:false});
+const time = $('time'), play = $('play'), notice = $('notice');
+const splitButtons = [...document.querySelectorAll('[data-split]')];
+const jumpButtons = [...document.querySelectorAll('[data-jump]')];
+const cache = new Map();
+let frame=1, target=1, fraction=50, pair=null, epoch=0, playing=false, clock=0, ticket=0;
+
+function picture(finish,n){
+  const image = new Image();
+  image.src='frames/'+finish+String(n).padStart(4,'0')+'.jpg';
+  return image.decode().then(()=>image);
+}
+function load(n){
+  if(!cache.has(n)){
+    const request=Promise.all([picture('silver',n),picture('copper',n)]);
+    cache.set(n,request);
+    request.catch(()=>cache.delete(n));
+  }
+  return cache.get(n);
+}
+function draw(){
+  if(!pair) return;
+  const cut=Math.round(canvas.width*fraction/100);
+  ctx.drawImage(pair[1],0,0);
+  if(cut) ctx.drawImage(pair[0],0,0,cut,canvas.height,0,0,cut,canvas.height);
+}
+function split(value){
+  fraction=Math.min(100,Math.max(0,Math.round(value)));
+  stage.style.setProperty('--split',fraction+'%');
+  stage.dataset.edge=String(fraction===0||fraction===100);
+  stage.setAttribute('aria-valuenow',fraction);
+  stage.setAttribute('aria-valuetext',fraction+'% silver, '+(100-fraction)+'% copper');
+  splitButtons.forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.split)===fraction));
+  draw();
+}
+async function show(n){
+  const id=++epoch;
+  target=Math.max(1,Math.min(96,n));
+  try{
+    const fresh=await load(target);
+    if(id!==epoch)return;
+    pair=fresh; frame=target;
+    draw();
+    notice.hidden=true;
+    time.value=frame;
+    time.style.setProperty('--progress',(frame-1)/95*100+'%');
+    time.setAttribute('aria-valuetext','Frame '+frame+' of 96');
+    $('frame').firstElementChild.textContent=String(frame).padStart(3,'0');
+    jumpButtons.forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.jump)===frame));
+    for(const n of cache.keys()) if(n<frame-2||n>frame+5)cache.delete(n);
+    for(let i=frame+1;i<=Math.min(frame+4,96);i++)load(i);
+  } catch(error){
+    if(id!==epoch)return;
+    stop();
+    notice.textContent='Frame '+target+' could not load. Extract the entire folder, including frames, then reopen index.html.';
+    notice.hidden=false;
+  }
+}
+function state(active){
+  playing=active;play.classList.toggle('playing',active);
+  play.querySelector('span').textContent=active?'Pause':frame===96?'Replay':'Play';
+}
+function stop(){
+  cancelAnimationFrame(ticket);
+  state(false);
+}
+function seek(n){
+  stop();show(n).then(()=>{if(!playing)state(false)});
+}
+async function tick(now){
+  if(!playing)return;
+  if(now>=clock){
+    if(frame===96){stop();return;}
+    await show(frame+1);
+    if(!playing)return;
+    clock=Math.max(clock+1000/24,performance.now());
+  }
+  ticket=requestAnimationFrame(tick);
+}
+async function toggle(){
+  if(playing){stop();return;}
+  state(true);
+  if(frame===96||!pair)await show(1);
+  if(!playing)return;
+  clock=performance.now()+1000/24;
+  ticket=requestAnimationFrame(tick);
+}
+function point(e){
+  const box=stage.getBoundingClientRect();
+  split((e.clientX-box.left)/box.width*100);
+}
+stage.addEventListener('pointerdown',e=>{
+  if(e.button!==0)return;
+  stage.setPointerCapture(e.pointerId);point(e);
+});
+stage.addEventListener('pointermove',e=>{if(stage.hasPointerCapture(e.pointerId))point(e)});
+stage.addEventListener('keydown',e=>{
+  const move={ArrowLeft:fraction-1,ArrowRight:fraction+1,Home:0,End:100};
+  if(e.key in move){e.preventDefault();split(move[e.key]);}
+});
+splitButtons.forEach(b=>b.addEventListener('click',()=>split(Number(b.dataset.split))));
+jumpButtons.forEach(b=>b.addEventListener('click',()=>seek(Number(b.dataset.jump))));
+$('prev').addEventListener('click',()=>seek(target-1));
+$('next').addEventListener('click',()=>seek(target+1));
+time.addEventListener('input',()=>seek(Number(time.value)));
+play.addEventListener('click',toggle);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
+split(50);show(1);
+</script>
+</body>
+</html>

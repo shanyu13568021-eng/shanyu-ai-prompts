@@ -1,48 +1,64 @@
-# Episode 03 · Afterglow
+# Episode 03 · Afterglow Workshop
 
-[**Download Afterglow-Starter.zip** · 6.5 MB](https://raw.githubusercontent.com/shanyu13568021-eng/shanyu-ai-prompts/main/10-episode-03-afterglow/Afterglow-Starter.zip)
+[**Download all six exercises** · ZIP · 15.2 MB](https://raw.githubusercontent.com/shanyu13568021-eng/shanyu-ai-prompts/main/10-episode-03-afterglow/Afterglow-Workshop.zip)
 
-Extract all ten files together, then open `START_HERE.html` in your browser. Use Blender 5.1 for the render.
+Extract the whole ZIP and open **START_HERE.html** at the top level. The interactive pages run locally in your browser. To follow the first Blender step in the video, choose **Open the bottle guide** and open [01-bottle/FIRST_SHOT.py](01-bottle/FIRST_SHOT.py) in Blender 5.1.
+
+The [original starter link](https://raw.githubusercontent.com/shanyu13568021-eng/shanyu-ai-prompts/main/10-episode-03-afterglow/Afterglow-Starter.zip) delivers this same complete workshop. Already have the small bottle-only ZIP? Download again for the other five exercises.
 
 | Copper · frame 1 | Silver · frame 1 |
 |:---:|:---:|
-| ![Copper cap on the amber bottle](examples/copper.png) | ![Silver cap with the same framing](examples/silver.png) |
+| ![Copper cap on the amber bottle](views/copper.jpg) | ![The same bottle with a silver cap](views/silver.jpg) |
 
-Build a perfume shot and change its copper lid to silver without moving the camera. This is a new teaching scene for the third Shanyu episode. The original tennis film uses different assets. No account, API key, paid model, texture download or GPU is needed for this exercise.
+## Follow the episode
 
-Prefer to inspect the code first? Read [FIRST_SHOT.py](FIRST_SHOT.py) and follow the steps below.
+| Time | Exercise | What to try |
+| --- | --- | --- |
+| 01:16 | [Bottle](01-bottle/) | Render a frame, then change only the cap material at 25:24. |
+| 06:15 | [Ball contact](02-contact/) | Turn off the string movement and inspect frame 48. |
+| 08:49 | [Piano](03-piano/) | Change the hammer strike, then build the spiral at 14:04. |
+| 11:53 | [Sound](04-sound/) | Drive particles with a recording. At 20:35, compare the same impact at frames 48 and 60. |
+| 17:04 | [Lighting](05-light/) | Remove a reflection from the label. At 23:16, estimate the render time. |
+| 23:16 | [Editing](06-edit/) | Line up two 96-frame takes and drag the wipe across the bottle. |
 
-## See the first frame
+These are teaching scenes for an independent concept ad. The production project and channel voice are excluded. See the [repository license](../LICENSE).
 
-1. Open Blender 5.1 in a fresh General file. Save any previous work first. Choose the **Scripting** workspace along the top. Scroll across the workspace tabs if it is offscreen.
-2. In the large **Text Editor**, click **Open**, choose [FIRST_SHOT.py](FIRST_SHOT.py) and read it. This script builds a new scene in memory. It leaves existing objects alone and makes no network requests. Keep Blender's global auto-run setting unchanged.
-3. Leave line 5 as `FINISH = 'COPPER'`. Click the triangular **Run Script** button in the editor header, or hover over the text and press **Alt + P** with Blender's default keymap.
-4. Check the top-right scene selector for **Afterglow / Copper**. Choose **Render → Render Image** or press **F12**. Wait for denoising to finish. You should see a ribbed copper lid above the word AFTERGLOW. A gray viewport is fine.
-5. In the render window, use **Image → Save As** and choose a new file such as `copper-preview.png`. Close the render window with **F11**. Use **File → Save As** in Blender to keep the project in a new folder.
+**ZIP integrity** · 227 files · SHA-256 `2f4395cd70ae3218eb78e8f831192d9318270da839f879a6d9b7836ad4cb672c`
 
-## Make your first revision
+## What you need
 
-Change just the assignment on line 5 to `FINISH = 'SILVER'`. Keep the quotes and capitals. Leave the material table below it alone. Run Script again and press F12. The new **Afterglow / Silver** scene has its own camera and its own materials. The small brass neck ring stays gold.
+- **Blender 5.1** on a computer for the Python scripts. The scenes use built-in geometry, materials and CPU Cycles. Each script creates a new scene. You decide when to render or save.
+- **A desktop browser with JavaScript enabled** for the local HTML pages. The sound exercise includes its own audio. Start at a low volume.
+- **An editor that imports image sequences** if you want to cut your own finished renders.
 
-Compare the original [copper frame](examples/copper.png) with the [silver frame](examples/silver.png). Both reference images came from frame 1 on Blender 5.1.2 with the defaults below. Glass, lighting and text settings stay fixed. A changed metal can also change nearby reflections. Match composition and finish rather than expecting identical pixels on different machines.
+The included exercises work offline. No account, API key, paid service, additional Blender add-on or dedicated graphics card is required. The [assistant guide](SKILL.md) and the [three example prompts](01-bottle/MASTER_PROMPT.md) are optional reading. You can complete the workshop without installing a skill or using an assistant.
 
-Each run adds a scene. Use the scene selector to revisit an earlier version. Run Script reads the text currently open in the editor. Changes made through the editor require **Text → Save As** to make a separate reusable script.
+## Your first comparison
 
-## Render four seconds
+1. Open a fresh General file in Blender. Choose **Scripting**. In the large Text Editor use **Text → Open** to select [01-bottle/FIRST_SHOT.py](01-bottle/FIRST_SHOT.py) from your extracted files. Read it before you run it.
+2. In Object Mode, click **Run Script** or press **Alt P** with the pointer over the Text Editor. Check that **Afterglow / Copper** is active. Press **F12** to render frame 1. In the render window use **Image → Save As** and choose a new name.
+3. Return to the editor. Change only `FINISH = 'COPPER'` to `FINISH = 'SILVER'` on line 5. Run again and render frame 1 in the Silver scene. Save it under a different name.
+4. Compare the ridges on the cap and the gold ring below it. The ring stays gold. The bottle outline and camera position should match. Check frames **48** and **96** before committing to either sequence.
 
-- Leave `PERCENT = 50` for 1280 × 720. Try `PERCENT = 25` for a 640 × 360 test. `PERCENT = 100` gives 2560 × 1440. Rerun after changing those values. The preview uses 16 Cycles samples and CPU rendering. Increase to 64 for cleaner glass if your render budget permits.
-- Switch to **Layout** and confirm the intended scene is active. In the timeline, enter frames **1**, **48** and **96** in turn. Render each with F12. On all three, check the entire cap, the name and the edge of the base. The camera moves through a 23-degree arc.
-- Save the Blender file inside a new folder. Open **Output Properties → Output**. Check the path. The default copper prefix is `//afterglow_copper/frame_`. The double slash means relative to the saved Blender file. Each run needs a fresh folder. Existing frames are skipped because Overwrite is off. A reused folder can mix two revisions.
-- Keep **PNG**, **RGB**, **16-bit** for this exercise. Choose **Render → Render Animation** or press **Ctrl + F12**. Expect 96 image files from `frame_0001.png` through `frame_0096.png`. At 24 fps they play for four seconds. This shot is silent.
+To keep the project, choose **File → Save As** in Blender. To keep a separate copy of edited code, choose **Text → Save As** in the Text Editor. Each scene remembers its own frame. Set the same frame in both scenes before you compare.
 
-## Make an MP4 if you need one
+## Choose a study
 
-An editor can import the PNG files as one image sequence at 24 fps. If FFmpeg is installed, open a terminal **inside the folder containing those 96 PNGs**. This command leaves the originals in place and stops if `afterglow.mp4` already exists.
+| Folder | Open | Check |
+| --- | --- | --- |
+| 01 • Bottle | [Illustrated guide](01-bottle/START_HERE.html) · [Product brief](01-bottle/PRODUCT_BRIEF.md) | Keep the camera move and lighting fixed while changing the metal. |
+| 02 • Ball contact | [CONTACT.py](02-contact/CONTACT.py) · [Instructions](02-contact/README.md) | Scrub 32–64. Inspect the deepest bend at 48. Freeze the strings with `LINK_CONTACT = False` and find the overlap. |
+| 03 • Piano | [ACTION.py](03-piano/ACTION.py) · [SPIRAL.py](03-piano/SPIRAL.py) · [Instructions](03-piano/README.md) | Compare the hammer at 32 and 44. Build the spiral and count the turns at 32, 64 and 96. Both Blender scenes are silent. |
+| 04 • Sound | [Sound studies](04-sound/index.html) · [Instructions](04-sound/README.md) | Replay Amplitude with Drive off and on. In Impact, compare In sync and 12 frames late. |
+| 05 • Lighting | [LIGHTING.py](05-light/LIGHTING.py) · [Render calculator](05-light/calculator.html) · [Instructions](05-light/README.md) | Compare `TEST_LIGHT = True` and `False` at frame 1. Check the label and left edge. For a render estimate, time three frames and measure a saved image. |
+| 06 • Edit | [Edit exercise](06-edit/index.html) | Align both takes at 24 fps. Watch the outline of the glass as the wipe travels across it. |
 
-```text
-ffmpeg -n -framerate 24 -start_number 1 -i frame_%04d.png -frames:v 96 -an -vf "scale=iw:ih:out_color_matrix=bt709:out_range=tv,format=yuv420p,setsar=1,setparams=range=tv:colorspace=bt709:color_primaries=bt709:color_trc=bt709" -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:v libx264 -crf 16 -movflags +faststart afterglow.mp4
-```
+**Plan the sound.** [Listening to a cut](SOUND_DESIGN.md) covers room tone, close detail, voice and music. It includes two sample prompts and a listening checklist. The practice sounds in the browser are already included. No sound generator is needed.
 
-## Your own product
+**Two clocks matter here.** The Blender studies span frames 1–96. In the Blender contact study, touch begins at 32 and the deepest bend is at 48. The independent browser sound exercise counts from 0 to 95. There the first contact is at frame 48, exactly two seconds in. The late sound starts at 60. Both exercises play at 24 fps.
 
-Start with [the brief](PRODUCT_BRIEF.md). Use [the prompts](MASTER_PROMPT.md) if you want a coding assistant. [SKILL.md](SKILL.md) is a compact set of assistant instructions. You can read it directly. It needs no installation to run the perfume exercise. Keep [the checks](QUALITY_CHECKLIST.md) and [troubleshooting notes](TROUBLESHOOTING.md) nearby.
+## Keep your versions separate
+
+Choose a new output directory for every animation. For the bottle, use a fresh folder for Copper and another for Silver. In **Output Properties**, verify the folder and the `frame_` prefix before choosing **Render → Render Animation**. An old folder can leave previous frames in a new take. Check that each sequence contains `frame_0001.png` through `frame_0096.png`. Import each folder as one image sequence at 24 fps.
+
+If a page opens without its pictures, extract the entire workshop again and preserve the folder names. If clicking a Python link opens a text preview or prompts for a download, use the file already in the extracted folder from Blender's Text Editor. If Blender still shows a cube, check the scene selector. A gray Solid viewport is normal. Render one frame with **F12** to see the lighting. See the [bottle troubleshooting notes](01-bottle/TROUBLESHOOTING.md) for more checks.

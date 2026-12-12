@@ -1,114 +1,200 @@
 <!doctype html>
 <html lang="en">
+<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Afterglow · Build your first product shot</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Make your first product shot · Shanyu Workshop 03</title>
 <style>
-:root{color-scheme:dark;--ink:#f2f0e9;--muted:#b1b5bd;--rule:#323238;--brass:#f2b376;--page:#101012;--mono:'Cascadia Code',Consolas,monospace}
+:root{--paper:#f7f2e9;--ink:#0c0e11;--amber:#ffc18a;--muted:#bbc0c7;--line:#34373c;--mono:Consolas,'Courier New',monospace;--serif:Georgia,'Times New Roman',serif;font-size:clamp(14px,1.16vw,30px)}
 *{box-sizing:border-box}
-body{margin:0;background:var(--page);color:var(--ink);font:17px/1.63 'Segoe UI',Arial,sans-serif}
-main{width:min(1310px,92%);margin:auto}
-header,footer,.row,.nav,.by{display:flex;justify-content:space-between;gap:20px;align-items:center}
-header,footer{padding:24px 0;border-bottom:1px solid var(--rule)}
-header b{font:700 17px/1 var(--mono);letter-spacing:.11em}
-header b i{color:var(--brass);font-style:normal}
-small,.caps,.num,.by{font:12px/1.5 var(--mono);letter-spacing:.12em;text-transform:uppercase}
-small,.by{color:var(--muted)}
-.caps,.num{color:var(--brass)}
-.hero{display:grid;grid-template-columns:0.78fr 1.46fr;gap:5.4%;align-items:center;padding:62px 0 54px}
-h1,h2,h3,p{margin:0}
-h1,h2{font-family:Georgia,serif;letter-spacing:-.03em;font-weight:400;text-wrap:balance}
-h1{font-size:clamp(34px,4.15vw,60px);line-height:1.02;margin:14px 0 16px}
-h2{font-size:clamp(33px,3vw,46px);line-height:1.08}
-h3{font-size:21px;line-height:1.3;margin:14px 0 10px}
-p{color:var(--muted)}
-a{color:var(--ink);text-underline-offset:4px;text-decoration-color:#ad8760}
-a:hover,a:focus-visible{color:var(--brass)}
-b{color:var(--ink);font-weight:600}
-code,pre{font:15px/1.5 var(--mono);color:#f0c59b}
-pre{border-left:2px solid var(--brass);padding:12px;background:#1d1d21;white-space:pre-wrap;overflow-wrap:anywhere}
-figure{margin:0}
-.frame{position:relative;aspect-ratio:16/9;background:#08090b;overflow:hidden;--x:50%}
-.frame>img{display:block;width:100%;height:100%;position:absolute;object-fit:cover}
-#copper{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
-.rule{position:absolute;inset:0 auto 0 var(--x);width:1px;background:#f5d1a8;pointer-events:none}
-.rule:after{content:'‹  ›';white-space:pre;text-align:center;position:absolute;left:-22px;top:75%;width:44px;height:32px;background:#17181be6;color:#fff3db;border:1px solid #e9c29b;font:20px/28px Georgia,serif}
-input[type=range]{appearance:none;position:absolute;inset:0;margin:0;width:100%;height:100%;opacity:0;cursor:ew-resize;touch-action:pan-y}
-input[type=range]::-webkit-slider-thumb{appearance:none;width:1px;height:100%}
-.frame:focus-within{outline:2px solid var(--brass);outline-offset:4px}
-figcaption{margin-top:13px}
-button{font:12px/1.5 var(--mono);letter-spacing:.03em;padding:7px 10px;border:1px solid var(--rule);background:none;color:var(--ink);cursor:pointer}
-button:hover,button[aria-pressed=true]{border-color:var(--brass);background:#30251e;color:#ffdbb8}
-.switch{display:flex;gap:6px}
-section{border-top:1px solid var(--rule);padding:42px 0}
-.steps{display:grid;gap:4%;grid-template-columns:repeat(3,1fr);margin-top:32px}
-.steps article{border-top:1px solid #555258;padding:18px 0;min-width:0}
-.steps p{font-size:16px}
-.narrow{max-width:790px}
-.heading{display:flex;gap:40px;justify-content:space-between;align-items:baseline;margin-bottom:18px}
-details{border-top:1px solid var(--rule);padding:17px 0}
-summary{cursor:pointer;font-size:19px}
-details p{margin:10px 0}
-hr{border:0;height:1px;background:var(--rule);margin:22px 0}
-footer{font:13px/1.7 var(--mono);flex-wrap:wrap;border-top:1px solid var(--rule);border-bottom:0;padding-bottom:45px}
-footer nav{display:flex;gap:15px;flex-wrap:wrap}
-@media(max-width:860px){.hero{display:flex;flex-direction:column;align-items:stretch;gap:28px;padding:36px 0}h1{font-size:clamp(36px,11.5vw,63px)}.steps{grid-template-columns:1fr;gap:5px}.heading,.row{align-items:start;flex-direction:column;gap:12px}.by{font-size:11px}.by{gap:6px}header{gap:8px}header b{font-size:13px}header small{font-size:10px}section{padding:34px 0}}
+body{margin:0;background:var(--ink);color:var(--paper);font:1rem/1.52 'Segoe UI',Arial,sans-serif}
+main,header,footer{width:min(90%,142rem);max-width:135rem;margin:auto}
+h1,h2,h3,p,figure{margin:0}
+a{color:inherit;text-underline-offset:.23em;text-decoration-color:#ad815e}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--amber);outline-offset:.35rem}
+a:hover,summary:hover{color:var(--amber)}
+button{font:inherit;background:none;color:inherit;cursor:pointer}
+header,footer,.pair,.row,.brand,.access,.small{display:flex;align-items:center}
+header,footer,.row{justify-content:space-between}
+header{min-height:4.3rem;border-bottom:1px solid var(--line);gap:1rem}
+.brand{font-size:1.14rem;letter-spacing:.15em;font-weight:650;gap:.8rem}
+.brand svg{width:1.75rem;height:1.75rem;color:var(--amber)}
+.brand span{font-size:.78rem;color:var(--muted);font-weight:500;border-left:1px solid #555860;padding-left:.95rem;letter-spacing:.115em}
+.access{gap:1.8rem;font-size:.88rem}
+.access a{text-decoration:none}
+.access .plain{color:#c7cbd0}.access .soundlink{color:var(--amber);text-decoration:underline;text-decoration-color:#775c45}
+.small,.tag{font:normal .785rem/1.46 var(--mono);text-transform:uppercase;letter-spacing:.115em}
+.small{color:var(--muted);gap:.5rem}
+.tag{color:var(--amber);display:flex;align-items:center;gap:.8rem}
+.tag::before{content:"";height:1px;width:2rem;background:currentColor}
+.intro{position:relative;isolation:isolate;min-height:25.6rem;display:flex;align-items:center;border-bottom:1px solid var(--line)}
+.copy{width:47%;padding:1.65rem 0 1.85rem}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.039em}
+h1{font-size:4.32rem;line-height:.99;margin:.86rem 0 1rem}
+h1 i{font-weight:400;color:#ffce9c}
+.copy p{color:#c6cbd2;max-width:27rem;font-size:1.08rem;line-height:1.47}
+.start{display:inline-flex;align-items:center;gap:1.5rem;margin-top:1.38rem;background:var(--amber);font-size:.99rem;font-weight:650;color:#1d1814;padding:.74rem 1.28rem;text-decoration:none;border-radius:2px}
+.start:hover{background:#ffdab4;color:#151413}
+.start svg{height:1.1rem;width:1.4rem}
+.stage{position:absolute;inset:0 0 0 auto;width:60%;z-index:-1}
+.stage img{width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0}
+.stage:after{position:absolute;content:"";inset:0;background:linear-gradient(90deg,var(--ink) 0%,#0c0e1199 15%,transparent 32%,transparent 83%,var(--ink) 100%);pointer-events:none}
+.stage img[hidden]{display:none}
+.material{position:absolute;right:0;top:48%;transform:translateY(-50%);display:grid;gap:.3rem}
+.material .small{margin-bottom:.18rem;font-size:.68rem}
+.material button{font-size:.9rem;border:0;text-align:left;display:flex;align-items:center;gap:.65rem;min-height:2.35rem;color:#c1c6cc;padding:0 .6rem 0 0;min-width:6.4rem}
+.material button[aria-pressed=true]{color:var(--paper);font-weight:600}
+.material b{width:1.18rem;height:1.18rem;border-radius:50%;display:block;box-shadow:inset 0 0 0 1px #ffffff40}
+button[aria-pressed=true] b{outline:1px solid var(--amber);outline-offset:.18rem}
+.warm{background:linear-gradient(135deg,#ac5426,#ffcf9f 43%,#a14818 86%)}
+.cold{background:linear-gradient(135deg,#8996a0,#f8fcff 42%,#79828e 89%)}
+.small strong{color:var(--amber);font-weight:400}
+.lessons{padding:1.47rem 0 1.72rem}
+.lessons .row{margin-bottom:1rem;gap:1rem;align-items:baseline}
+h2{font-size:1.85rem;line-height:1.14}
+.row p{color:var(--muted);font-size:.9rem}
+.reel{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1.05rem}
+.reel a{display:block;text-decoration:none}
+.reel figure{aspect-ratio:16/9;position:relative;overflow:hidden;background:#101419;isolation:isolate}
+.reel img{width:100%;height:100%;display:block;position:absolute;inset:0;object-fit:cover}
+.reel a:hover figure,.reel a:focus-visible figure{outline:1px solid var(--amber)}
+.reel figure .key{opacity:0}
+.reel a:is(:hover,:focus-visible) .key{opacity:1}
+.reel .glare img{transform:scale(1.68);transform-origin:50% 56%}
+.reel .wipe img{transform:scale(2.3);transform-origin:50% 9%}
+.reel .wipe .left{clip-path:inset(0 50% 0 0)}
+.wipe:after{content:"";position:absolute;inset:0 auto 0 50%;background:#ffd5aa;width:1px}
+.wipe:before{content:"";position:absolute;z-index:1;left:50%;top:73%;width:.56rem;height:.56rem;transform:translate(-50%,-50%) rotate(45deg);background:#ffcd96}
+.reel b{display:flex;gap:.56rem;margin-top:.58rem;font-size:1.02rem;font-weight:570;line-height:1.3;align-items:baseline}
+.reel em{font:normal .82rem/1 var(--mono);color:var(--amber)}
+.reel small{display:block;color:var(--muted);margin-top:.23rem;font-size:.83rem}
+.steps{border-top:1px solid var(--line);padding:2rem 0}
+.steps h2{margin-bottom:1rem}
+.steps>p{color:var(--muted);max-width:59rem;margin-bottom:1.6rem}
+.steps>p b{color:var(--paper)}
+details{border-top:1px solid var(--line);scroll-margin-top:1rem}
+summary{list-style:none;display:flex;align-items:center;cursor:pointer;gap:1rem;padding:1rem 0;font-size:1.07rem}
+summary::-webkit-details-marker{display:none}
+summary:before{content:attr(data-n);color:var(--amber);font:.9rem var(--mono)}
+summary:after{content:"+";color:var(--amber);margin-left:auto;font-size:1.22rem}
+details[open] summary:after{content:"−"}
+details p{max-width:52rem;color:#c7cbd0;margin:0 0 .75rem 2rem}
+details p:last-child{padding-bottom:.9rem}
+blockquote{max-width:51rem;color:#f8dbbc;margin:0 0 1rem 2rem;border-left:1px solid #886449;padding-left:1rem;font:1.07rem/1.5 var(--serif)}details b{color:var(--paper);font-weight:600}
+details a{color:#f8d7b6}
+code{color:#f8d7b6;font: .92em/1.5 var(--mono);overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);gap:1rem;flex-wrap:wrap;padding:1.2rem 0 2rem;color:var(--muted);font-size:.88rem}
+footer nav,.links{display:flex;gap:.6rem 1.3rem;flex-wrap:wrap}
+@media(min-width:2600px){main,header,footer{max-width:79rem}}
+@media(max-width:1100px){main,header,footer{width:92%}.intro{min-height:23rem}h1{font-size:3.78rem}.copy p{font-size:1rem}.reel{gap:.8rem}.reel small{font-size:.9rem}.reel b{font-size:1rem}.material button{min-width:5.6rem}}
+@media(max-width:890px){.intro{display:grid;grid-template-columns:1fr;width:100%}.copy{width:100%;padding:1.9rem 0 .9rem;z-index:1}.copy p{max-width:35rem;font-size:1.1rem}.stage{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:16/9}.stage img{object-fit:contain}.stage:after{background:linear-gradient(90deg,var(--ink),transparent 19%,transparent 81%,var(--ink))}.material{top:auto;right:.6rem;bottom:12vw}.material button{font-size:.97rem;min-height:3.1rem}.lessons .row{align-items:flex-start;flex-direction:column;gap:.6rem}.reel{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.45rem 1rem}.reel a:last-child{grid-column:1/-1;width:calc(50% - .5rem)}.reel b{font-size:1.18rem}.access{gap:.8rem}.access .plain{display:none}.brand span{font-size:.7rem}.reel small,.row p{font-size:1rem}}
+@media(max-width:570px){main,header,footer{width:90%}header{min-height:4.45rem}.brand{font-size:1rem;gap:.55rem}.brand span{border:0;padding:0;font-size:.76rem;letter-spacing:.055em}.brand span i{display:none}.access a{font-size:.95rem}h1{font-size:clamp(2.9rem,11.7vw,4rem);margin:.7rem 0 .85rem}.copy{padding:1.6rem 0 .4rem}.copy p{max-width:25rem;line-height:1.43}.start{margin-top:1.1rem;font-size:1.05rem;min-height:3.2rem}.stage{aspect-ratio:1.6}.stage img{object-fit:cover}.material{position:static;transform:none;display:flex;justify-content:center;align-items:center;gap:1.5rem;margin:.15rem 0 .7rem}.material .small{font-size:.8rem}.material button{min-height:3.2rem;padding:0;min-width:0;gap:.6rem;font-size:1rem}.reel{grid-template-columns:1fr;gap:.9rem}.reel a,.reel a:last-child{display:grid;grid-template-columns:38% minmax(0,1fr);column-gap:.95rem;width:100%;align-items:center;grid-template-rows:1fr 1fr}.reel figure{grid-row:span 2}.reel b{align-self:end;margin:0;font-size:1.08rem;gap:.45rem}.reel small{align-self:start;font-size:.97rem;line-height:1.35}.row p{font-size:1.01rem}.steps>p,details p{font-size:1.08rem}.steps,.lessons{padding:1.5rem 0}.steps>p{margin-bottom:1.15rem}details p,blockquote{margin-left:0}.links a,footer a{display:inline-flex;align-items:center;min-height:2.6rem}.links{gap:.2rem 1rem}.brand svg{width:1.45rem}.tag{font-size:.79rem}footer{font-size:.96rem}}
+@media(max-width:420px){.brand span{display:none}.access{gap:.8rem}.access a{font-size:.89rem}header{gap:.4rem}}@media(max-width:365px){.brand span{display:none}.brand{gap:.25rem;font-size:.87rem}.brand svg{width:1.22rem}.access a{font-size:.81rem}.access{gap:.65rem}.material{gap:1rem}.reel b{font-size:1rem}.reel small{font-size:.89rem}.tag{letter-spacing:.06em}}
 </style>
+</head>
+<body>
+<header>
+<div class="brand">
+<svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="M2 28 14 7h7L9 28H2Zm12 0L26 7h7L21 28h-7Z" fill="currentColor"/><path d="M26 28h8l-4-7Z" fill="currentColor"/></svg>
+SHANYU <span><i style="font-style:normal">WORKSHOP </i>03</span>
+</div>
+<nav class="access" aria-label="Workshop resources"><span class="plain">Blender 5.1 &nbsp; / &nbsp; Offline edition</span><a class="soundlink" href="#listening">Sound prompts</a><a href="#notes">Field notes ↓</a></nav>
+</header>
 <main>
-<header><b>SHANYU <i>/</i> 03</b><small>Blender 5.1 · Local exercise</small></header>
-<div class="hero">
-<div><div class="caps">One product · Two finishes</div>
-<h1>Change the cap.<br>Keep the shot.</h1>
-<p>Make a four-second perfume shot in Blender. Start with copper, then make a silver version using the same light and camera move.</p>
-<hr>
-<div class="by"><span>CPU Cycles</span><span>96 frames</span><span>24 fps</span></div>
+<section class="intro" aria-labelledby="introtitle">
+<div class="copy">
+<div class="tag">01 &nbsp; The bottle &nbsp; / &nbsp; 4 seconds</div>
+<h1 id="introtitle">Make your first<br><i>product shot.</i></h1>
+<p>Render a ribbed copper cap. Change one line in Blender and compare it with silver in the same light.</p>
+<a class="start" href="01-bottle/START_HERE.html">Open the bottle guide <svg viewBox="0 0 26 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M1 10h22m-8-8 8 8-8 8"/></svg></a>
 </div>
-<figure>
-<div class="frame" id="frame">
-<img src="examples/silver.png" alt="Afterglow in amber glass with a silver cap">
-<img id="copper" src="examples/copper.png" alt="The same frame with a copper cap">
-<div class="rule"></div>
-<input id="compare" type="range" min="0" max="100" value="50" aria-label="Percentage of copper image visible. Use the arrow keys or drag.">
+<figure class="stage" aria-live="polite">
+<img id="copper" src="views/copper.jpg" alt="Afterglow perfume in amber glass. Frame one with the ribbed copper cap.">
+<img id="silver" src="views/silver.jpg" alt="The same Afterglow render with a silver cap. A gold ring stays just below it." hidden>
+</figure>
+<div class="material" role="group" aria-label="Preview cap material">
+<div class="small">Preview</div>
+<button type="button" data-cap="copper" aria-pressed="true"><b class="warm"></b>Copper</button>
+<button type="button" data-cap="silver" aria-pressed="false"><b class="cold"></b>Silver</button>
 </div>
-<figcaption class="row"><small>Slide to compare</small>
-<div class="switch"><button data-place="100">Copper</button><button data-place="50" aria-pressed="true">Split</button><button data-place="0">Silver</button></div>
-</figcaption></figure>
-</div>
-<section>
-<div class="heading"><h2>Your first frame</h2><small>Frame 1 · 1280 × 720</small></div>
-<p class="narrow">Extract the whole folder first. You need Blender 5.1 and the included script. This example runs offline with Blender’s built-in geometry and font. No account, extra plug-ins or dedicated graphics card needed.</p>
-<div class="steps">
-<article><div class="num">01 / Open</div><h3>Start in Blender</h3><p>Save your work. Start a fresh General file, choose <b>Scripting</b> at the top, then click <b>Open</b> in the large Text Editor. Choose <a href="FIRST_SHOT.py">FIRST_SHOT.py</a> from this folder. Read it before running it.</p></article>
-<article><div class="num">02 / Render</div><h3>Try copper first</h3><p>Click the triangle for <b>Run Script</b>, or hover over the text and press <b>Alt + P</b>. Check for <b>Afterglow / Copper</b> at the top right. Press <b>F12</b> or choose Render → Render Image. Use <b>Image → Save As</b> to keep <code>copper-preview.png</code>.</p></article>
-<article><div class="num">03 / Revise</div><h3>Change line 5</h3><p>Press F11 to hide the render. In the Text Editor, replace the fifth line with this assignment.</p>
-<pre>FINISH = 'SILVER'</pre>
-<p>Run the script again and press F12. Use <b>Image → Save As</b> again and name this one <code>silver-preview.png</code>. Keep <code>copper-preview.png</code> for comparison. The brass ring stays gold.</p></article>
-</div></section>
-<section>
-<div class="heading"><h2>Make it move</h2><small>4 seconds · 23° camera arc</small></div>
-<div class="steps">
-<article><div class="num">01 / Inspect</div><h3>Check 1, 48 and 96</h3><p>Switch to <b>Layout</b>. Choose a frame number in the timeline and render it with F12. At all three positions, check that the name stays readable while reflections move over the cap.</p></article>
-<article><div class="num">02 / Output</div><h3>Keep each take separate</h3><p>Save your new Blender file. In <b>Output Properties → Output</b>, choose a fresh directory with the prefix <code>frame_</code>. Use PNG, RGB, 16-bit. A reused folder can leave old frames in the new sequence.</p></article>
-<article><div class="num">03 / Render</div><h3>Render the sequence</h3><p>Check free space and your time per frame first. Use <b>Render → Render Animation</b>. Expect 96 sequential images. Import them as one 24 fps image sequence in your editor or use the optional command below.</p></article>
-</div>
-<details><summary>Turn 96 PNGs into an MP4</summary><p>With FFmpeg installed, open a terminal in the folder containing frame_0001.png through frame_0096.png. The shot is silent. The command stops if a file called afterglow.mp4 already exists.</p>
-<pre>ffmpeg -n -framerate 24 -start_number 1 -i frame_%04d.png -frames:v 96 -an -vf "scale=iw:ih:out_color_matrix=bt709:out_range=tv,format=yuv420p,setsar=1,setparams=range=tv:colorspace=bt709:color_primaries=bt709:color_trc=bt709" -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:v libx264 -crf 16 -movflags +faststart afterglow.mp4</pre></details>
-<details><summary>Adjust speed and quality</summary><p>Set <code>PERCENT = 25</code> and <code>SAMPLES = 8</code> for fast 640 × 360 previews. The defaults are 50 and 16. Set 100 and 64 for a cleaner 2560 × 1440 test. Run the script again after changing a value. Each run adds a new scene. Use the scene selector to revisit an earlier result.</p></details>
-<details><summary>What if I still see a cube?</summary><p>Check that you ran the script inside Blender. Select the Afterglow scene and press F12 again. The gray viewport shows basic shapes. Wait for the render to finish. If you see a Python error, start from the original script in a fresh Blender 5.1 project.</p></details>
 </section>
-<section><div class="heading"><h2>Try another object</h2><small>New exercise for episode 03</small></div>
-<p class="narrow">Choose one detail on a product you know. Sketch how a highlight will travel over it. Use the <a href="PRODUCT_BRIEF.md">brief</a> and <a href="MASTER_PROMPT.md">three example prompts</a> to ask a coding assistant to build a fresh scene. The perfume script contains the original geometry for this lesson. The tennis film used separate scenes.</p></section>
-<footer><span>SHANYU / AFTERGLOW</span><nav><a href="README.md">Full instructions</a><a href="TROUBLESHOOTING.md">Troubleshooting</a><a href="QUALITY_CHECKLIST.md">Checklist</a><a href="SKILL.md">Assistant guide</a></nav></footer>
+<section class="lessons" aria-labelledby="lessontitle">
+<div class="row"><h2 id="lessontitle">After the bottle</h2><p>These studies recreate ideas from the film. The original production scenes are separate.</p></div>
+<nav class="reel" aria-label="Choose an exercise">
+<a href="#contact"><figure><img src="views/contact.jpg" alt="A tennis ball compressing against blue strings."></figure><b><em>02</em> Ball contact</b><small>Find the deepest bend</small></a>
+<a href="#piano"><figure><img src="views/piano.jpg" alt="A spiral of piano keys."><img class="key" src="views/action.jpg" alt="A lever and felt hammer."></figure><b><em>03</em> Piano action</b><small>One key to a spiral</small></a>
+<a href="04-sound/index.html"><figure><img src="views/sound.jpg" alt="Strands of copper trace the sound of a pluck."></figure><b><em>04</em> Sound &amp; motion</b><small>Hear a half-second delay</small></a>
+<a href="#light"><figure class="glare"><img src="views/light.jpg" alt="A bright reflection covers the perfume label."></figure><b><em>05</em> Glass lighting</b><small>Move the reflection</small></a>
+<a href="06-edit/index.html"><figure class="wipe"><img src="views/copper.jpg" alt="Silver on the left, copper on the right."><img class="left" src="views/silver.jpg" alt=""></figure><b><em>06</em> The edit</b><small>Line up both takes</small></a>
+</nav>
+</section>
+<section class="steps" id="notes" aria-labelledby="help">
+<h2 id="help">Field notes</h2>
+<p>Extract the entire workshop before you begin. Start with the <a href="01-bottle/START_HERE.html">illustrated bottle guide</a>. For any <code>.py</code> file, go to <b>Scripting → Text → Open</b> in Blender 5.1. Read the script, then choose <b>Run Script</b>. Each run adds a new scene. Use <b>F12</b> to render a still.</p>
+<details id="bottle">
+<summary data-n="01">Match the camera move across both takes</summary>
+<p>Compare frame 1 in Copper and Silver. The cap changes and the neck ring stays gold. Check both takes at frames 48 and 96 before committing to an animation.</p>
+<p class="links"><a href="01-bottle/START_HERE.html">Illustrated guide</a><a href="01-bottle/FIRST_SHOT.py">FIRST_SHOT.py</a><a href="01-bottle/PRODUCT_BRIEF.md">Product brief</a><a href="01-bottle/MASTER_PROMPT.md">Three prompts</a></p>
+</details>
+<details id="contact">
+<summary data-n="02">Follow the ball into the strings</summary>
+<p>Open <b>02-contact / CONTACT.py</b> in Blender. Look at 12, 48 and 84, then scrub from 32 to 64. Set <code>LINK_CONTACT = False</code> and rerun. At 48, a string disappears into the ball. Switch back to <code>True</code> and compare.</p>
+<p class="links"><a href="02-contact/CONTACT.py">CONTACT.py</a><a href="02-contact/README.md">Contact walkthrough</a></p>
+</details>
+<details id="piano">
+<summary data-n="03">Trace the pivot, then build a spiral</summary>
+<p>In <b>03-piano / ACTION.py</b>, compare the felt at 32 and 44. The hammer rebounds while the key stays down. In <b>SPIRAL.py</b>, check the new turn at 32, 64 and 96. Try <code>RISE_PER_TURN = 0.85</code> and compare the gap between layers.</p>
+<p class="links"><a href="03-piano/ACTION.py">ACTION.py</a><a href="03-piano/SPIRAL.py">SPIRAL.py</a><a href="03-piano/README.md">Piano walkthrough</a></p>
+</details>
+<details id="sound">
+<summary data-n="04">Drive a strand with sound</summary>
+<p>Start at a low volume. In <b>Amplitude</b>, compare Drive off and Drive on. In <b>Impact</b>, compare In sync and 12 frames late. Press Replay each time. This browser exercise starts at frame 0. First contact is at frame 48, two seconds in. The Blender contact study uses its own timing.</p>
+<p>Read <a href="SOUND_DESIGN.md">Listening to a cut</a> for two sound prompts, a room tone plan and a checklist for mixing speech, music and effects.</p><p class="links"><a href="04-sound/index.html">Open sound studies</a><a href="04-sound/README.md">Sound walkthrough</a></p>
+</details>
+<details id="light">
+<summary data-n="05">Clear the label and estimate the render</summary>
+<p>Open <b>05-light / LIGHTING.py</b> in Blender and render frame 1. Change <code>TEST_LIGHT = True</code> to <code>False</code>, run again and check the letters at the same exposure. For an estimate, time three frames and measure one saved image.</p>
+<p class="links"><a href="05-light/LIGHTING.py">LIGHTING.py</a><a href="05-light/calculator.html">Open render calculator</a><a href="05-light/README.md">Lighting walkthrough</a></p>
+</details>
+<details id="edit">
+<summary data-n="06">Compare the two finishes</summary>
+<p>Align both image sequences at 24 fps. Check that the edge of the glass and the gold ring stay in place as the wipe travels across the bottle.</p>
+<p class="links"><a href="06-edit/index.html">Open the edit exercise</a></p>
+</details>
+<details id="listening">
+<summary data-n="♪">Sound prompts and mixing</summary>
+<p>Use these examples to plan your own recording or to describe a sound to a generator. The browser exercises already include practice audio. Any outside service is optional. Check its price and your recording permissions first.</p>
+<p><b>Close details</b></p>
+<blockquote>A close voice says “Here are the sounds on my desk.” End the voice by three seconds. Leave a beat of silence. At five seconds a single computer key travels down and springs back. At nine seconds a light mouse click. At thirteen seconds the muted tap of a glass bottle touching a wooden desk. Each detail has a clear attack and fades into a quiet room. Leave two seconds after the final sound.</blockquote>
+<p><b>Music under narration</b></p>
+<blockquote>A voice says “Listen to the space between these notes.” After the voice ends, let a quiet felt piano play a simple D, A and E figure. Bring in a low sustained cello at fifteen seconds. At thirty seconds add a few soft plucks. Leave space for a narrator. Let the final chord decay naturally.</blockquote>
+<p>Trim the opening slate. Keep room tone, close detail, music and voice on separate tracks. Align the start of the hit with contact. Mute narration and music for the timing test.</p>
+<p class="links"><a href="SOUND_DESIGN.md">Read the full sound notes</a><a href="04-sound/index.html">Try the timing test</a></p>
+</details>
+</section>
 </main>
+<footer><span>Shanyu Workshop 03 &nbsp; / &nbsp; All exercises run locally.</span><nav><a href="SOUND_DESIGN.md">Sound prompts &amp; mixing</a><a href="README.md">Workshop README</a><a href="SKILL.md">Optional assistant guide</a><a href="01-bottle/TROUBLESHOOTING.md">Troubleshooting</a></nav></footer>
 <script>
-const cmp=document.getElementById("compare");
-function update(p) {
-  document.getElementById("frame").style.setProperty("--x",p+"%");
-  cmp.setAttribute("aria-valuetext",p+" percent copper");
-  document.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.place===String(p))));
+const switches=document.querySelectorAll('[data-cap]');
+for (const choice of switches) choice.addEventListener('click',()=>{
+  for(const item of switches){
+    const current=item===choice;
+    item.setAttribute('aria-pressed',String(current));
+    document.getElementById(item.dataset.cap).hidden=!current;
+  }
+});
+function reveal(){
+  const target=document.getElementById(location.hash.slice(1));
+  if(target?.tagName==='DETAILS'){
+    target.open=true;
+    target.scrollIntoView({block:'start'});
+    target.querySelector('summary').focus({preventScroll:true});
+  }
 }
-cmp.addEventListener("input",()=>update(cmp.value));
-document.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{cmp.value=b.dataset.place;update(cmp.value)}));
-update(cmp.value);
+window.addEventListener('hashchange',reveal);
+for(const a of document.querySelectorAll('a[href^="#"]'))a.addEventListener('click',()=>{if(a.hash===location.hash)reveal()});
+reveal();
 </script>
+</body>
 </html>

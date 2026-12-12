@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>Sound studies · Amplitude and impact</title>
+<style>
+:root {color-scheme:dark;--amber:#ffc27c;--white:#faf9f5;--soft:#b2c1cf;--bg:#07090c}
+* {box-sizing:border-box}
+body {margin:0;background:var(--bg);color:var(--white);font:16px/1.42 'Segoe UI',Arial,sans-serif}
+button {font:inherit;cursor:pointer;color:inherit;white-space:nowrap;background:none;border:0;line-height:1.4;padding:0}
+button[disabled] {opacity:.5;cursor:wait}
+button:focus-visible, input:focus-visible {outline:2px solid var(--amber);outline-offset:3px}
+button:hover {color:var(--amber)}
+main {width:min(100%,1920px);margin:0 auto;container-type:inline-size}
+figure {margin:0;position:relative;isolation:isolate;aspect-ratio:16/9;overflow:hidden;background:#07090c}
+#scene {width:100%;position:absolute;top:-7.5%;z-index:-2}
+figure::before {content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,9,12,.92),transparent 20%,transparent 61%,rgba(7,9,12,.94) 72%,var(--bg) 82%);z-index:-1}
+header,nav,.switch,.transport,.transport>div,.readout,.measure,.extra,.legend {display:flex;align-items:center}
+header,.transport,.readout,.extra {justify-content:space-between}
+header {padding:3.1cqw 5.5cqw 0}
+nav {gap:2.5cqw}
+nav button {font:normal 2.66cqw/1.34 Georgia,serif;letter-spacing:-.06cqw;color:#97a1ad;border-bottom:2px solid transparent}
+nav button[aria-pressed=true] {border-bottom-color:var(--amber);color:var(--white)}
+.switch {font-weight:600;font-size:1.65cqw;letter-spacing:-.02cqw;gap:.28cqw;border-radius:.48cqw;background:#12171d;border:1px solid #303840;padding:.25cqw}
+.switch button {padding:.47cqw 1.45cqw .57cqw;border-radius:.33cqw;min-width:8.5cqw;color:#c6d1df}
+.switch button:hover {color:#fff}
+.switch button[aria-pressed=true] {background:#f4b778;color:#1b1613}
+.console {position:absolute;inset:auto 5.5cqw 10.9%}
+.readout {font-size:1.59cqw;color:var(--soft);font-variant-numeric:tabular-nums}
+.readout b {font-weight:500;color:white}
+.readout .highlight,.highlight {color:var(--amber)}
+.readout .group {display:flex;gap:2.55cqw}
+.measure {position:relative;margin:.57cqw 0 .9cqw;height:3.65cqw;touch-action:none}
+#track {display:block;width:100%;height:100%}
+#scrub {opacity:0;position:absolute;inset:0;cursor:ew-resize;width:100%;height:100%;margin:0;touch-action:none}
+.measure:focus-within {outline:1px solid #7994ae;outline-offset:2px}
+.transport {font-size:1.34cqw;gap:1.1cqw}
+.transport>div {gap:.9cqw}
+.transport button,.extra button {display:flex;align-items:center;justify-content:center;background:#11161c;border:1px solid #384250;border-radius:.4cqw;padding:.36cqw 1.05cqw .44cqw;gap:.53cqw;min-height:2.86cqw}
+.transport button:hover,.extra button:hover {border-color:#e1b481}
+.transport svg {width:1.05em;height:1.05em;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.transport #play {min-width:7.7cqw}
+#fileLabel {color:var(--soft);max-width:35cqw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;direction:ltr}
+[hidden] {display:none!important}
+#jumpHit,#jumpSound {font-variant-numeric:tabular-nums}
+aside {margin:0 5.5% 4em;border-top:1px solid #2c353f;color:var(--soft);padding:1.1em 0 0}
+.extra {gap:1rem;flex-wrap:wrap}
+.extra button {font-size:16px;padding:.5rem 1rem;border-radius:6px;color:var(--white)}
+.extra p {margin:0}
+#notice {color:var(--amber)}
+details {max-width:76ch;margin-top:1rem}
+summary {cursor:pointer;color:var(--white)}
+a {color:var(--amber)}
+@media (max-width:800px){
+figure {display:flex;flex-direction:column;aspect-ratio:auto;overflow:visible}
+figure::before {display:none}
+header {order:0;padding:18px 5% 0;display:grid;gap:17px}
+nav {gap:24px}
+nav button {font-size:clamp(24px,5.5cqw,33px)}
+.switch {font-size:16px;gap:.2rem;border-radius:7px;justify-self:left;padding:3px}
+.switch button {padding:7px 12px;border-radius:5px}
+#scene {position:static;order:1;margin:6px 0 0}
+.console {position:static;order:2;margin:5px 5% 16px}
+.readout {font-size:16px;flex-wrap:wrap;gap:6px}
+.readout .group {gap:13px;flex-wrap:wrap}
+.measure {height:48px;margin:8px 0 12px}
+.transport {font-size:15px;flex-wrap:wrap;gap:12px}
+.transport>div {gap:9px;flex-wrap:wrap}
+.transport button {min-height:42px;padding:6px 12px;border-radius:6px;gap:6px}
+#fileLabel {max-width:42vw;font-size:14px}
+aside {margin:0 5% 2em}
+}
+</style>
+</head>
+<body>
+<main>
+<figure aria-label="Four-second sound experiment">
+<header>
+<nav aria-label="Experiment"><button id="amp" aria-pressed="true">Amplitude</button><button id="hit" aria-pressed="false">Impact</button></nav>
+<div class="switch" role="group" aria-label="Compare settings"><button id="a" aria-pressed="true">Drive off</button><button id="b" aria-pressed="false">Drive on</button></div>
+</header>
+<canvas id="scene" width="1920" height="1080" aria-label="Strands in a dark studio"></canvas>
+<div class="console">
+<div class="readout"><div>Frame <b id="frame">00</b> / 95</div>
+<div class="group" id="ampRead"><span>Envelope <b id="env">0.00</b></span><span>Drive <b class="highlight" id="drive">0.00</b></span></div>
+<div class="group" id="hitRead" hidden><span>Contact <b>48</b></span><span>Sound <b class="highlight" id="onset">60</b></span></div>
+</div>
+<div class="measure">
+<canvas id="track" width="2112" height="90" aria-label="Amplitude over 96 frames"></canvas>
+<input id="scrub" type="range" min="0" max="95" step="1" value="0" aria-label="Scrub frame">
+</div>
+<div class="transport"><div>
+<button id="play"><svg viewBox="0 0 24 24"><path id="glyph" d="M6 4L19 12L6 20Z" /></svg><span>Play</span></button>
+<button id="replay"><svg viewBox="0 0 24 24"><path d="M4 3V10H11 M4 10A8.5 8.5 0 1 1 5 17"/></svg>Replay</button>
+</div>
+<div id="ampTools"><span id="fileLabel">Plucked strings</span><input type="file" id="file" accept=".wav,audio/wav,audio/x-wav" hidden><button id="load">Load WAV</button><button id="reset" hidden>Reset</button></div>
+<div id="hitTools" hidden><button id="jumpHit">Go to contact</button><button id="jumpSound">Go to sound</button></div>
+</div>
+</div>
+</figure>
+<aside>
+<div class="extra"><p>24 fps &nbsp;·&nbsp; 4 seconds &nbsp;·&nbsp; Drag the waveform or step with the arrow keys.</p><button id="save">Save WAV</button></div>
+<p id="notice" role="status"></p>
+<details><summary>What should I look for?</summary>
+<p>Choose <strong>Drive off</strong> and press <strong>Replay</strong>. Try <strong>Drive on</strong> with the same recording. At frame 68, pause and switch between settings. Watch the blue particles pull into copper wires. The envelope keeps measuring the same sound in both settings.</p>
+<p>Choose <strong>Impact</strong> and replay <strong>12 frames late</strong>. Then replay <strong>In sync</strong>. The ball first touches the strings at frame 48. The hit starts at 60 or 48. The white line marks contact and the amber bars show the sound. Use the jump buttons to check both frames.</p>
+<p>Load a short WAV to try your own sound in Amplitude. Only the first four seconds play. All processing stays on this device. See the <a href="README.md">walkthrough</a> for the calculations.</p>
+</details>
+</aside>
+</main>
+<script src="clips.js"></script>
+<script src="scene.js"></script>
+<script src="lab.js"></script>
+</body></html>
