@@ -1,13 +1,17 @@
 # OPCshanyu — Open-Source AI Filmmaking, Video & Agent Prompt Vault
 
 [![YouTube @OPCshanyu](https://img.shields.io/badge/YouTube-%40OPCshanyu-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@OPCshanyu)
-[![Open-Source Prompts](https://img.shields.io/badge/Prompts-282%20Files-F59E0B?style=for-the-badge)](#quick-navigation--%E4%B8%80%E7%9C%BC%E7%9C%8B%E6%87%82%E5%88%86%E7%B1%BB%E5%AF%BC%E8%88%AA)
+[![Open-Source Prompts](https://img.shields.io/badge/Prompts-292%20Files-F59E0B?style=for-the-badge)](#quick-navigation--%E4%B8%80%E7%9C%BC%E7%9C%8B%E6%87%82%E5%88%86%E7%B1%BB%E5%AF%BC%E8%88%AA)
 [![License: MIT](https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge)](LICENSE)
 
 > **Hi, I'm Shanyu ([@OPCshanyu](https://www.youtube.com/@OPCshanyu)).**  
 > I've spent **4 years in the AI industry** building one-person AI filmmaking pipelines, multi-agent systems, and cost-effective workflows. Everything I accumulated over those years — **278 production prompts, storyboard frameworks, agent architectures, and utility scripts** — is organized below and **100% open-sourced under the MIT License**.
 
 ---
+
+**Episode 03 · Afterglow**  —  [Download the Blender starter kit (ZIP, 6.5 MB)](https://raw.githubusercontent.com/shanyu13568021-eng/shanyu-ai-prompts/main/10-episode-03-afterglow/Afterglow-Starter.zip) · [Preview the exercise](10-episode-03-afterglow/)
+
+Extract the entire ZIP and open `START_HERE.html` in your browser. Change the cap from copper to silver while keeping the camera and label in place.
 
 ## Quick Navigation / 一眼看懂分类导航
 
@@ -24,6 +28,7 @@ Click any folder below to see its dedicated README & clickable prompt list, or b
 | [`07-copywriting-and-rewriting`](07-copywriting-and-rewriting/) | **Copywriting, Rewriting & Speeches** | 爆款写作、多风格改写与演讲稿优化 | **14** |
 | [`08-strategy-and-productivity`](08-strategy-and-productivity/) | **Business Strategy, Translation & Thinking** | 商业策划、OPC 一人公司、翻译与认知工具 | **21** |
 | [`09-dual-engine-cinema-skill`](09-dual-engine-cinema-skill/) | **Dual-Engine Cinema Starter Skill (Episode 02)** | Blender 5.1 Cycles + WebGL2 商业镜头开源入门包 | **4** |
+| [`10-episode-03-afterglow`](10-episode-03-afterglow/) | **Afterglow · Blender Starter Kit (Episode 03)** | 第三集 · 香水广告跟做包 · [下载 ZIP](https://raw.githubusercontent.com/shanyu13568021-eng/shanyu-ai-prompts/main/10-episode-03-afterglow/Afterglow-Starter.zip) | **10** |
 
 ---
 
